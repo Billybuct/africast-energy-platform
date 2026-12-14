@@ -1,0 +1,7 @@
+# Copy to a private .env on your SERVER; use distinct passwords of at least 16 characters.
+AFRICAST_DOMAIN=africast.example.com
+AFRICAST_VIEWER_PASSWORD=
+AFRICAST_EDITOR_PASSWORD=
+# Complete research directory with data, weights, baseline and Linux environment.
+AFRICAST_ENERGY_HOST_ROOT=/srv/africast/research
+AFRICAST_ENERGY_CONTAINER_PYTHON=/research/energy_v2_20261102/.venv/bin/python

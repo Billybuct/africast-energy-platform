@@ -1,0 +1,71 @@
+{
+  "case_id": "SC-PRASLIN-OFFGRID-001",
+  "version": "0.1-design",
+  "date": "2026-11-02",
+  "name_zh": "普拉兰周边离网度假设施能源决策参考案例",
+  "name_en": "Praslin-area off-grid resort energy decision reference case",
+  "country": "Seychelles",
+  "timezone": "Indian/Mahe",
+  "case_type": "research_reference_not_customer_deployment",
+  "live_control_enabled": false,
+  "public_reference": {
+    "facility": "Cousine Island",
+    "supplier": "SOLA Group",
+    "source_url": "https://solagroup.co.za/battery-storage-projects/cousine-island/",
+    "provenance": "supplier_public_case_not_independently_measured",
+    "solar_rating": {"value": 400, "unit": "kVA", "note": "As reported. Not a verified DC kWp or active kW rating."},
+    "battery_energy": {"value": 1.1, "unit": "MWh"},
+    "customer_relationship": "none_confirmed"
+  },
+  "commercial_design": {
+    "daily_user": "Energy operator or facility engineering manager",
+    "decision_approver": "Authorized on-site energy manager",
+    "priority_buyer": "Energy operation and maintenance provider with multiple island facilities",
+    "alternate_buyer": "Facility owner directly paying fuel and operating expenses",
+    "procurement_prerequisite": "Identify who pays fuel, who controls scheduling, who owns data, and whether PPA incentives align",
+    "entry_offer": "Data assessment and offline scenario evaluation, followed by a paid shadow-operation pilot",
+    "recurring_offer": "Site-based annual forecasting and decision-support service",
+    "integration_mode": "Read-only import from existing EMS/SCADA or CSV; human-approved recommendations"
+  },
+  "simulation_parameters": {
+    "provenance": "design_assumptions_not_measured_Cousine_parameters",
+    "grid_connection": "off_grid",
+    "grid_import_kw": 0,
+    "grid_export_kw": 0,
+    "pv": {"dc_capacity_kwp": 360, "ac_limit_kw": 300, "tilt_deg": 10, "azimuth_deg_from_north": 0, "non_temperature_loss_fraction": 0.14, "note": "Physical PV model to be chosen in step 3; do not double-count losses."},
+    "battery": {"nominal_energy_kwh": 1100, "charge_limit_kw": 300, "discharge_limit_kw": 300, "charge_efficiency": 0.95, "discharge_efficiency": 0.95, "physical_soc_min": 0.20, "planning_soc_min": 0.35, "soc_max": 0.90, "initial_soc": 0.60, "terminal_soc_min": 0.60, "wear_cost_usd_per_kwh_discharged": 0.05},
+    "diesel": {"units": 2, "unit_rated_kw": 200, "unit_min_output_fraction": 0.30, "minimum_up_minutes": 60, "minimum_down_minutes": 30, "maximum_starts_per_unit_per_day": 4, "initial_unit_on": [false, false], "fuel_curve_l_per_hour": {"intercept_per_running_unit": 12, "slope_per_kwh": 0.24}, "startup_fuel_l_per_event": 2, "fuel_cost_usd_per_l": 1.25},
+    "fixed_load": {"critical_kw": 60, "profile_type": "repeating_piecewise_constant_local_hour", "blocks": [{"start_hour": 0, "end_hour_exclusive": 6, "kw": 70}, {"start_hour": 6, "end_hour_exclusive": 9, "kw": 100}, {"start_hour": 9, "end_hour_exclusive": 17, "kw": 90}, {"start_hour": 17, "end_hour_exclusive": 21, "kw": 180}, {"start_hour": 21, "end_hour_exclusive": 24, "kw": 80}], "daily_energy_kwh": 2400},
+    "flexible_load": {"name": "Shiftable water-treatment batch", "power_kw": 20, "required_hours_per_day": 4, "daily_energy_kwh": 80, "earliest_local_hour": 9, "finish_by_local_hour": 17, "minimum_continuous_run_minutes": 60, "rule_baseline_start_hour": 9, "water_storage_assumption": "Adequate buffer for the permitted shift window; no reduction of required daily work."},
+    "total_daily_load_energy_kwh": 2480,
+    "reserve_requirement": {"critical_only_duration_hours": 2, "energy_origin": "Battery reserve above physical SOC floor", "note": "Energy adequacy calculation only, not proof of transient island-grid stability or automatic transfer performance."}
+  },
+  "planning_contract": {
+    "timestep_minutes": 15,
+    "horizon_hours": 48,
+    "replan_interval_minutes": 60,
+    "committed_plan_minutes": 60,
+    "workflow": ["load_inputs", "check_timestamps_units_quality", "forecast_pv_and_load", "calculate_alternatives", "compare_constraints_cost_and_reserve", "human_review", "record_actions", "replan_on_change"],
+    "hard_constraints": ["Power balance at each step", "All fixed load served", "Required flexible work completed within its window", "Device power and SOC bounds", "No simultaneous charge and discharge", "Unit minimum load and availability", "Minimum up/down times and start limits", "Terminal SOC condition applied equally to comparisons"],
+    "infeasible_response": "Return conflicting constraints and unmet requirements; do not label a violating plan as feasible.",
+    "objective_order": ["Feasibility and service requirements", "Fuel plus battery-discharge wear cost", "Report unit starts and reserve use"],
+    "forecast_uncertainty": "Scenario-based sensitivity first. Do not call arbitrary scenarios calibrated P10/P90 forecasts."
+  },
+  "evaluation_design": {
+    "baselines": ["PV-first SOC-threshold rule with declared engine and reserve rules", "Deterministic rolling optimization using the same forecast and device constraints"],
+    "perfect_foresight": "Optional lower-bound cost benchmark only; never reported as deployable forecast performance",
+    "scenarios": ["Nominal weather and load", "PV forecast overestimation", "Evening fixed load +20 percent", "One diesel unit unavailable", "Reduced battery usable energy"],
+    "metrics": ["Daylight GHI/PV MAE and RMSE", "Normalized PV RMSE using a declared denominator", "Fuel litres", "Fuel and wear cost USD", "Unserved fixed-load kWh", "SOC and device-constraint violations", "Flexible-task completion", "Diesel starts", "Renewable curtailment kWh", "Terminal SOC"],
+    "test_split": "Chronological and event-based; no row-wise random split",
+    "future_information_policy": "Use forecast issue times or causal predictors; weather reanalysis cannot substitute for archived forecasts",
+    "savings_target": "Measured comparison, no prefilled savings claim"
+  },
+  "data_status": {
+    "Anse_Boileau_2025_Jan_Jul": "Downloaded; method-development observations from Mahe, not this facility's sensors",
+    "Amitie_2026_Sep": "Downloaded; Praslin regional station, substantial missing values; regional check only",
+    "facility_pv_load_soc_diesel": "To be requested; current operational profiles are simulation assumptions",
+    "Fengyun_SSR": "Numerical target-point sample pending",
+    "MAZU": "Optional; access not confirmed",
+    "business_inputs": "Fuel contracts, PPA, metering boundaries and operational authority to be confirmed before a real pilot"
+  }
+}

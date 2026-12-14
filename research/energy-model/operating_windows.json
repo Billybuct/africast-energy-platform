@@ -1,0 +1,38 @@
+[
+  {
+    "name": "amitie_07_04",
+    "start": "2026-07-04T00:00:00+04:00",
+    "hours": 24,
+    "selection": "first two complete local-midnight windows per month, coverage only; known holdout regression"
+  },
+  {
+    "name": "amitie_07_19",
+    "start": "2026-07-19T00:00:00+04:00",
+    "hours": 24,
+    "selection": "first two complete local-midnight windows per month, coverage only; known holdout regression"
+  },
+  {
+    "name": "amitie_08_03",
+    "start": "2026-08-03T00:00:00+04:00",
+    "hours": 24,
+    "selection": "first two complete local-midnight windows per month, coverage only; known holdout regression"
+  },
+  {
+    "name": "amitie_08_10",
+    "start": "2026-08-10T00:00:00+04:00",
+    "hours": 24,
+    "selection": "first two complete local-midnight windows per month, coverage only; known holdout regression"
+  },
+  {
+    "name": "amitie_09_09",
+    "start": "2026-09-09T00:00:00+04:00",
+    "hours": 24,
+    "selection": "first two complete local-midnight windows per month, coverage only; known holdout regression"
+  },
+  {
+    "name": "amitie_09_13",
+    "start": "2026-09-13T00:00:00+04:00",
+    "hours": 24,
+    "selection": "first two complete local-midnight windows per month, coverage only; known holdout regression"
+  }
+]

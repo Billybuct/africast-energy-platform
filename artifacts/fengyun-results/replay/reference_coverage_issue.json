@@ -1,0 +1,11 @@
+{
+  "attempted_hours": 24,
+  "evaluated_hours": 12,
+  "reason": "Missing observation-driven reference PV; no interpolation applied",
+  "missing_interval_ends_local": [
+    "2026-07-05T06:45:00+04:00",
+    "2026-07-05T07:00:00+04:00",
+    "2026-07-05T07:15:00+04:00",
+    "2026-07-05T07:30:00+04:00"
+  ]
+}

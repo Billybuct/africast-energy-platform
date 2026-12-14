@@ -1,0 +1,80 @@
+/* Review readiness, site evidence, configuration, knowledge graph and assistant trace. State is always written out; colour only reinforces it. */
+.readiness{font-size:15px;font-weight:600;margin:8px 0;padding:11px 14px;border-radius:8px;background:#f3f7f6;border-left:5px solid #87a3a8;overflow-wrap:anywhere}
+.readiness[data-state="ready"]{border-left-color:#1a8f5a;background:#eef8f2}
+.readiness[data-state="incomplete"]{border-left-color:#c18a1a;background:#fdf7e8}
+.readiness[data-state="blocked"]{border-left-color:#bf3a2f;background:#fcefed}
+.review-layer h3{font-size:15px;margin:22px 0 8px}
+.review-items{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.review-item{border:1px solid var(--border);border-left:5px solid #b9c9cc;border-radius:8px;padding:12px 14px;background:white;overflow-wrap:anywhere}
+.review-item p{margin:6px 0}
+.review-item.state-passed,.review-item.state-confirmed{border-left-color:#1a8f5a}
+.review-item.state-unverified,.review-item.state-limitation,.review-item.state-unconfirmed{border-left-color:#c18a1a}
+.review-item.state-failed,.review-item.state-issue{border-left-color:#bf3a2f}
+.review-item-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.state-badge{display:inline-block;border-radius:5px;padding:3px 8px;background:#eef3f3;color:#35545c;font-size:11px;font-weight:700;border:1px solid #cfdcdc}
+.review-meta{display:block;color:#6a7f86;line-height:1.7}
+.accepted{color:#245f48;font-size:12px}
+.accepted.stale{color:#8a5a00}
+.review-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.inline-form{display:grid;gap:10px;margin-top:10px;padding:12px;border:1px dashed #b9d2cf;border-radius:8px;background:#f8fbfa}
+.inline-form label{display:grid;gap:4px;font-size:12px;color:#506d75}
+.inline-form input,.inline-form select,.inline-form textarea{padding:8px 10px;border:1px solid #cddcdc;border-radius:6px;max-width:100%}
+.kg-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:10px 0}
+.kg-controls label{display:grid;gap:4px;font-size:12px;color:#506d75}
+.kg-controls label.inline{display:flex;align-items:center;gap:6px}
+.kg-controls input[type=search]{min-width:220px;padding:8px 10px;border:1px solid #cddcdc;border-radius:6px}
+.kg-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:12px}
+.kg-svg{width:100%;height:auto;max-height:520px;background:#f8fbfb;border:1px solid var(--border);border-radius:10px}
+.kg-edge{stroke:#9db4b8;stroke-width:1.3}
+.kg-edge.kind-plan_result,.kg-edge.kind-observation{stroke-dasharray:5 4}
+.kg-node{cursor:pointer}
+.kg-node circle{fill:#dcebea;stroke:#5f8f93;stroke-width:2}
+.kg-node.type-plan circle,.kg-node.type-configuration circle,.kg-node.type-plan_indicator circle,.kg-node.type-review_item circle,.kg-node.type-site_evidence circle,.kg-node.type-acceptance circle,.kg-node.type-selection circle,.kg-node.type-review circle,.kg-node.type-person circle,.kg-node.type-report circle{fill:#fdf0d6;stroke:#b78120}
+.kg-node.type-documentation_gap circle{fill:#fbe3df;stroke:#b8483c;stroke-dasharray:4 3}
+.kg-node.center circle{stroke-width:4}
+.kg-node.selected circle{stroke:#087f78;stroke-width:5}
+.kg-node text{font-size:12.5px;fill:#25454f;pointer-events:none}
+.kg-node:focus-visible{outline:none}
+.kg-node:focus-visible circle{stroke:#0b6fb3;stroke-width:6}
+.kg-list,.kg-results,.kg-sources,.kg-relations{list-style:none;padding:0;margin:8px 0;display:grid;gap:6px}
+.kg-list button,.kg-results button,.kg-relations button{padding:5px 9px;text-align:left;justify-content:flex-start}
+.kg-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.kg-head h3{margin:0;flex:1 1 180px}
+.kg-details{min-width:0}
+.kg-details code{display:block;white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px}
+.facts{display:grid;grid-template-columns:minmax(120px,1fr) 3fr;gap:6px 12px;margin:10px 0;font-size:12px}
+.facts dt{color:#6a7f86}
+.facts dd{margin:0;overflow-wrap:anywhere}
+.missing{padding:10px 12px;border-left:4px solid #bf3a2f;background:#fcefed;font-size:12px}
+.trace{margin-top:6px;font-size:12px}
+.trace-mode{color:#506d75;margin:4px 0}
+.trace-stale{padding:6px 10px;border-left:4px solid #c18a1a;background:#fdf7e8;margin:4px 0}
+.trace-entry{margin:6px 0 6px 10px}
+.trace-entry pre{max-height:260px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;background:#f4f8f8;padding:8px;border-radius:6px}
+.trace-unresolved,.trace-citations{margin:4px 0;padding-left:18px}
+#serverVerdict:empty{display:none}
+@media(min-width:1500px){.kg-layout{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+@media(max-width:850px){.facts{grid-template-columns:1fr}.kg-controls input[type=search]{min-width:0;width:100%}}
+
+.map-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:12px}
+.map-svg{width:100%;height:auto;max-height:720px;border:1px solid var(--border);border-radius:10px;background:#eef5f6}
+.map-bg{fill:#e4eef0}
+.map-grid{stroke:#b7cbd0;stroke-width:1}
+.map-grid-label{font-size:11px;fill:#5c7880}
+.map-scale{stroke:#25454f;stroke-width:3}
+.map-north{font-size:13px;fill:#25454f}
+.map-tile{opacity:.95}
+.map-footprint{fill:rgba(192,57,43,.18);stroke:#b8483c;stroke-width:2;stroke-dasharray:5 4}
+.map-object{cursor:pointer}
+.map-object circle,.map-object rect{fill:#087f78;stroke:#fff;stroke-width:2}
+.map-object.ring circle{fill:#fff;stroke:#087f78;stroke-width:3;stroke-dasharray:4 3}
+.map-object.diamond rect{fill:#fdf0d6;stroke:#b78120;stroke-width:3}
+.map-object.selected circle,.map-object.selected rect{stroke:#0b3a58;stroke-width:5}
+.map-object text{font-size:13px;fill:#12303b;paint-order:stroke;stroke:#fff;stroke-width:3px}
+.map-object:focus-visible{outline:none}
+.map-object:focus-visible circle,.map-object:focus-visible rect{stroke:#0b6fb3;stroke-width:6}
+@media(min-width:1500px){.map-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.file-list{list-style:none;margin:0 0 6px;padding:0;display:grid;gap:3px;font-size:12px}
+.review-item td input[type=file]{max-width:180px;font-size:11px}
+.source-grid>*{min-width:0}
+.source-card p,.source-card strong{overflow-wrap:anywhere}

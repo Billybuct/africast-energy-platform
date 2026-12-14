@@ -1,0 +1,207 @@
+{
+  "status": "verified",
+  "runs": 30,
+  "execution_steps": 2880,
+  "independent_trajectory_checks": [
+    {
+      "case": "amitie_07_04",
+      "method": "rule",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_07_04",
+      "method": "smart_persistence",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_07_04",
+      "method": "nwp_corrected",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_07_04",
+      "method": "hgb",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_07_04",
+      "method": "lightgbm",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_07_19",
+      "method": "rule",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_07_19",
+      "method": "smart_persistence",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_07_19",
+      "method": "nwp_corrected",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_07_19",
+      "method": "hgb",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_07_19",
+      "method": "lightgbm",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_08_03",
+      "method": "rule",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_08_03",
+      "method": "smart_persistence",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_08_03",
+      "method": "nwp_corrected",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_08_03",
+      "method": "hgb",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_08_03",
+      "method": "lightgbm",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_08_10",
+      "method": "rule",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_08_10",
+      "method": "smart_persistence",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_08_10",
+      "method": "nwp_corrected",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_08_10",
+      "method": "hgb",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_08_10",
+      "method": "lightgbm",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_09_09",
+      "method": "rule",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_09_09",
+      "method": "smart_persistence",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_09_09",
+      "method": "nwp_corrected",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_09_09",
+      "method": "hgb",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_09_09",
+      "method": "lightgbm",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_09_13",
+      "method": "rule",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_09_13",
+      "method": "smart_persistence",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_09_13",
+      "method": "nwp_corrected",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_09_13",
+      "method": "hgb",
+      "steps": 96,
+      "passed": true
+    },
+    {
+      "case": "amitie_09_13",
+      "method": "lightgbm",
+      "steps": 96,
+      "passed": true
+    }
+  ],
+  "new_downloads_verified": 66,
+  "models_retrained": false,
+  "physical_constraints_changed": false,
+  "source_sha256": {
+    "build_report.py": "fd6e99a96583ddcee0f629c9742bdd3fa3f690ac9d6c2d4b9e8439beffc2a32c",
+    "collect_more.py": "6fb0a8a1f632063e4fd8248b6317fe7ddd5eb34b13be7a257c6cdbcd9d762634",
+    "constraint_model.py": "95215869152f629b6144e7397d0c75d351b8cf0d4f4a52c8cd863b69240a5285",
+    "data_contract.py": "ca055d0963a6603cc088c6677bb9ac6643ee066968989e180087cf22572b46ab",
+    "energy_adapter.py": "02bc38e8efa41a221ee513a6f21de19ffb0bb7f21c3716e79b88befebb01979c",
+    "features.py": "c80ecf01be88e1c68b6311e1131acb5ace403b5664a0d0aa7725c622f72f7a1b",
+    "fengyun_data.py": "0a05965890f41ee5eed443f374090cf866232fa455ae55e4a17e6b9baaa0417f",
+    "fengyun_forecast.py": "1c4b37eeb4a1edc3cc0b9349f79e41fa1c96e84c342feeec66f2c465c92b79ca",
+    "freeze_cases.py": "40d8b563381987d907bcff0cfdc3930fb9efd3fbda6874f3955fe8056e836a76",
+    "runtime.py": "0dfb4a5738c217d0082de8a8c88aafb5a6845c7d7aa38b30d524ee63fcdeec67",
+    "run_energy.py": "fd9ec544e1dffcaa8d57ce9ad0fb1ffc80b523306b26a75ebe315d62b3bb3afc",
+    "setup_round.py": "b37566baf91273a4963ed4557bb8cd3d192165af545ea6618f6710bc803a1567",
+    "stable_dispatch.py": "6efa706407d50c530097c94f18b1f31db6925c17dabdf9e693a162447c117a13",
+    "test_stability.py": "c8be53737312548eb75a2dce9d9973a7e49b37212e468149fe0acc8bcc54b278",
+    "verify.py": "878a22c148b91ac123274da8bdf17c153f56c0404eecc56a51f550f4f4dde0b8"
+  }
+}

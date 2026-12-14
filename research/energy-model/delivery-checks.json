@@ -1,0 +1,35 @@
+{
+  "python_tests_passed": 145,
+  "frontend_groups_passed": 9,
+  "research_policy_tests_passed": 4,
+  "research_trajectory_checks": 30,
+  "execution_steps": 2880,
+  "original_tasks_preserved": 15,
+  "live_paid_llm_evaluated": false,
+  "mock_llm_tool_loop_evaluated": true,
+  "health": {
+    "status": "ok",
+    "version": "1.0.0"
+  },
+  "browser_checks": [
+    "zh_en",
+    "forecast_plan",
+    "follow_up_and_refresh",
+    "review_saved_with_input_hash",
+    "load_1_2_recompute",
+    "stale_plan_disabled_on_input_change",
+    "375px_no_horizontal_overflow"
+  ],
+  "app_source_sha256": {
+    "server/energy.py": "6a4f363993055e6d5effb7ec60d01c49824b322f3694744b9160f20e251f5a38",
+    "server/energy_api.py": "097848d8eda3c27904149a03291270367946e734392f0d716b788beb64f3f644",
+    "server/energy_assistant.py": "6ce7df6c24b7511838d3803996f891c2e9689e1903d72e39b2eac9814bdf0fe1",
+    "static/energy.html": "46e635c35963c90a09f588823f917418b7e7d46007cd9076d2451e7e3393a600",
+    "static/energy.js": "394f3e5d5a1dcfe1c43764fafb4ed8bcafe3949e4911b68c87895a63874595f8",
+    "static/energy.css": "0f93e5d5b92b78d50ad221ce24f2cc5995992bb0d06f295b8f9a941467e821af",
+    "server/main.py": "84d7ae130ea1d512038f2ef840f4379e423aaa4f16775d112c73c4e2d45e7ef6",
+    "server/access.py": "d83e6cbf6bfb42ae002a321834f25caf52a84eaec30d8cac74d3bc3aaefcd03b",
+    "static/i18n.js": "2af88d74946774949255b5e4ba8565b4f3c87ffcebeb06156482fa735919a710",
+    "static/index.html": "c2dfad6addd332cf25587801be553eeee3473642fc840df2d6db5f1932ea1ef1"
+  }
+}

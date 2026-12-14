@@ -1,0 +1,77 @@
+{
+  "schema": "africast.fengyun-validation.decision-rule.v1",
+  "registered_on": "2026-11-04",
+  "status": "proposed_default_pending_project_lead_approval",
+  "statement_en": "This file is frozen with the hash that every result records, so a result can be traced to exactly this rule. It was NOT written before any number existed. It was amended during development: the reference floors in windows.minimum_reference were added after the first real baseline numbers showed that night hours, where every method is trivially right, were dominating the 48-hour window; and this statement itself was corrected afterwards, because the earlier wording claimed the rule had been written before any number was computed, which was not true. It has to be frozen again, unchanged, before the first real Fengyun verdict; after that freeze any change is a new rule with a new hash and a new registration.",
+  "amendment_history": [
+    {
+      "date": "2026-11-04",
+      "change": "first version: primary and secondary windows, evidence floors, bootstrap settings, origin selection, fallback handling"
+    },
+    {
+      "date": "2026-11-04",
+      "change": "added windows.minimum_reference (pv_power_kw 0.5, radiation_w_m2 10.0) after a real baseline run showed night hours with exactly zero error being counted in every lead"
+    },
+    {
+      "date": "2026-11-04",
+      "change": "statement corrected: the rule was not written before any number was computed, and the text now says what actually happened"
+    }
+  ],
+  "primary": {
+    "metric": "pv_power_kw",
+    "window_lead_hours": [1, 6],
+    "baseline": "nwp_corrected",
+    "test": "paired_block_bootstrap_mean_absolute_error_difference",
+    "confidence_level": 0.95,
+    "require_interval_below_zero": true
+  },
+  "secondary": {
+    "metric": "pv_power_kw",
+    "window_lead_hours": [1, 48],
+    "baseline": "nwp_corrected",
+    "must_not_worsen": true,
+    "tolerance_kw": 0.0
+  },
+  "minimum_independent_days": 10,
+  "minimum_pairs_short_window": 120,
+  "minimum_pairs_long_window": 200,
+  "minimum_origins_with_candidate": 20,
+  "bootstrap": {
+    "block": "day",
+    "resamples": 2000,
+    "seed": 20261104,
+    "interval": "percentile"
+  },
+  "origins": {
+    "stride_hours": 3,
+    "daytime_clear_sky_minimum_w_m2": 50,
+    "require_truth_at_origin": true
+  },
+  "windows": {
+    "short_leads": [1, 6],
+    "long_leads": [1, 48],
+    "minimum_lead_coverage_short": 6,
+    "minimum_lead_coverage_long": 36,
+    "minimum_reference": {
+      "pv_power_kw": 0.5,
+      "radiation_w_m2": 10.0
+    }
+  },
+  "fallback_handling": {
+    "primary": "exclude_origins_where_the_candidate_fell_back",
+    "sensitivity": "include_origins_where_the_candidate_fell_back_as_zero_difference",
+    "note_en": "Fallbacks are reported, never counted as wins. The primary verdict uses only origins where the candidate actually used samples; the sensitivity analysis repeats the same test with the fallback origins kept in as exactly zero difference."
+  },
+  "verdicts": {
+    "supported": "day count reached, primary interval entirely below zero, secondary point estimate not worse",
+    "not_supported": "enough evidence, but the primary interval is not entirely below zero or the secondary window is worse",
+    "insufficient_evidence": "too few independent days, too few pairs or too few origins where the candidate was used"
+  },
+  "notes_en": [
+    "The blend changes only leads 1 to 6 by construction, so the whole 48-hour window dilutes the effect; that is why it is a secondary condition only.",
+    "Hours inside one day are not independent samples, so the interval comes from a bootstrap that resamples whole days.",
+    "Availability times of satellite samples are assumptions (product creation plus 30 minutes), not a receipt log; the causality check can only be as good as those timestamps.",
+    "Reference values below windows.minimum_reference are left out of the statistics: at night every method is trivially right, and counting those hours would dilute both errors and the difference between them. The per-origin CSV files list the pairs that were used, so those hours are simply absent there.",
+    "The evaluation window is checked against the training manifest of the trained baseline; an overlap with the days it was fitted or selected on is printed as a warning and makes the comparison against nwp_corrected non-independent."
+  ]
+}

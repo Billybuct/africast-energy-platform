@@ -1,0 +1,623 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>48-hour energy dispatch handover</title>
+<style>body{font:14px system-ui,sans-serif;color:#213e46;max-width:1100px;margin:32px auto;padding:0 24px}header{border-bottom:3px solid #147b79;padding-bottom:22px}h1{font-size:28px;margin-bottom:12px}h2{font-size:19px;color:#135e61}.scope{color:#58747b}section{margin:28px 0}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0}.kpi{background:#eff6f5;border:1px solid #cfdfdf;border-radius:9px;padding:17px}.kpi span{display:block;font-size:12px;color:#506d75}.kpi strong{display:block;font-size:25px;margin-top:10px}small{font-size:12px}dl{display:grid;grid-template-columns:minmax(180px,1fr) 3fr;gap:10px}dt{color:#58747b}dd{margin:0;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:11px}th,td{text-align:left;padding:8px 5px;border-bottom:1px solid #dce6e7}th{background:#eff5f5}figure{margin:20px 0;border:1px solid #dce6e7;padding:16px;border-radius:8px}figcaption{font-weight:600}svg{width:100%;height:auto}svg text{font:11px system-ui;fill:#627882}.legend{display:flex;gap:20px;font-size:12px;margin-top:10px}i{display:inline-block;width:10px;height:10px;margin-right:6px}button{float:right;background:#147b79;color:white;border:0;border-radius:5px;padding:10px 18px;cursor:pointer}details{border-top:1px solid #dce6e7;padding:18px 0}summary{cursor:pointer;font-weight:600}.review{border-bottom:1px solid #dce6e7}@media(max-width:700px){.kpis{grid-template-columns:repeat(2,1fr)}dl{grid-template-columns:1fr}}@media print{button{display:none}body{margin:0;max-width:none;padding:0}.kpi,figure{break-inside:avoid}thead{display:table-header-group}tr{break-inside:avoid}}</style></head><body>
+<header><button onclick="window.print()">Print / Save PDF</button><h1>48-hour energy dispatch handover</h1><p class="scope">Historical reference scenario · 48-hour planning · Indian/Mahe local time</p></header>
+<div class="kpis"><article class="kpi"><span>Estimated total cost</span><strong>668.49 <small>USD</small></strong></article><article class="kpi"><span>Forecast PV energy</span><strong>3,625.76 <small>kWh</small></strong></article><article class="kpi"><span>Minimum state of charge</span><strong>35.0% <small></small></strong></article><article class="kpi"><span>Minimum critical-load reserve</span><strong>2.61 <small>h</small></strong></article></div>
+<section><h2>Scenario and input fingerprint</h2><dl><dt>Plan ID</dt><dd>19dadf3a-fda5-4841-8ead-9e3f93395d3b</dd><dt>Created</dt><dd>2026-11-24T02:15:17.324060+00:00</dd><dt>Input fingerprint</dt><dd>2eb1603aaedf4a6612cc0e5a5edd10d4431b8a4cb0ed9d0c8b2adabd2bdc89c8</dd><dt>Historical window</dt><dd>amitie_fy_07_04_noon</dd><dt>Forecast method</dt><dd>fengyun_blend</dd><dt>Load multiplier</dt><dd>1.00</dd><dt>Initial state of charge</dt><dd>60.0%</dd></dl></section>
+
+<section><h2>Dispatch overview</h2><figure><figcaption>Power dispatch overview</figcaption><div class="legend"><span><i style="background:#16a085"></i>PV</span><span><i style="background:#183d59"></i>Fixed load</span><span><i style="background:#c48b24"></i>Diesel</span></div><svg viewBox="0 0 800 224" role="img" aria-label="Power dispatch overview"><title>Power dispatch overview</title><path d="M48 30V180H768" fill="none" stroke="#bbcdd0"/><path d="M48 108H768" stroke="#e3ecee"/><text x="3" y="35">209 kW</text><text x="24" y="184">0</text><polyline fill="none" stroke="#16a085" stroke-width="2.5" points="48.00,35.00 63.32,41.31 78.64,54.97 93.96,75.10 109.28,99.04 124.60,123.32 139.91,151.79 155.23,180.00 170.55,180.00 185.87,180.00 201.19,180.00 216.51,180.00 231.83,180.00 247.15,180.00 262.47,180.00 277.79,180.00 293.11,180.00 308.43,180.00 323.74,134.70 339.06,115.97 354.38,91.52 369.70,68.39 385.02,50.02 400.34,39.12 415.66,36.17 430.98,41.37 446.30,54.87 461.62,77.52 476.94,99.91 492.26,123.05 507.57,151.33 522.89,180.00 538.21,180.00 553.53,180.00 568.85,180.00 584.17,180.00 599.49,180.00 614.81,180.00 630.13,180.00 645.45,180.00 660.77,180.00 676.09,180.00 691.40,134.76 706.72,121.96 722.04,94.97 737.36,68.74 752.68,48.29 768.00,36.53"/><polyline fill="none" stroke="#183d59" stroke-width="2.5" points="48.00,117.69 63.32,117.69 78.64,117.69 93.96,117.69 109.28,117.69 124.60,55.38 139.91,55.38 155.23,55.38 170.55,55.38 185.87,124.61 201.19,124.61 216.51,124.61 231.83,131.54 247.15,131.54 262.47,131.54 277.79,131.54 293.11,131.54 308.43,131.54 323.74,110.77 339.06,110.77 354.38,110.77 369.70,117.69 385.02,117.69 400.34,117.69 415.66,117.69 430.98,117.69 446.30,117.69 461.62,117.69 476.94,117.69 492.26,55.38 507.57,55.38 522.89,55.38 538.21,55.38 553.53,124.61 568.85,124.61 584.17,124.61 599.49,131.54 614.81,131.54 630.13,131.54 645.45,131.54 660.77,131.54 676.09,131.54 691.40,110.77 706.72,110.77 722.04,110.77 737.36,117.69 752.68,117.69 768.00,117.69"/><polyline fill="none" stroke="#c48b24" stroke-width="2.5" points="48.00,180.00 63.32,180.00 78.64,180.00 93.96,180.00 109.28,180.00 124.60,180.00 139.91,42.20 155.23,55.38 170.55,55.38 185.87,180.00 201.19,41.53 216.51,180.00 231.83,180.00 247.15,180.00 262.47,180.00 277.79,180.00 293.11,180.00 308.43,180.00 323.74,180.00 339.06,180.00 354.38,180.00 369.70,180.00 385.02,180.00 400.34,180.00 415.66,180.00 430.98,180.00 446.30,180.00 461.62,180.00 476.94,180.00 492.26,180.00 507.57,46.51 522.89,41.53 538.21,41.53 553.53,180.00 568.85,180.00 584.17,180.00 599.49,41.53 614.81,180.00 630.13,180.00 645.45,180.00 660.77,180.00 676.09,180.00 691.40,180.00 706.72,180.00 722.04,180.00 737.36,180.00 752.68,180.00 768.00,180.00"/><text x="48" y="211">2026-07-04T12:00:00+04:00</text><text x="768" y="211" text-anchor="end">2026-07-06T11:00:00+04:00</text></svg></figure><figure><figcaption>Battery state of charge</figcaption><div class="legend"><span><i style="background:#147b79"></i>Battery state of charge</span></div><svg viewBox="0 0 800 224" role="img" aria-label="Battery state of charge"><title>Battery state of charge</title><path d="M48 30V180H768" fill="none" stroke="#bbcdd0"/><path d="M48 108H768" stroke="#e3ecee"/><text x="3" y="35">100%</text><text x="24" y="184">0</text><polyline fill="none" stroke="#147b79" stroke-width="2.5" points="48.00,80.55 63.32,69.24 78.64,60.40 93.96,55.20 109.28,51.83 124.60,65.44 139.91,57.96 155.23,57.96 170.55,57.96 185.87,69.06 201.19,54.03 216.51,65.13 231.83,74.84 247.15,84.56 262.47,94.27 277.79,103.98 293.11,113.70 308.43,123.41 323.74,128.21 339.06,129.25 354.38,125.77 369.70,116.85 385.02,104.61 400.34,90.40 415.66,75.66 430.98,64.36 446.30,55.50 461.62,50.74 476.94,50.03 492.26,63.59 507.57,56.80 522.89,54.30 538.21,51.79 553.53,62.89 568.85,73.99 584.17,85.09 599.49,68.81 614.81,78.53 630.13,88.24 645.45,97.95 660.77,107.66 676.09,117.38 691.40,122.19 706.72,124.43 722.04,121.57 737.36,115.22 752.68,105.17 768.00,93.00"/><text x="48" y="211">2026-07-04T12:00:00+04:00</text><text x="768" y="211" text-anchor="end">2026-07-06T11:00:00+04:00</text></svg></figure></section>
+<section><h2>Important windows</h2><ul><li>Lowest battery charge: 35.0% at 2026-07-05 08:00 (end of the hour starting 07:00) (about 2.61 h of the assumed critical load).</li><li>Diesel generation 2026-07-04 18:00 to 2026-07-04 21:00 (3 h, peak 199 kW, 559 kWh).</li><li>Diesel generation 2026-07-04 22:00 to 2026-07-04 23:00 (1 h, peak 200 kW, 200 kWh).</li><li>Diesel generation 2026-07-05 18:00 to 2026-07-05 21:00 (3 h, peak 200 kW, 593 kWh).</li><li>Diesel generation 2026-07-06 00:00 to 2026-07-06 01:00 (1 h, peak 200 kW, 200 kWh).</li><li>Water treatment 2026-07-04 12:00 to 2026-07-04 16:00 (4 h, 80 kWh).</li><li>Water treatment 2026-07-05 13:00 to 2026-07-05 17:00 (4 h, 80 kWh).</li><li>Water treatment 2026-07-06 09:00 to 2026-07-06 12:00 (3 h, 60 kWh).</li></ul></section>
+<section><h2>Plan indicators</h2><dl><dt>Estimated total cost (USD)</dt><dd>668.49</dd><dt>Minimum state of charge</dt><dd>35.0%</dd><dt>Final state of charge</dt><dd>60.0%</dd><dt>Minimum critical-load reserve (h)</dt><dd>2.61</dd><dt>Solver optimality gap</dt><dd>0.5%</dd><dt>Maximum constraint residual</dt><dd>0.00</dd><dt>Solve time (s)</dt><dd>0.62</dd><dt>Water energy (kWh)</dt><dd>220.00</dd></dl></section>
+<section><h2>Sources and version</h2><dl><dt>Observation station</dt><dd>Amitie, Praslin</dd><dt>Weather source</dt><dd>GFS via Open-Meteo</dd><dt>Satellite source</dt><dd>EUMETSAT IODC via Open-Meteo</dd><dt>Fengyun used</dt><dd>True</dd><dt>Weather initialization</dt><dd>2026-07-04 00:00:00+00:00</dd><dt>Assumed available time</dt><dd>2026-07-04 06:00:00+00:00</dd><dt>Model SHA256</dt><dd>11f91cfdb6af0113a756906248c8b1e8ddbe0ffee798ebf07d36a164f6d76ab8</dd><dt>Fengyun inputs and experimental status</dt><dd>{
+  &quot;experimental&quot;: true,
+  &quot;recipe_version&quot;: &quot;fy-clear-blend-v1&quot;,
+  &quot;registry_sha256&quot;: &quot;68de2e996da2f92852bef18d305aada1f9d94dabf029f2aa6caf592b73094817&quot;,
+  &quot;availability_basis&quot;: &quot;product_creation_plus_30_minutes_assumed_not_receipt_log&quot;,
+  &quot;fallback_reason&quot;: null,
+  &quot;used_samples&quot;: [
+    {
+      &quot;filename&quot;: &quot;FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704063000_20260704064459_4000M_V0001.NC&quot;,
+      &quot;relative_path&quot;: &quot;raw/2026/07/04/FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704063000_20260704064459_4000M_V0001.NC&quot;,
+      &quot;sha256&quot;: &quot;26a6a57ec0e7bf0a3b6b6af4ccc80edd90db13cff27eb691c5b955c0093d53a8&quot;,
+      &quot;observation_start_utc&quot;: &quot;2026-07-04T06:30:02.354000+00:00&quot;,
+      &quot;observation_end_utc&quot;: &quot;2026-07-04T06:42:54.309000+00:00&quot;,
+      &quot;created_utc&quot;: &quot;2026-07-04T06:51:02+00:00&quot;,
+      &quot;available_time_assumed&quot;: &quot;2026-07-04T07:21:02+00:00&quot;,
+      &quot;historical_received_utc&quot;: null,
+      &quot;ssi_w_m2&quot;: 726.1644897460938,
+      &quot;dqf&quot;: 3,
+      &quot;quality_status&quot;: &quot;good&quot;
+    },
+    {
+      &quot;filename&quot;: &quot;FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704064500_20260704065959_4000M_V0001.NC&quot;,
+      &quot;relative_path&quot;: &quot;raw/2026/07/04/FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704064500_20260704065959_4000M_V0001.NC&quot;,
+      &quot;sha256&quot;: &quot;1e16e8241ff16e2d8b4054c37f126c749913a9803c0110ecfadf56e4afb1eb45&quot;,
+      &quot;observation_start_utc&quot;: &quot;2026-07-04T06:45:02.355000+00:00&quot;,
+      &quot;observation_end_utc&quot;: &quot;2026-07-04T06:57:54.300000+00:00&quot;,
+      &quot;created_utc&quot;: &quot;2026-07-04T07:05:40+00:00&quot;,
+      &quot;available_time_assumed&quot;: &quot;2026-07-04T07:35:40+00:00&quot;,
+      &quot;historical_received_utc&quot;: null,
+      &quot;ssi_w_m2&quot;: 777.8143310546875,
+      &quot;dqf&quot;: 3,
+      &quot;quality_status&quot;: &quot;good&quot;
+    },
+    {
+      &quot;filename&quot;: &quot;FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704070000_20260704071459_4000M_V0001.NC&quot;,
+      &quot;relative_path&quot;: &quot;raw/2026/07/04/FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704070000_20260704071459_4000M_V0001.NC&quot;,
+      &quot;sha256&quot;: &quot;ffce0c8a485a56ed4ecaaa509a7fc57266607a801d6d190ea06eb688db86453b&quot;,
+      &quot;observation_start_utc&quot;: &quot;2026-07-04T07:00:02.345000+00:00&quot;,
+      &quot;observation_end_utc&quot;: &quot;2026-07-04T07:12:54.300000+00:00&quot;,
+      &quot;created_utc&quot;: &quot;2026-07-04T07:21:10+00:00&quot;,
+      &quot;available_time_assumed&quot;: &quot;2026-07-04T07:51:10+00:00&quot;,
+      &quot;historical_received_utc&quot;: null,
+      &quot;ssi_w_m2&quot;: 814.5421142578125,
+      &quot;dqf&quot;: 3,
+      &quot;quality_status&quot;: &quot;good&quot;
+    }
+  ]
+}</dd></dl></section>
+<section><h2>Hourly dispatch details</h2><table><thead><tr><th>Local time</th><th>PV (kW)</th><th>Fixed load (kW)</th><th>Water (kW)</th><th>Diesel (kW)</th><th>Charge (kW)</th><th>Discharge (kW)</th><th>Battery state of charge</th></tr></thead><tbody><tr><td>2026-07-04T12:00:00+04:00</td><td>209.43</td><td>90.00</td><td>20.00</td><td>0.00</td><td>99.43</td><td>0.00</td><td>68.6%</td></tr><tr><td>2026-07-04T13:00:00+04:00</td><td>200.32</td><td>90.00</td><td>20.00</td><td>-0.00</td><td>90.32</td><td>0.00</td><td>76.4%</td></tr><tr><td>2026-07-04T14:00:00+04:00</td><td>180.59</td><td>90.00</td><td>20.00</td><td>0.00</td><td>70.59</td><td>0.00</td><td>82.5%</td></tr><tr><td>2026-07-04T15:00:00+04:00</td><td>151.52</td><td>90.00</td><td>20.00</td><td>0.00</td><td>41.52</td><td>0.00</td><td>86.1%</td></tr><tr><td>2026-07-04T16:00:00+04:00</td><td>116.93</td><td>90.00</td><td>0.00</td><td>0.00</td><td>26.93</td><td>0.00</td><td>88.4%</td></tr><tr><td>2026-07-04T17:00:00+04:00</td><td>81.87</td><td>180.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>98.13</td><td>79.0%</td></tr><tr><td>2026-07-04T18:00:00+04:00</td><td>40.74</td><td>180.00</td><td>0.00</td><td>199.03</td><td>59.77</td><td>-0.00</td><td>84.2%</td></tr><tr><td>2026-07-04T19:00:00+04:00</td><td>0.00</td><td>180.00</td><td>0.00</td><td>180.00</td><td>0.00</td><td>0.00</td><td>84.2%</td></tr><tr><td>2026-07-04T20:00:00+04:00</td><td>0.00</td><td>180.00</td><td>0.00</td><td>180.00</td><td>-0.00</td><td>-0.00</td><td>84.2%</td></tr><tr><td>2026-07-04T21:00:00+04:00</td><td>0.00</td><td>80.00</td><td>0.00</td><td>-0.00</td><td>-0.00</td><td>80.00</td><td>76.5%</td></tr><tr><td>2026-07-04T22:00:00+04:00</td><td>0.00</td><td>80.00</td><td>0.00</td><td>200.00</td><td>120.00</td><td>-0.00</td><td>86.9%</td></tr><tr><td>2026-07-04T23:00:00+04:00</td><td>0.00</td><td>80.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>80.00</td><td>79.2%</td></tr><tr><td>2026-07-05T00:00:00+04:00</td><td>0.00</td><td>70.00</td><td>0.00</td><td>-0.00</td><td>-0.00</td><td>70.00</td><td>72.5%</td></tr><tr><td>2026-07-05T01:00:00+04:00</td><td>0.00</td><td>70.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>70.00</td><td>65.8%</td></tr><tr><td>2026-07-05T02:00:00+04:00</td><td>0.00</td><td>70.00</td><td>0.00</td><td>-0.00</td><td>-0.00</td><td>70.00</td><td>59.1%</td></tr><tr><td>2026-07-05T03:00:00+04:00</td><td>0.00</td><td>70.00</td><td>0.00</td><td>-0.00</td><td>-0.00</td><td>70.00</td><td>52.4%</td></tr><tr><td>2026-07-05T04:00:00+04:00</td><td>0.00</td><td>70.00</td><td>0.00</td><td>0.00</td><td>-0.00</td><td>70.00</td><td>45.7%</td></tr><tr><td>2026-07-05T05:00:00+04:00</td><td>0.00</td><td>70.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>70.00</td><td>39.0%</td></tr><tr><td>2026-07-05T06:00:00+04:00</td><td>65.42</td><td>100.00</td><td>0.00</td><td>-0.00</td><td>0.00</td><td>34.58</td><td>35.7%</td></tr><tr><td>2026-07-05T07:00:00+04:00</td><td>92.48</td><td>100.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>7.52</td><td>35.0%</td></tr><tr><td>2026-07-05T08:00:00+04:00</td><td>127.80</td><td>100.00</td><td>0.00</td><td>-0.00</td><td>27.80</td><td>0.00</td><td>37.4%</td></tr><tr><td>2026-07-05T09:00:00+04:00</td><td>161.20</td><td>90.00</td><td>0.00</td><td>0.00</td><td>71.20</td><td>0.00</td><td>43.5%</td></tr><tr><td>2026-07-05T10:00:00+04:00</td><td>187.74</td><td>90.00</td><td>0.00</td><td>0.00</td><td>97.74</td><td>0.00</td><td>52.0%</td></tr><tr><td>2026-07-05T11:00:00+04:00</td><td>203.48</td><td>90.00</td><td>0.00</td><td>0.00</td><td>113.48</td><td>0.00</td><td>61.8%</td></tr><tr><td>2026-07-05T12:00:00+04:00</td><td>207.74</td><td>90.00</td><td>0.00</td><td>0.00</td><td>117.74</td><td>0.00</td><td>72.0%</td></tr><tr><td>2026-07-05T13:00:00+04:00</td><td>200.23</td><td>90.00</td><td>20.00</td><td>0.00</td><td>90.23</td><td>0.00</td><td>79.8%</td></tr><tr><td>2026-07-05T14:00:00+04:00</td><td>180.74</td><td>90.00</td><td>20.00</td><td>0.00</td><td>70.74</td><td>0.00</td><td>85.9%</td></tr><tr><td>2026-07-05T15:00:00+04:00</td><td>148.01</td><td>90.00</td><td>20.00</td><td>0.00</td><td>38.01</td><td>0.00</td><td>89.1%</td></tr><tr><td>2026-07-05T16:00:00+04:00</td><td>115.69</td><td>90.00</td><td>20.00</td><td>0.00</td><td>5.69</td><td>0.00</td><td>89.6%</td></tr><tr><td>2026-07-05T17:00:00+04:00</td><td>82.26</td><td>180.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>97.74</td><td>80.3%</td></tr><tr><td>2026-07-05T18:00:00+04:00</td><td>41.41</td><td>180.00</td><td>0.00</td><td>192.81</td><td>54.22</td><td>0.00</td><td>85.0%</td></tr><tr><td>2026-07-05T19:00:00+04:00</td><td>0.00</td><td>180.00</td><td>0.00</td><td>200.00</td><td>20.00</td><td>0.00</td><td>86.7%</td></tr><tr><td>2026-07-05T20:00:00+04:00</td><td>0.00</td><td>180.00</td><td>0.00</td><td>200.00</td><td>20.00</td><td>-0.00</td><td>88.4%</td></tr><tr><td>2026-07-05T21:00:00+04:00</td><td>0.00</td><td>80.00</td><td>0.00</td><td>0.00</td><td>-0.00</td><td>80.00</td><td>80.8%</td></tr><tr><td>2026-07-05T22:00:00+04:00</td><td>0.00</td><td>80.00</td><td>0.00</td><td>0.00</td><td>-0.00</td><td>80.00</td><td>73.1%</td></tr><tr><td>2026-07-05T23:00:00+04:00</td><td>0.00</td><td>80.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>80.00</td><td>65.5%</td></tr><tr><td>2026-07-06T00:00:00+04:00</td><td>0.00</td><td>70.00</td><td>0.00</td><td>200.00</td><td>130.00</td><td>-0.00</td><td>76.7%</td></tr><tr><td>2026-07-06T01:00:00+04:00</td><td>0.00</td><td>70.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>70.00</td><td>70.0%</td></tr><tr><td>2026-07-06T02:00:00+04:00</td><td>0.00</td><td>70.00</td><td>0.00</td><td>0.00</td><td>-0.00</td><td>70.00</td><td>63.3%</td></tr><tr><td>2026-07-06T03:00:00+04:00</td><td>0.00</td><td>70.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>70.00</td><td>56.6%</td></tr><tr><td>2026-07-06T04:00:00+04:00</td><td>0.00</td><td>70.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>70.00</td><td>49.9%</td></tr><tr><td>2026-07-06T05:00:00+04:00</td><td>0.00</td><td>70.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>70.00</td><td>43.2%</td></tr><tr><td>2026-07-06T06:00:00+04:00</td><td>65.34</td><td>100.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>34.66</td><td>39.9%</td></tr><tr><td>2026-07-06T07:00:00+04:00</td><td>83.83</td><td>100.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>16.17</td><td>38.3%</td></tr><tr><td>2026-07-06T08:00:00+04:00</td><td>122.82</td><td>100.00</td><td>0.00</td><td>0.00</td><td>22.82</td><td>0.00</td><td>40.3%</td></tr><tr><td>2026-07-06T09:00:00+04:00</td><td>160.71</td><td>90.00</td><td>20.00</td><td>0.00</td><td>50.71</td><td>0.00</td><td>44.7%</td></tr><tr><td>2026-07-06T10:00:00+04:00</td><td>190.24</td><td>90.00</td><td>20.00</td><td>0.00</td><td>80.24</td><td>0.00</td><td>51.6%</td></tr><tr><td>2026-07-06T11:00:00+04:00</td><td>207.22</td><td>90.00</td><td>20.00</td><td>0.00</td><td>97.22</td><td>0.00</td><td>60.0%</td></tr></tbody></table></section>
+<section><h2>Review readiness</h2><p><strong>Incomplete: Open items: Input availability, Facility parameter applicability, Fengyun experimental input, Equipment availability, Fuel stock, Critical load, Temporary load, Maintenance, Water requirement.</strong></p><p><small>Parameter source: case_spec.json 0.1-design (SHA256 81e5d16bc2d6be456dec71a46e54af420e5ca93bd1e2f4255e6e7db89f14a489)</small></p></section><section><h2>Review items</h2><h3>Input review</h3><ul><li><strong>[Unverified] Input availability</strong> — Forecast run 2026-07-04 00:00 is assumed available at 2026-07-04 06:00; no receipt record confirms this.<br><small>Automatic check · System · Completion criterion: A receipt record proves when the input became available.</small></li><li><strong>[Passed] Plan validity interval</strong> — 48 consecutive hourly rows from 2026-07-04 12:00 to 2026-07-06 11:00 (inclusive).<br><small>Automatic check · System · Completion criterion: 48 consecutive hourly rows starting at the plan origin.</small></li><li><strong>[Passed] Missing data and fallback</strong> — No forecast hour used the clear-sky fallback.<br><small>Automatic check · System · Completion criterion: No fallback hours.</small></li><li><strong>[Passed] Facility parameters match the case specification</strong> — All 8 facility parameters equal the case specification.<br><small>Automatic check · System · Completion criterion: Every parameter equals the specification value.</small></li><li><strong>[Unverified] Facility parameter applicability</strong> — Reference facility (synthetic reference, not measured site assets), scope &quot;historical_reference&quot;; not confirmed against a real site.<br><small>Automatic check · System · Completion criterion: An authorized real facility has been configured and verified.</small></li><li><strong>[Unverified] Fengyun experimental input</strong> — The Fengyun experimental method used the samples: FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704063000_20260704064459_4000M_V0001.NC, FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704064500_20260704065959_4000M_V0001.NC, FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704070000_20260704071459_4000M_V0001.NC. Availability is assumed (creation plus 30 minutes) with no receipt record; the skill of recipe fy-clear-blend-v1 is not yet validated over several days.<br><small>Automatic check · System · Completion criterion: Receipt records prove when each sample was available and the skill of the method is validated over several days.</small></li></ul><h3>Numerical-plan review</h3><ul><li><strong>[Passed] Power balance</strong> — Power balances in every hour.<br><small>Automatic check · System · Completion criterion: No unserved load; any surplus does not exceed that hour&#x27;s PV (curtailed).</small></li><li><strong>[Passed] Battery state-of-charge limits</strong> — Charge stays within 35.0%–90.0% (lowest 35.0%, highest 89.6%).<br><small>Automatic check · System · Completion criterion: Every hour is within the limits.</small></li><li><strong>[Passed] State-of-charge evolution</strong> — Each hour&#x27;s energy change matches charging and discharging after efficiency; largest error 6.82e-13 kWh.<br><small>Automatic check · System · Completion criterion: Energy error not above 0.05 kWh.</small></li><li><strong>[Passed] Water-task completion</strong> — 1 complete day(s) each deliver 80.00 kWh (80.00 kWh in total).<br><small>Automatic check · System · Completion criterion: Each complete day equals the specified energy.</small></li><li><strong>[Passed] Terminal energy</strong> — End charge 60.0%, required 60.0%: matches.<br><small>Automatic check · System · Completion criterion: End charge equals the specified value.</small></li><li><strong>[Passed] Critical-load reserve</strong> — Reserve = (minimum charge − physical floor) × capacity × discharge efficiency ÷ critical load = (35.0% − 20.0%) × 1100 kWh × 0.95 ÷ 60 kW = 2.61 h; matches the plan value of 2.61 h.<br><small>Automatic check · System · Completion criterion: The recomputed reserve equals the value recorded in the plan.</small></li><li><strong>[Passed] Solver quality</strong> — Converged with a 0.51% gap and a constraint residual of 6.82e-13.<br><small>Automatic check · System · Completion criterion: Converged and residual not above 0.0001.</small></li></ul><h3>Site confirmation</h3><ul><li><strong>[Unconfirmed] Equipment availability</strong> — No site evidence recorded yet; record the observation, its time and who supplied it.<br><small>Operator confirmation · Site operator · Completion criterion: An observation of the equipment state and its source is recorded.</small></li><li><strong>[Unconfirmed] Fuel stock</strong> — No site evidence recorded yet; record the observation, its time and who supplied it.<br><small>Operator confirmation · Site operator · Completion criterion: A measured fuel quantity (litres), its time and its source are recorded.</small></li><li><strong>[Unconfirmed] Critical load</strong> — No site evidence recorded yet; record the observation, its time and who supplied it.<br><small>Operator confirmation · Site operator · Completion criterion: A measured critical load (kW), its time and its source are recorded and compared with the plan assumption.</small></li><li><strong>[Unconfirmed] Temporary load</strong> — No site evidence recorded yet; record the observation, its time and who supplied it.<br><small>Operator confirmation · Site operator · Completion criterion: A temporary load (kW, 0 if none), its time and its source are recorded.</small></li><li><strong>[Unconfirmed] Maintenance</strong> — No site evidence recorded yet; record the observation, its time and who supplied it.<br><small>Operator confirmation · Site operator · Completion criterion: An observation of the maintenance schedule and its source is recorded.</small></li><li><strong>[Unconfirmed] Water requirement</strong> — No site evidence recorded yet; record the observation, its time and who supplied it.<br><small>Operator confirmation · Site operator · Completion criterion: An observation of the water requirement and its source is recorded.</small></li></ul></section><section><h2>Site evidence records</h2><p>No site evidence recorded.</p></section>
+<section><h2>Configuration and source usage</h2><dl><dt>Facility configuration</dt><dd>SC-PRASLIN-OFFGRID-001 · 0.1-design · SHA256 81e5d16bc2d6be45…</dd><dt>Knowledge graph version</dt><dd>440963464d62</dd></dl><ul><li>GFS forecast: Used (GFS via Open-Meteo)</li><li>EUMETSAT IODC satellite: Used (EUMETSAT IODC via Open-Meteo)</li><li>FY-4B AGRI L2 SSR (Fengyun): Used</li></ul></section>
+<section><h2>Assistant answers and their citations</h2><p>No assistant answers were recorded for this plan.</p></section>
+<section><h2>Reviews</h2><p>No reviews recorded</p></section>
+<section><h2>Outstanding actions</h2><ul><li>Adopt a plan and record the rationale.</li><li>Complete the operator review.</li></ul></section>
+<details><summary>Provenance, quality and technical details</summary><pre>{
+  &quot;scope&quot;: &quot;historical_reference&quot;,
+  &quot;origin&quot;: &quot;2026-07-04T12:00:00+04:00&quot;,
+  &quot;timezone&quot;: &quot;Indian/Mahe&quot;,
+  &quot;feasible&quot;: true,
+  &quot;quality&quot;: &quot;converged&quot;,
+  &quot;source&quot;: {
+    &quot;station&quot;: &quot;Amitie, Praslin&quot;,
+    &quot;latitude&quot;: -4.321022,
+    &quot;longitude&quot;: 55.693361,
+    &quot;weather&quot;: &quot;GFS via Open-Meteo&quot;,
+    &quot;satellite&quot;: &quot;EUMETSAT IODC via Open-Meteo&quot;,
+    &quot;fengyun_used&quot;: true,
+    &quot;run_init_time&quot;: &quot;2026-07-04 00:00:00+00:00&quot;,
+    &quot;run_available_assumed&quot;: &quot;2026-07-04 06:00:00+00:00&quot;,
+    &quot;delay_basis&quot;: &quot;GFS init+6h; satellite interval end+2h; assumed, not receipt logs&quot;,
+    &quot;model_sha256&quot;: &quot;11f91cfdb6af0113a756906248c8b1e8ddbe0ffee798ebf07d36a164f6d76ab8&quot;,
+    &quot;forecast_manifest_sha256&quot;: &quot;94cfd63f53a7ca96cbb94140f1c3d29f61625c460884707d23b3f38adf90181a&quot;,
+    &quot;fengyun&quot;: {
+      &quot;recipe_version&quot;: &quot;fy-clear-blend-v1&quot;,
+      &quot;experimental&quot;: true,
+      &quot;used&quot;: true,
+      &quot;fallback_reason&quot;: null,
+      &quot;origin_utc&quot;: &quot;2026-07-04T08:00:00+00:00&quot;,
+      &quot;used_samples&quot;: [
+        {
+          &quot;filename&quot;: &quot;FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704063000_20260704064459_4000M_V0001.NC&quot;,
+          &quot;relative_path&quot;: &quot;raw/2026/07/04/FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704063000_20260704064459_4000M_V0001.NC&quot;,
+          &quot;sha256&quot;: &quot;26a6a57ec0e7bf0a3b6b6af4ccc80edd90db13cff27eb691c5b955c0093d53a8&quot;,
+          &quot;observation_start_utc&quot;: &quot;2026-07-04T06:30:02.354000+00:00&quot;,
+          &quot;observation_end_utc&quot;: &quot;2026-07-04T06:42:54.309000+00:00&quot;,
+          &quot;created_utc&quot;: &quot;2026-07-04T06:51:02+00:00&quot;,
+          &quot;available_time_assumed&quot;: &quot;2026-07-04T07:21:02+00:00&quot;,
+          &quot;historical_received_utc&quot;: null,
+          &quot;ssi_w_m2&quot;: 726.1644897460938,
+          &quot;dqf&quot;: 3,
+          &quot;quality_status&quot;: &quot;good&quot;
+        },
+        {
+          &quot;filename&quot;: &quot;FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704064500_20260704065959_4000M_V0001.NC&quot;,
+          &quot;relative_path&quot;: &quot;raw/2026/07/04/FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704064500_20260704065959_4000M_V0001.NC&quot;,
+          &quot;sha256&quot;: &quot;1e16e8241ff16e2d8b4054c37f126c749913a9803c0110ecfadf56e4afb1eb45&quot;,
+          &quot;observation_start_utc&quot;: &quot;2026-07-04T06:45:02.355000+00:00&quot;,
+          &quot;observation_end_utc&quot;: &quot;2026-07-04T06:57:54.300000+00:00&quot;,
+          &quot;created_utc&quot;: &quot;2026-07-04T07:05:40+00:00&quot;,
+          &quot;available_time_assumed&quot;: &quot;2026-07-04T07:35:40+00:00&quot;,
+          &quot;historical_received_utc&quot;: null,
+          &quot;ssi_w_m2&quot;: 777.8143310546875,
+          &quot;dqf&quot;: 3,
+          &quot;quality_status&quot;: &quot;good&quot;
+        },
+        {
+          &quot;filename&quot;: &quot;FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704070000_20260704071459_4000M_V0001.NC&quot;,
+          &quot;relative_path&quot;: &quot;raw/2026/07/04/FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704070000_20260704071459_4000M_V0001.NC&quot;,
+          &quot;sha256&quot;: &quot;ffce0c8a485a56ed4ecaaa509a7fc57266607a801d6d190ea06eb688db86453b&quot;,
+          &quot;observation_start_utc&quot;: &quot;2026-07-04T07:00:02.345000+00:00&quot;,
+          &quot;observation_end_utc&quot;: &quot;2026-07-04T07:12:54.300000+00:00&quot;,
+          &quot;created_utc&quot;: &quot;2026-07-04T07:21:10+00:00&quot;,
+          &quot;available_time_assumed&quot;: &quot;2026-07-04T07:51:10+00:00&quot;,
+          &quot;historical_received_utc&quot;: null,
+          &quot;ssi_w_m2&quot;: 814.5421142578125,
+          &quot;dqf&quot;: 3,
+          &quot;quality_status&quot;: &quot;good&quot;
+        }
+      ],
+      &quot;hourly&quot;: [
+        {
+          &quot;lead_hours&quot;: 1,
+          &quot;weight&quot;: 0.13833681940394754,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T08:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-04T09:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 721.1023300877996,
+          &quot;candidate_ghi_w_m2&quot;: 738.7443439389307,
+          &quot;fallback_reason&quot;: null
+        },
+        {
+          &quot;lead_hours&quot;: 2,
+          &quot;weight&quot;: 0.08390552233562373,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T09:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-04T10:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 691.1430337868427,
+          &quot;candidate_ghi_w_m2&quot;: 700.9503477624282,
+          &quot;fallback_reason&quot;: null
+        },
+        {
+          &quot;lead_hours&quot;: 3,
+          &quot;weight&quot;: 0.050891271815758955,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T10:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-04T11:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 616.2447930344503,
+          &quot;candidate_ghi_w_m2&quot;: 620.8430647387594,
+          &quot;fallback_reason&quot;: null
+        },
+        {
+          &quot;lead_hours&quot;: 4,
+          &quot;weight&quot;: 0.03086711666802723,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T11:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-04T12:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 505.52565453091364,
+          &quot;candidate_ghi_w_m2&quot;: 506.9426317311396,
+          &quot;fallback_reason&quot;: null
+        },
+        {
+          &quot;lead_hours&quot;: 5,
+          &quot;weight&quot;: 0.01872185263608538,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T12:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-04T13:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 368.7549540265449,
+          &quot;candidate_ghi_w_m2&quot;: 368.47268762536925,
+          &quot;fallback_reason&quot;: null
+        },
+        {
+          &quot;lead_hours&quot;: 6,
+          &quot;weight&quot;: 0.01135537763040757,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T13:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-04T14:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 223.51749587190574,
+          &quot;candidate_ghi_w_m2&quot;: 222.45639121298194,
+          &quot;fallback_reason&quot;: null
+        },
+        {
+          &quot;lead_hours&quot;: 7,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T14:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-04T15:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 146.66538796945093,
+          &quot;candidate_ghi_w_m2&quot;: 146.66538796945093,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 8,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T15:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-04T16:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 9,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T16:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-04T17:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 10,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T17:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-04T18:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 11,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T18:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-04T19:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 12,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T19:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-04T20:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 13,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T20:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-04T21:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 14,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T21:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-04T22:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 15,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T22:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-04T23:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 16,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-04T23:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T00:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 17,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T00:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T01:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 18,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T01:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T02:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 19,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T02:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T03:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 155.13214561972137,
+          &quot;candidate_ghi_w_m2&quot;: 155.13214561972137,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 20,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T03:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T04:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 262.59483887315395,
+          &quot;candidate_ghi_w_m2&quot;: 262.59483887315395,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 21,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T04:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T05:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 405.8784298777307,
+          &quot;candidate_ghi_w_m2&quot;: 405.8784298777307,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 22,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T05:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T06:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 534.182372731829,
+          &quot;candidate_ghi_w_m2&quot;: 534.182372731829,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 23,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T06:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T07:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 633.829597385012,
+          &quot;candidate_ghi_w_m2&quot;: 633.829597385012,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 24,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T07:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T08:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 693.7481899869259,
+          &quot;candidate_ghi_w_m2&quot;: 693.7481899869259,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 25,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T08:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T09:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 709.3791271874252,
+          &quot;candidate_ghi_w_m2&quot;: 709.3791271874252,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 26,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T09:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T10:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 679.4198308864682,
+          &quot;candidate_ghi_w_m2&quot;: 679.4198308864682,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 27,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T10:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T11:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 606.4754572841382,
+          &quot;candidate_ghi_w_m2&quot;: 606.4754572841382,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 28,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T11:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T12:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 487.28956113033115,
+          &quot;candidate_ghi_w_m2&quot;: 487.28956113033115,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 29,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T12:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T13:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 360.9394854262953,
+          &quot;candidate_ghi_w_m2&quot;: 360.9394854262953,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 30,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T13:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T14:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 221.56362872184332,
+          &quot;candidate_ghi_w_m2&quot;: 221.56362872184332,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 31,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T14:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T15:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 146.66538796945093,
+          &quot;candidate_ghi_w_m2&quot;: 146.66538796945093,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 32,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T15:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T16:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 33,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T16:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T17:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 34,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T17:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T18:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 35,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T18:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T19:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 36,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T19:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T20:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 37,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T20:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T21:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 38,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T21:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T22:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 39,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T22:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-05T23:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 40,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-05T23:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-06T00:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 41,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-06T00:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-06T01:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 42,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-06T01:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-06T02:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;candidate_ghi_w_m2&quot;: 144.7115208193885,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 43,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-06T02:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-06T03:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 153.82956751967976,
+          &quot;candidate_ghi_w_m2&quot;: 153.82956751967976,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 44,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-06T03:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-06T04:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 239.148433072405,
+          &quot;candidate_ghi_w_m2&quot;: 239.148433072405,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 45,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-06T04:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-06T05:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 390.89878172725224,
+          &quot;candidate_ghi_w_m2&quot;: 390.89878172725224,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 46,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-06T05:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-06T06:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 530.2746384317043,
+          &quot;candidate_ghi_w_m2&quot;: 530.2746384317043,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 47,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-06T06:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-06T07:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 638.3886207351576,
+          &quot;candidate_ghi_w_m2&quot;: 638.3886207351576,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        },
+        {
+          &quot;lead_hours&quot;: 48,
+          &quot;weight&quot;: 0.0,
+          &quot;interval_start_utc&quot;: &quot;2026-07-06T07:00:00+00:00&quot;,
+          &quot;interval_end_utc&quot;: &quot;2026-07-06T08:00:00+00:00&quot;,
+          &quot;baseline_ghi_w_m2&quot;: 701.5636585871755,
+          &quot;candidate_ghi_w_m2&quot;: 701.5636585871755,
+          &quot;fallback_reason&quot;: &quot;outside_blend_horizon&quot;
+        }
+      ],
+      &quot;availability_basis&quot;: &quot;product_creation_plus_30_minutes_assumed_not_receipt_log&quot;,
+      &quot;parameters&quot;: {
+        &quot;minimum_samples&quot;: 3,
+        &quot;minimum_span_minutes&quot;: 25,
+        &quot;maximum_age_minutes&quot;: 120,
+        &quot;maximum_lead_hours&quot;: 6,
+        &quot;initial_weight&quot;: 0.5,
+        &quot;lead_decay_hours&quot;: 2,
+        &quot;age_decay_hours&quot;: 1
+      },
+      &quot;registry_sha256&quot;: &quot;68de2e996da2f92852bef18d305aada1f9d94dabf029f2aa6caf592b73094817&quot;,
+      &quot;pixel&quot;: {
+        &quot;row_zero_based&quot;: 1485,
+        &quot;column_zero_based&quot;: 245,
+        &quot;latitude&quot;: -4.323345680843957,
+        &quot;longitude&quot;: 55.713599743489716,
+        &quot;station_distance_km&quot;: 2.258874683874344
+      },
+      &quot;processor_version&quot;: &quot;fy4b-ssr-amitie-v1&quot;,
+      &quot;lut&quot;: {
+        &quot;relative_path&quot;: &quot;auxiliary/FY4B-_DISK_1050E_GEO_NOM_LUT_20240227000000_4000M_V0001.raw&quot;,
+        &quot;sha256&quot;: &quot;59372f53a55bb7925008ed922c4b40f8ac72146e253e922af599560fdec51182&quot;
+      },
+      &quot;clear_sky_index&quot;: 0.9290255311466219,
+      &quot;latest_age_hours&quot;: 0.7849166666666666
+    },
+    &quot;fengyun_code_sha256&quot;: {
+      &quot;fengyun_data.py&quot;: &quot;0a05965890f41ee5eed443f374090cf866232fa455ae55e4a17e6b9baaa0417f&quot;,
+      &quot;fengyun_forecast.py&quot;: &quot;1c4b37eeb4a1edc3cc0b9349f79e41fa1c96e84c342feeec66f2c465c92b79ca&quot;,
+      &quot;run_energy.py&quot;: &quot;fd9ec544e1dffcaa8d57ce9ad0fb1ffc80b523306b26a75ebe315d62b3bb3afc&quot;
+    }
+  },
+  &quot;assumptions&quot;: {
+    &quot;pv_dc_kwp&quot;: 360,
+    &quot;pv_ac_kw&quot;: 300,
+    &quot;battery_kwh&quot;: 1100,
+    &quot;diesel_units_kw&quot;: [
+      200,
+      200
+    ],
+    &quot;fuel_usd_l&quot;: 1.25,
+    &quot;battery_wear_usd_kwh&quot;: 0.05,
+    &quot;critical_load_kw&quot;: 60,
+    &quot;facility&quot;: &quot;synthetic reference, not measured site assets&quot;,
+    &quot;terminal_soc&quot;: 0.6
+  },
+  &quot;attempts&quot;: [
+    {
+      &quot;feasible&quot;: true,
+      &quot;objective_usd&quot;: 668.491679202609,
+      &quot;solver_status&quot;: 0,
+      &quot;mip_gap&quot;: 0.005103522883809496,
+      &quot;max_constraint_residual&quot;: 6.821210263296962e-13,
+      &quot;solver_message&quot;: &quot;Optimization terminated successfully. (HiGHS Status 7: Optimal)&quot;,
+      &quot;budget_seconds&quot;: 1.5,
+      &quot;elapsed_seconds&quot;: 0.625,
+      &quot;accepted_feasible&quot;: true
+    }
+  ]
+}</pre></details>
+</body></html>

@@ -1,0 +1,1483 @@
+{
+  "schema": "africast.fengyun-validation.result.v1",
+  "tool": {
+    "name": "fengyun_validation",
+    "code_digest": "d27e01072ee0c591bc0f36ab9dd9fa9bd98bfa062d58dfbd4523e718c4e3fc19",
+    "recipe_version": "fy-clear-blend-v1"
+  },
+  "run": {
+    "mode": "synthetic",
+    "case": "synthetic clear-sky-index series (known truth)",
+    "synthetic": true,
+    "evaluation_window": {
+      "start": "2027-01-11T00:00:00+00:00",
+      "end": "2027-02-19T23:00:00+00:00"
+    },
+    "origin_stride_hours": 3,
+    "origins_selected": 120,
+    "origins_evaluated": 120
+  },
+  "inputs": {
+    "synthetic/generator_parameters": "68e5f1613d6f3648b165c1b88ccd66c4201676d9af2e2fc7fac64538c225025a",
+    "synthetic/truth_index_series": "19b0da5a6f59950c145aa9e4a4e7f51f6f7d5a6abde294ba312ed64fac34998a",
+    "synthetic/registry": "637094e2fe878901625081619219b5eb493225aa816c96189e94572a6cf939c5",
+    "synthetic/observations": "2a93ad33b92642ecef18cb7447ed889563b033638972ad16e55f98a0e9751660",
+    "corrector/linear_recalibration": "a=0.488417697315;b=0.062113454391",
+    "research/features.py": "c80ecf01be88e1c68b6311e1131acb5ace403b5664a0d0aa7725c622f72f7a1b",
+    "research/fengyun_forecast.py": "1c4b37eeb4a1edc3cc0b9349f79e41fa1c96e84c342feeec66f2c465c92b79ca",
+    "research/fengyun_data.py": "0a05965890f41ee5eed443f374090cf866232fa455ae55e4a17e6b9baaa0417f",
+    "research/run_energy.py": "fd9ec544e1dffcaa8d57ce9ad0fb1ffc80b523306b26a75ebe315d62b3bb3afc",
+    "research/energy_adapter.py": "02bc38e8efa41a221ee513a6f21de19ffb0bb7f21c3716e79b88befebb01979c",
+    "research/data_contract.py": "ca055d0963a6603cc088c6677bb9ac6643ee066968989e180087cf22572b46ab",
+    "research/forecast_archive_manifest.json": "94cfd63f53a7ca96cbb94140f1c3d29f61625c460884707d23b3f38adf90181a",
+    "research/outputs/training_manifest.json": "7608d1a32a21d3f482c5f34cbe566578bc6f97b71b8a49a7e0e610f6c4ed9959",
+    "legacy/data_model.py": "66552fee83ae22f0aba503e48495b3f3490bbd0fa00b5a1809cbe538483cad68"
+  },
+  "decision_rule": {
+    "rule_sha256": "b4d1775ab44e5342c7d0d3c15b9c72fe273dff108504f94e3530c1750c2ca09a",
+    "rule_content_sha256": "3276b7a9dcebf5ed1fa23bc3a0a44015ded22562ee0eeb43e8c8e9dc9926e37b",
+    "registered_on": "2026-11-04",
+    "status": "proposed_default_pending_project_lead_approval",
+    "statement_en": "This file is frozen with the hash that every result records, so a result can be traced to exactly this rule. It was NOT written before any number existed. It was amended during development: the reference floors in windows.minimum_reference were added after the first real baseline numbers showed that night hours, where every method is trivially right, were dominating the 48-hour window; and this statement itself was corrected afterwards, because the earlier wording claimed the rule had been written before any number was computed, which was not true. It has to be frozen again, unchanged, before the first real Fengyun verdict; after that freeze any change is a new rule with a new hash and a new registration.",
+    "amendment_history": [
+      {
+        "date": "2026-11-04",
+        "change": "first version: primary and secondary windows, evidence floors, bootstrap settings, origin selection, fallback handling"
+      },
+      {
+        "date": "2026-11-04",
+        "change": "added windows.minimum_reference (pv_power_kw 0.5, radiation_w_m2 10.0) after a real baseline run showed night hours with exactly zero error being counted in every lead"
+      },
+      {
+        "date": "2026-11-04",
+        "change": "statement corrected: the rule was not written before any number was computed, and the text now says what actually happened"
+      }
+    ],
+    "minimum_independent_days": 10,
+    "minimum_origins_with_candidate": 20,
+    "minimum_pairs_short_window": 120,
+    "minimum_pairs_long_window": 200,
+    "bootstrap": {
+      "block": "day",
+      "resamples": 2000,
+      "seed": 20261104,
+      "interval": "percentile"
+    },
+    "primary": {
+      "metric": "pv_power_kw",
+      "window_lead_hours": [
+        1,
+        6
+      ],
+      "baseline": "nwp_corrected",
+      "test": "paired_block_bootstrap_mean_absolute_error_difference",
+      "confidence_level": 0.95,
+      "require_interval_below_zero": true
+    },
+    "secondary": {
+      "metric": "pv_power_kw",
+      "window_lead_hours": [
+        1,
+        48
+      ],
+      "baseline": "nwp_corrected",
+      "must_not_worsen": true,
+      "tolerance_kw": 0.0
+    },
+    "windows": {
+      "short_leads": [
+        1,
+        6
+      ],
+      "long_leads": [
+        1,
+        48
+      ],
+      "minimum_lead_coverage_short": 6,
+      "minimum_lead_coverage_long": 36,
+      "minimum_reference": {
+        "pv_power_kw": 0.5,
+        "radiation_w_m2": 10.0
+      }
+    },
+    "origins": {
+      "stride_hours": 3,
+      "daytime_clear_sky_minimum_w_m2": 50.0,
+      "require_truth_at_origin": true
+    },
+    "fallback_handling": {
+      "primary": "exclude_origins_where_the_candidate_fell_back",
+      "sensitivity": "include_origins_where_the_candidate_fell_back_as_zero_difference",
+      "note_en": "Fallbacks are reported, never counted as wins. The primary verdict uses only origins where the candidate actually used samples; the sensitivity analysis repeats the same test with the fallback origins kept in as exactly zero difference."
+    },
+    "verdicts": {
+      "supported": "day count reached, primary interval entirely below zero, secondary point estimate not worse",
+      "not_supported": "enough evidence, but the primary interval is not entirely below zero or the secondary window is worse",
+      "insufficient_evidence": "too few independent days, too few pairs or too few origins where the candidate was used"
+    },
+    "notes_en": [
+      "The blend changes only leads 1 to 6 by construction, so the whole 48-hour window dilutes the effect; that is why it is a secondary condition only.",
+      "Hours inside one day are not independent samples, so the interval comes from a bootstrap that resamples whole days.",
+      "Availability times of satellite samples are assumptions (product creation plus 30 minutes), not a receipt log; the causality check can only be as good as those timestamps.",
+      "Reference values below windows.minimum_reference are left out of the statistics: at night every method is trivially right, and counting those hours would dilute both errors and the difference between them. The per-origin CSV files list the pairs that were used, so those hours are simply absent there.",
+      "The evaluation window is checked against the training manifest of the trained baseline; an overlap with the days it was fitted or selected on is printed as a warning and makes the comparison against nwp_corrected non-independent."
+    ]
+  },
+  "data": {
+    "origins_evaluated": 120,
+    "origins_with_candidate": 120,
+    "origins_with_fallback": 0,
+    "fallback_reasons": {},
+    "skipped_origins": {},
+    "independent_days_short_window": 40,
+    "independent_days_long_window": 40,
+    "independent_days_with_candidate": 40,
+    "origins_dropped_for_coverage": {
+      "pv_power_kw": 0,
+      "radiation_w_m2": 0
+    },
+    "pairs_excluded_below_reference": {
+      "pv_power_kw": 2847,
+      "radiation_w_m2": 3120
+    },
+    "minimum_reference": {
+      "pv_power_kw": 0.5,
+      "radiation_w_m2": 10.0
+    },
+    "samples_visible_per_origin_mean": 1384.0,
+    "samples_used_per_origin_mean": 3.0,
+    "mean_weight_lead_1": 0.13855602619425114,
+    "filled_hours": {
+      "nwp_corrected": 0,
+      "nwp_raw": 0,
+      "smart_persistence": 0
+    }
+  },
+  "metrics": {
+    "pv_power_kw": {
+      "units": "kW",
+      "per_lead": [
+        {
+          "lead": 1,
+          "pairs": 120,
+          "nwp_corrected": 21.43572217118498,
+          "nwp_raw": 40.71702472218956,
+          "smart_persistence": 6.891913507711111,
+          "fengyun_blend": 18.77814711362024
+        },
+        {
+          "lead": 2,
+          "pairs": 120,
+          "nwp_corrected": 18.113334216891335,
+          "nwp_raw": 35.09030960088109,
+          "smart_persistence": 9.142743130876454,
+          "fengyun_blend": 16.85318558847076
+        },
+        {
+          "lead": 3,
+          "pairs": 105,
+          "nwp_corrected": 17.840399466564662,
+          "nwp_raw": 35.063013601294806,
+          "smart_persistence": 8.949013116166714,
+          "fengyun_blend": 17.027002336654323
+        },
+        {
+          "lead": 4,
+          "pairs": 80,
+          "nwp_corrected": 20.435045144672074,
+          "nwp_raw": 40.91799885317223,
+          "smart_persistence": 11.60921186184211,
+          "fengyun_blend": 19.913404954926364
+        },
+        {
+          "lead": 5,
+          "pairs": 80,
+          "nwp_corrected": 14.856056424458075,
+          "nwp_raw": 29.47880792942353,
+          "smart_persistence": 10.344822521135598,
+          "fengyun_blend": 14.632921989635346
+        },
+        {
+          "lead": 6,
+          "pairs": 65,
+          "nwp_corrected": 11.70089650729515,
+          "nwp_raw": 22.72980685543043,
+          "smart_persistence": 8.79456403885419,
+          "fengyun_blend": 11.597100293105889
+        },
+        {
+          "lead": 7,
+          "pairs": 40,
+          "nwp_corrected": 13.234052913014793,
+          "nwp_raw": 27.737711481834083,
+          "smart_persistence": 10.434496303745316,
+          "fengyun_blend": 13.234052913014793
+        },
+        {
+          "lead": 8,
+          "pairs": 40,
+          "nwp_corrected": 6.244963932291592,
+          "nwp_raw": 13.2991020779774,
+          "smart_persistence": 4.920522089067331,
+          "fengyun_blend": 6.244963932291592
+        },
+        {
+          "lead": 9,
+          "pairs": 25,
+          "nwp_corrected": 0.7945998726318865,
+          "nwp_raw": 0.3060309104370946,
+          "smart_persistence": 0.10859395721851627,
+          "fengyun_blend": 0.7945998726318865
+        },
+        {
+          "lead": 10,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 11,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 12,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 13,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 14,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 15,
+          "pairs": 21,
+          "nwp_corrected": 1.4410945248338574,
+          "nwp_raw": 0.6446241317808769,
+          "smart_persistence": 0.22787257068949837,
+          "fengyun_blend": 1.4410945248338574
+        },
+        {
+          "lead": 16,
+          "pairs": 40,
+          "nwp_corrected": 6.873971412197351,
+          "nwp_raw": 14.680358634198711,
+          "smart_persistence": 7.044495497625782,
+          "fengyun_blend": 6.873971412197351
+        },
+        {
+          "lead": 17,
+          "pairs": 40,
+          "nwp_corrected": 13.426667727318549,
+          "nwp_raw": 29.61337416326296,
+          "smart_persistence": 15.910972555177285,
+          "fengyun_blend": 13.426667727318549
+        },
+        {
+          "lead": 18,
+          "pairs": 61,
+          "nwp_corrected": 12.90580801796815,
+          "nwp_raw": 30.851905180659692,
+          "smart_persistence": 13.918263054065966,
+          "fengyun_blend": 12.90580801796815
+        },
+        {
+          "lead": 19,
+          "pairs": 80,
+          "nwp_corrected": 15.62316172522119,
+          "nwp_raw": 36.936145483467804,
+          "smart_persistence": 16.726177449496177,
+          "fengyun_blend": 15.62316172522119
+        },
+        {
+          "lead": 20,
+          "pairs": 80,
+          "nwp_corrected": 19.70125746698552,
+          "nwp_raw": 46.67616903079947,
+          "smart_persistence": 21.934907633274825,
+          "fengyun_blend": 19.70125746698552
+        },
+        {
+          "lead": 21,
+          "pairs": 101,
+          "nwp_corrected": 19.266545689761912,
+          "nwp_raw": 46.769765884820046,
+          "smart_persistence": 21.409205958699175,
+          "fengyun_blend": 19.266545689761912
+        },
+        {
+          "lead": 22,
+          "pairs": 120,
+          "nwp_corrected": 19.765425957158033,
+          "nwp_raw": 46.90743010741895,
+          "smart_persistence": 21.97921111170185,
+          "fengyun_blend": 19.765425957158033
+        },
+        {
+          "lead": 23,
+          "pairs": 120,
+          "nwp_corrected": 20.81666617112148,
+          "nwp_raw": 50.325474180479674,
+          "smart_persistence": 24.427154214532152,
+          "fengyun_blend": 20.81666617112148
+        },
+        {
+          "lead": 24,
+          "pairs": 120,
+          "nwp_corrected": 21.916323095092626,
+          "nwp_raw": 54.121415769081175,
+          "smart_persistence": 26.285831466056045,
+          "fengyun_blend": 21.916323095092626
+        },
+        {
+          "lead": 25,
+          "pairs": 120,
+          "nwp_corrected": 21.810542706217294,
+          "nwp_raw": 51.688862147935666,
+          "smart_persistence": 25.210371258757664,
+          "fengyun_blend": 21.810542706217294
+        },
+        {
+          "lead": 26,
+          "pairs": 120,
+          "nwp_corrected": 18.365091872508305,
+          "nwp_raw": 44.75962820850723,
+          "smart_persistence": 22.205253703222237,
+          "fengyun_blend": 18.365091872508305
+        },
+        {
+          "lead": 27,
+          "pairs": 105,
+          "nwp_corrected": 18.026975849070148,
+          "nwp_raw": 44.13366812997292,
+          "smart_persistence": 21.646259470893174,
+          "fengyun_blend": 18.026975849070148
+        },
+        {
+          "lead": 28,
+          "pairs": 80,
+          "nwp_corrected": 20.529638040203434,
+          "nwp_raw": 47.93732705553504,
+          "smart_persistence": 24.574365340598494,
+          "fengyun_blend": 20.529638040203434
+        },
+        {
+          "lead": 29,
+          "pairs": 80,
+          "nwp_corrected": 14.559714205436212,
+          "nwp_raw": 35.269960363592844,
+          "smart_persistence": 17.035871696598868,
+          "fengyun_blend": 14.559714205436212
+        },
+        {
+          "lead": 30,
+          "pairs": 65,
+          "nwp_corrected": 11.294855978191844,
+          "nwp_raw": 27.573154081547294,
+          "smart_persistence": 14.255616901397907,
+          "fengyun_blend": 11.294855978191844
+        },
+        {
+          "lead": 31,
+          "pairs": 40,
+          "nwp_corrected": 13.009321659375136,
+          "nwp_raw": 29.02465475574885,
+          "smart_persistence": 16.31456721779105,
+          "fengyun_blend": 13.009321659375136
+        },
+        {
+          "lead": 32,
+          "pairs": 40,
+          "nwp_corrected": 6.071944831479035,
+          "nwp_raw": 12.91583624734562,
+          "smart_persistence": 7.955549147728798,
+          "fengyun_blend": 6.071944831479035
+        },
+        {
+          "lead": 33,
+          "pairs": 25,
+          "nwp_corrected": 0.7945998726318865,
+          "nwp_raw": 0.31577482441030064,
+          "smart_persistence": 0.18044048705620494,
+          "fengyun_blend": 0.7945998726318865
+        },
+        {
+          "lead": 34,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 35,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 36,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 37,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 38,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 39,
+          "pairs": 20,
+          "nwp_corrected": 1.3813936294626008,
+          "nwp_raw": 0.6120705576303141,
+          "smart_persistence": 0.24160082187870024,
+          "fengyun_blend": 1.3813936294626008
+        },
+        {
+          "lead": 40,
+          "pairs": 40,
+          "nwp_corrected": 7.0346535293208605,
+          "nwp_raw": 13.41961279156024,
+          "smart_persistence": 7.094210445762604,
+          "fengyun_blend": 7.0346535293208605
+        },
+        {
+          "lead": 41,
+          "pairs": 40,
+          "nwp_corrected": 13.880799233552816,
+          "nwp_raw": 28.925813135108648,
+          "smart_persistence": 15.463138830243139,
+          "fengyun_blend": 13.880799233552816
+        },
+        {
+          "lead": 42,
+          "pairs": 60,
+          "nwp_corrected": 13.81569987956225,
+          "nwp_raw": 29.54312243826088,
+          "smart_persistence": 15.29268332836633,
+          "fengyun_blend": 13.81569987956225
+        },
+        {
+          "lead": 43,
+          "pairs": 80,
+          "nwp_corrected": 15.998498270797862,
+          "nwp_raw": 32.16488927224088,
+          "smart_persistence": 17.281247127445237,
+          "fengyun_blend": 15.998498270797862
+        },
+        {
+          "lead": 44,
+          "pairs": 80,
+          "nwp_corrected": 20.398544228265195,
+          "nwp_raw": 46.29574913250751,
+          "smart_persistence": 23.253088243635585,
+          "fengyun_blend": 20.398544228265195
+        },
+        {
+          "lead": 45,
+          "pairs": 100,
+          "nwp_corrected": 20.388213285867938,
+          "nwp_raw": 42.341343190475946,
+          "smart_persistence": 21.736479226665175,
+          "fengyun_blend": 20.388213285867938
+        },
+        {
+          "lead": 46,
+          "pairs": 120,
+          "nwp_corrected": 20.40295642618428,
+          "nwp_raw": 42.88175892810302,
+          "smart_persistence": 21.205871996735894,
+          "fengyun_blend": 20.40295642618428
+        },
+        {
+          "lead": 47,
+          "pairs": 120,
+          "nwp_corrected": 21.773534390784494,
+          "nwp_raw": 50.61750563188318,
+          "smart_persistence": 23.128288329560906,
+          "fengyun_blend": 21.773534390784494
+        },
+        {
+          "lead": 48,
+          "pairs": 120,
+          "nwp_corrected": 23.108854951611068,
+          "nwp_raw": 49.23126895214425,
+          "smart_persistence": 24.079419942674715,
+          "fengyun_blend": 23.108854951611068
+        }
+      ],
+      "windows": {
+        "short": {
+          "nwp_corrected": 17.89995633168955,
+          "nwp_raw": 34.89066409669311,
+          "smart_persistence": 9.108376468406583,
+          "fengyun_blend": 16.80896990213411
+        },
+        "long": {
+          "nwp_corrected": 17.308472496099846,
+          "nwp_raw": 38.53031432567237,
+          "smart_persistence": 17.234185316721256,
+          "fengyun_blend": 17.094994204013815
+        }
+      },
+      "paired": {
+        "nwp_corrected": {
+          "short_primary": {
+            "pairs": 570,
+            "days": 40,
+            "mae_candidate": 16.80896990213411,
+            "mae_baseline": 17.89995633168955,
+            "difference": -1.0909864295554392,
+            "interval": [
+              -1.3463970735668054,
+              -0.8526636870718749
+            ],
+            "skill_score": 0.0609491112346453,
+            "mean_difference": -1.0909864295554392,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": false,
+            "confidence_level": 0.95
+          },
+          "short_including_fallbacks": {
+            "pairs": 570,
+            "days": 40,
+            "mae_candidate": 16.80896990213411,
+            "mae_baseline": 17.89995633168955,
+            "difference": -1.0909864295554392,
+            "interval": [
+              -1.3463970735668054,
+              -0.8526636870718749
+            ],
+            "skill_score": 0.0609491112346453,
+            "mean_difference": -1.0909864295554392,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": true,
+            "confidence_level": 0.95
+          },
+          "long_primary": {
+            "pairs": 2913,
+            "days": 40,
+            "mae_candidate": 17.094994204013815,
+            "mae_baseline": 17.308472496099846,
+            "difference": -0.2134782920860303,
+            "interval": [
+              -0.26349626849877766,
+              -0.16603957508444508
+            ],
+            "skill_score": 0.012333745345473712,
+            "mean_difference": -0.21347829208602825,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": false,
+            "confidence_level": 0.95
+          },
+          "long_including_fallbacks": {
+            "pairs": 2913,
+            "days": 40,
+            "mae_candidate": 17.094994204013815,
+            "mae_baseline": 17.308472496099846,
+            "difference": -0.2134782920860303,
+            "interval": [
+              -0.26349626849877766,
+              -0.16603957508444508
+            ],
+            "skill_score": 0.012333745345473712,
+            "mean_difference": -0.21347829208602825,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": true,
+            "confidence_level": 0.95
+          }
+        },
+        "nwp_raw": {
+          "short_primary": {
+            "pairs": 570,
+            "days": 40,
+            "mae_candidate": 16.80896990213411,
+            "mae_baseline": 34.89066409669311,
+            "difference": -18.081694194559,
+            "interval": [
+              -24.293946117166175,
+              -11.51266448976687
+            ],
+            "skill_score": 0.5182387513304099,
+            "mean_difference": -18.081694194558995,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": false,
+            "confidence_level": 0.95
+          },
+          "short_including_fallbacks": {
+            "pairs": 570,
+            "days": 40,
+            "mae_candidate": 16.80896990213411,
+            "mae_baseline": 34.89066409669311,
+            "difference": -18.081694194559,
+            "interval": [
+              -24.293946117166175,
+              -11.51266448976687
+            ],
+            "skill_score": 0.5182387513304099,
+            "mean_difference": -18.081694194558995,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": true,
+            "confidence_level": 0.95
+          },
+          "long_primary": {
+            "pairs": 2913,
+            "days": 40,
+            "mae_candidate": 17.094994204013815,
+            "mae_baseline": 38.53031432567237,
+            "difference": -21.435320121658556,
+            "interval": [
+              -25.316675319208553,
+              -17.81199857244118
+            ],
+            "skill_score": 0.5563235207602865,
+            "mean_difference": -21.43532012165856,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": false,
+            "confidence_level": 0.95
+          },
+          "long_including_fallbacks": {
+            "pairs": 2913,
+            "days": 40,
+            "mae_candidate": 17.094994204013815,
+            "mae_baseline": 38.53031432567237,
+            "difference": -21.435320121658556,
+            "interval": [
+              -25.316675319208553,
+              -17.81199857244118
+            ],
+            "skill_score": 0.5563235207602865,
+            "mean_difference": -21.43532012165856,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": true,
+            "confidence_level": 0.95
+          }
+        },
+        "smart_persistence": {
+          "short_primary": {
+            "pairs": 570,
+            "days": 40,
+            "mae_candidate": 16.80896990213411,
+            "mae_baseline": 9.108376468406583,
+            "difference": 7.700593433727526,
+            "interval": [
+              4.8914785536300105,
+              10.87464869404591
+            ],
+            "skill_score": -0.8454408379405365,
+            "mean_difference": 7.700593433727528,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": false,
+            "confidence_level": 0.95
+          },
+          "short_including_fallbacks": {
+            "pairs": 570,
+            "days": 40,
+            "mae_candidate": 16.80896990213411,
+            "mae_baseline": 9.108376468406583,
+            "difference": 7.700593433727526,
+            "interval": [
+              4.8914785536300105,
+              10.87464869404591
+            ],
+            "skill_score": -0.8454408379405365,
+            "mean_difference": 7.700593433727528,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": true,
+            "confidence_level": 0.95
+          },
+          "long_primary": {
+            "pairs": 2913,
+            "days": 40,
+            "mae_candidate": 17.094994204013815,
+            "mae_baseline": 17.234185316721256,
+            "difference": -0.1391911127074401,
+            "interval": [
+              -3.061744656439236,
+              2.712929042610418
+            ],
+            "skill_score": 0.008076454450817061,
+            "mean_difference": -0.13919111270744236,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": false,
+            "confidence_level": 0.95
+          },
+          "long_including_fallbacks": {
+            "pairs": 2913,
+            "days": 40,
+            "mae_candidate": 17.094994204013815,
+            "mae_baseline": 17.234185316721256,
+            "difference": -0.1391911127074401,
+            "interval": [
+              -3.061744656439236,
+              2.712929042610418
+            ],
+            "skill_score": 0.008076454450817061,
+            "mean_difference": -0.13919111270744236,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": true,
+            "confidence_level": 0.95
+          }
+        }
+      }
+    },
+    "radiation_w_m2": {
+      "units": "W/m2",
+      "per_lead": [
+        {
+          "lead": 1,
+          "pairs": 120,
+          "nwp_corrected": 84.33391474906193,
+          "nwp_raw": 162.72175661781233,
+          "smart_persistence": 27.07111859686704,
+          "fengyun_blend": 74.03779780848244
+        },
+        {
+          "lead": 2,
+          "pairs": 120,
+          "nwp_corrected": 71.31197152547541,
+          "nwp_raw": 140.92448595722624,
+          "smart_persistence": 35.821132455367675,
+          "fengyun_blend": 66.43977934879528
+        },
+        {
+          "lead": 3,
+          "pairs": 80,
+          "nwp_corrected": 90.88994078657032,
+          "nwp_raw": 183.37579420482206,
+          "smart_persistence": 45.64866980866399,
+          "fengyun_blend": 86.80057411429843
+        },
+        {
+          "lead": 4,
+          "pairs": 80,
+          "nwp_corrected": 80.67579458902681,
+          "nwp_raw": 163.64994421113732,
+          "smart_persistence": 45.60480083487896,
+          "fengyun_blend": 78.65336734688944
+        },
+        {
+          "lead": 5,
+          "pairs": 80,
+          "nwp_corrected": 58.71303868250057,
+          "nwp_raw": 118.83735053601065,
+          "smart_persistence": 40.79348096706523,
+          "fengyun_blend": 57.84742983837266
+        },
+        {
+          "lead": 6,
+          "pairs": 40,
+          "nwp_corrected": 72.54430073696703,
+          "nwp_raw": 147.29756194688807,
+          "smart_persistence": 55.544668034038956,
+          "fengyun_blend": 71.91607412573043
+        },
+        {
+          "lead": 7,
+          "pairs": 40,
+          "nwp_corrected": 51.99722978414254,
+          "nwp_raw": 111.37014799392952,
+          "smart_persistence": 40.76970621571083,
+          "fengyun_blend": 51.99722978414254
+        },
+        {
+          "lead": 8,
+          "pairs": 40,
+          "nwp_corrected": 24.663770765075697,
+          "nwp_raw": 54.21982152391381,
+          "smart_persistence": 19.43535928575461,
+          "fengyun_blend": 24.663770765075697
+        },
+        {
+          "lead": 9,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 10,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 11,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 12,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 13,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 14,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 15,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 16,
+          "pairs": 40,
+          "nwp_corrected": 26.717684846544632,
+          "nwp_raw": 57.471387604152575,
+          "smart_persistence": 27.444049552880813,
+          "fengyun_blend": 26.717684846544632
+        },
+        {
+          "lead": 17,
+          "pairs": 40,
+          "nwp_corrected": 51.900578167304126,
+          "nwp_raw": 113.1515073091989,
+          "smart_persistence": 61.53982794844264,
+          "fengyun_blend": 51.900578167304126
+        },
+        {
+          "lead": 18,
+          "pairs": 40,
+          "nwp_corrected": 73.20317733541353,
+          "nwp_raw": 179.07614885536373,
+          "smart_persistence": 81.94973443281458,
+          "fengyun_blend": 73.20317733541353
+        },
+        {
+          "lead": 19,
+          "pairs": 80,
+          "nwp_corrected": 60.936633777351155,
+          "nwp_raw": 143.04665922092977,
+          "smart_persistence": 65.28787574626547,
+          "fengyun_blend": 60.936633777351155
+        },
+        {
+          "lead": 20,
+          "pairs": 80,
+          "nwp_corrected": 76.80721375910099,
+          "nwp_raw": 181.37161158156587,
+          "smart_persistence": 85.75432542863723,
+          "fengyun_blend": 76.80721375910099
+        },
+        {
+          "lead": 21,
+          "pairs": 80,
+          "nwp_corrected": 93.52696258903597,
+          "nwp_raw": 229.53529842198523,
+          "smart_persistence": 105.68643085964231,
+          "fengyun_blend": 93.52696258903597
+        },
+        {
+          "lead": 22,
+          "pairs": 120,
+          "nwp_corrected": 77.67446522924108,
+          "nwp_raw": 184.3918033186775,
+          "smart_persistence": 86.30161834190199,
+          "fengyun_blend": 77.67446522924108
+        },
+        {
+          "lead": 23,
+          "pairs": 120,
+          "nwp_corrected": 81.64348265875545,
+          "nwp_raw": 197.10661321438477,
+          "smart_persistence": 95.79296191934934,
+          "fengyun_blend": 81.64348265875545
+        },
+        {
+          "lead": 24,
+          "pairs": 120,
+          "nwp_corrected": 85.7492254253166,
+          "nwp_raw": 212.50932196683587,
+          "smart_persistence": 102.95495166374249,
+          "fengyun_blend": 85.7492254253166
+        },
+        {
+          "lead": 25,
+          "pairs": 120,
+          "nwp_corrected": 85.82761251051542,
+          "nwp_raw": 203.87859012007885,
+          "smart_persistence": 99.2529050649943,
+          "fengyun_blend": 85.82761251051542
+        },
+        {
+          "lead": 26,
+          "pairs": 120,
+          "nwp_corrected": 72.35791452789128,
+          "nwp_raw": 177.08349031027973,
+          "smart_persistence": 87.62849338869897,
+          "fengyun_blend": 72.35791452789128
+        },
+        {
+          "lead": 27,
+          "pairs": 80,
+          "nwp_corrected": 92.02224947026812,
+          "nwp_raw": 229.2259085225719,
+          "smart_persistence": 111.7065776905703,
+          "fengyun_blend": 92.02224947026812
+        },
+        {
+          "lead": 28,
+          "pairs": 80,
+          "nwp_corrected": 81.1636274116943,
+          "nwp_raw": 191.50691976126478,
+          "smart_persistence": 96.99268125598712,
+          "fengyun_blend": 81.1636274116943
+        },
+        {
+          "lead": 29,
+          "pairs": 80,
+          "nwp_corrected": 57.679947116387986,
+          "nwp_raw": 140.8293775384532,
+          "smart_persistence": 67.36584866147766,
+          "fengyun_blend": 57.679947116387986
+        },
+        {
+          "lead": 30,
+          "pairs": 40,
+          "nwp_corrected": 70.19375109787784,
+          "nwp_raw": 178.4573690565371,
+          "smart_persistence": 90.7553150908673,
+          "fengyun_blend": 70.19375109787784
+        },
+        {
+          "lead": 31,
+          "pairs": 40,
+          "nwp_corrected": 51.17712669036771,
+          "nwp_raw": 115.9317480083566,
+          "smart_persistence": 64.32037187045327,
+          "fengyun_blend": 51.17712669036771
+        },
+        {
+          "lead": 32,
+          "pairs": 40,
+          "nwp_corrected": 24.04387377471157,
+          "nwp_raw": 53.08213859688387,
+          "smart_persistence": 31.651325634366877,
+          "fengyun_blend": 24.04387377471157
+        },
+        {
+          "lead": 33,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 34,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 35,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 36,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 37,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 38,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 39,
+          "pairs": 0,
+          "nwp_corrected": null,
+          "nwp_raw": null,
+          "smart_persistence": null,
+          "fengyun_blend": null
+        },
+        {
+          "lead": 40,
+          "pairs": 40,
+          "nwp_corrected": 27.311776637492386,
+          "nwp_raw": 56.0806632013466,
+          "smart_persistence": 27.65073837937839,
+          "fengyun_blend": 27.311776637492386
+        },
+        {
+          "lead": 41,
+          "pairs": 40,
+          "nwp_corrected": 53.60700535370599,
+          "nwp_raw": 115.74587778103196,
+          "smart_persistence": 59.725306501139336,
+          "fengyun_blend": 53.60700535370599
+        },
+        {
+          "lead": 42,
+          "pairs": 40,
+          "nwp_corrected": 77.41512158239162,
+          "nwp_raw": 174.4793776767847,
+          "smart_persistence": 88.24047769504352,
+          "fengyun_blend": 77.41512158239162
+        },
+        {
+          "lead": 43,
+          "pairs": 80,
+          "nwp_corrected": 62.401377275527906,
+          "nwp_raw": 129.0080487889041,
+          "smart_persistence": 67.61898554437843,
+          "fengyun_blend": 62.401377275527906
+        },
+        {
+          "lead": 44,
+          "pairs": 80,
+          "nwp_corrected": 79.47740524556453,
+          "nwp_raw": 183.20305328412755,
+          "smart_persistence": 90.73961798228389,
+          "fengyun_blend": 79.47740524556453
+        },
+        {
+          "lead": 45,
+          "pairs": 80,
+          "nwp_corrected": 98.09477417663962,
+          "nwp_raw": 207.82467581360598,
+          "smart_persistence": 106.1716002622431,
+          "fengyun_blend": 98.09477417663962
+        },
+        {
+          "lead": 46,
+          "pairs": 120,
+          "nwp_corrected": 80.19513062207965,
+          "nwp_raw": 170.44464227423512,
+          "smart_persistence": 83.46521751629221,
+          "fengyun_blend": 80.19513062207965
+        },
+        {
+          "lead": 47,
+          "pairs": 120,
+          "nwp_corrected": 85.33447890454642,
+          "nwp_raw": 199.82353074131288,
+          "smart_persistence": 90.6634871228517,
+          "fengyun_blend": 85.33447890454642
+        },
+        {
+          "lead": 48,
+          "pairs": 120,
+          "nwp_corrected": 90.34981720564528,
+          "nwp_raw": 193.8150797836783,
+          "smart_persistence": 94.32488596009631,
+          "fengyun_blend": 90.34981720564528
+        }
+      ],
+      "windows": {
+        "short": {
+          "nwp_corrected": 76.9261159751365,
+          "nwp_raw": 153.07403596738027,
+          "smart_persistence": 39.10117880091995,
+          "fengyun_blend": 72.30396524589881
+        },
+        "long": {
+          "nwp_corrected": 74.45283888798359,
+          "nwp_raw": 167.989257215738,
+          "smart_persistence": 74.5090755578116,
+          "fengyun_blend": 73.54241525949739
+        }
+      },
+      "paired": {
+        "nwp_corrected": {
+          "short_primary": {
+            "pairs": 520,
+            "days": 40,
+            "mae_candidate": 72.30396524589881,
+            "mae_baseline": 76.9261159751365,
+            "difference": -4.622150729237688,
+            "interval": [
+              -5.719402132844487,
+              -3.6011736922896778
+            ],
+            "skill_score": 0.06008558563819377,
+            "mean_difference": -4.622150729237676,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": false,
+            "confidence_level": 0.95
+          },
+          "short_including_fallbacks": {
+            "pairs": 520,
+            "days": 40,
+            "mae_candidate": 72.30396524589881,
+            "mae_baseline": 76.9261159751365,
+            "difference": -4.622150729237688,
+            "interval": [
+              -5.719402132844487,
+              -3.6011736922896778
+            ],
+            "skill_score": 0.06008558563819377,
+            "mean_difference": -4.622150729237676,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": true,
+            "confidence_level": 0.95
+          },
+          "long_primary": {
+            "pairs": 2640,
+            "days": 40,
+            "mae_candidate": 73.54241525949739,
+            "mae_baseline": 74.45283888798359,
+            "difference": -0.9104236284861997,
+            "interval": [
+              -1.126548904954213,
+              -0.7093220909055309
+            ],
+            "skill_score": 0.012228192263507354,
+            "mean_difference": -0.9104236284862088,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": false,
+            "confidence_level": 0.95
+          },
+          "long_including_fallbacks": {
+            "pairs": 2640,
+            "days": 40,
+            "mae_candidate": 73.54241525949739,
+            "mae_baseline": 74.45283888798359,
+            "difference": -0.9104236284861997,
+            "interval": [
+              -1.126548904954213,
+              -0.7093220909055309
+            ],
+            "skill_score": 0.012228192263507354,
+            "mean_difference": -0.9104236284862088,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": true,
+            "confidence_level": 0.95
+          }
+        },
+        "nwp_raw": {
+          "short_primary": {
+            "pairs": 520,
+            "days": 40,
+            "mae_candidate": 72.30396524589881,
+            "mae_baseline": 153.0740359673803,
+            "difference": -80.77007072148149,
+            "interval": [
+              -109.07304952037744,
+              -52.36219031168994
+            ],
+            "skill_score": 0.5276536298990209,
+            "mean_difference": -80.77007072148146,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": false,
+            "confidence_level": 0.95
+          },
+          "short_including_fallbacks": {
+            "pairs": 520,
+            "days": 40,
+            "mae_candidate": 72.30396524589881,
+            "mae_baseline": 153.0740359673803,
+            "difference": -80.77007072148149,
+            "interval": [
+              -109.07304952037744,
+              -52.36219031168994
+            ],
+            "skill_score": 0.5276536298990209,
+            "mean_difference": -80.77007072148146,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": true,
+            "confidence_level": 0.95
+          },
+          "long_primary": {
+            "pairs": 2640,
+            "days": 40,
+            "mae_candidate": 73.54241525949739,
+            "mae_baseline": 167.98925721573804,
+            "difference": -94.44684195624065,
+            "interval": [
+              -110.96512917690654,
+              -79.16861479544569
+            ],
+            "skill_score": 0.5622195342821744,
+            "mean_difference": -94.44684195624063,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": false,
+            "confidence_level": 0.95
+          },
+          "long_including_fallbacks": {
+            "pairs": 2640,
+            "days": 40,
+            "mae_candidate": 73.54241525949739,
+            "mae_baseline": 167.98925721573804,
+            "difference": -94.44684195624065,
+            "interval": [
+              -110.96512917690654,
+              -79.16861479544569
+            ],
+            "skill_score": 0.5622195342821744,
+            "mean_difference": -94.44684195624063,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": true,
+            "confidence_level": 0.95
+          }
+        },
+        "smart_persistence": {
+          "short_primary": {
+            "pairs": 520,
+            "days": 40,
+            "mae_candidate": 72.30396524589881,
+            "mae_baseline": 39.10117880091995,
+            "difference": 33.202786444978855,
+            "interval": [
+              20.71513950267726,
+              47.506935391954784
+            ],
+            "skill_score": -0.849150523415874,
+            "mean_difference": 33.20278644497886,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": false,
+            "confidence_level": 0.95
+          },
+          "short_including_fallbacks": {
+            "pairs": 520,
+            "days": 40,
+            "mae_candidate": 72.30396524589881,
+            "mae_baseline": 39.10117880091995,
+            "difference": 33.202786444978855,
+            "interval": [
+              20.71513950267726,
+              47.506935391954784
+            ],
+            "skill_score": -0.849150523415874,
+            "mean_difference": 33.20278644497886,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": true,
+            "confidence_level": 0.95
+          },
+          "long_primary": {
+            "pairs": 2640,
+            "days": 40,
+            "mae_candidate": 73.54241525949739,
+            "mae_baseline": 74.50907555781157,
+            "difference": -0.9666602983141814,
+            "interval": [
+              -13.445520390857212,
+              11.055304855036914
+            ],
+            "skill_score": 0.01297372556399723,
+            "mean_difference": -0.9666602983142077,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": false,
+            "confidence_level": 0.95
+          },
+          "long_including_fallbacks": {
+            "pairs": 2640,
+            "days": 40,
+            "mae_candidate": 73.54241525949739,
+            "mae_baseline": 74.50907555781157,
+            "difference": -0.9666602983141814,
+            "interval": [
+              -13.445520390857212,
+              11.055304855036914
+            ],
+            "skill_score": 0.01297372556399723,
+            "mean_difference": -0.9666602983142077,
+            "resamples": 2000,
+            "seed": 20261104,
+            "include_fallbacks": true,
+            "confidence_level": 0.95
+          }
+        }
+      }
+    }
+  },
+  "protocol_overlap": {
+    "window": {
+      "start": "2027-01-11T00:00:00+00:00",
+      "end": "2027-02-19T23:00:00+00:00"
+    },
+    "manifest_path": "国赛调研/energy_v3_20261102/outputs/training_manifest.json",
+    "checked": true,
+    "overlaps": [],
+    "overlapping_days": 0,
+    "affects_independence": false,
+    "warning": null,
+    "note": "the evaluation window does not overlap any period recorded in the training manifest",
+    "manifest_sha256": "7608d1a32a21d3f482c5f34cbe566578bc6f97b71b8a49a7e0e610f6c4ed9959"
+  },
+  "verdict": {
+    "verdict": "supported",
+    "checks": [
+      {
+        "name": "independent_days",
+        "passed": true,
+        "detail": "40 independent day(s) with a usable reference value; the rule requires 10"
+      },
+      {
+        "name": "origin_count",
+        "passed": true,
+        "detail": "120 origin(s) where the candidate actually used samples; the rule requires 20"
+      },
+      {
+        "name": "primary_pairs",
+        "passed": true,
+        "detail": "570 paired observation(s) in leads 1-6; the rule requires 120"
+      },
+      {
+        "name": "secondary_pairs",
+        "passed": true,
+        "detail": "2913 paired observation(s) in leads 1-48; the rule requires 200"
+      },
+      {
+        "name": "primary_interval_below_zero",
+        "passed": true,
+        "detail": "paired MAE difference in leads 1-6 against nwp_corrected is -1.091 pv_power_kw, 95 % interval [-1.346, -0.8527]; the interval must lie entirely below zero"
+      },
+      {
+        "name": "secondary_window_not_worse",
+        "passed": true,
+        "detail": "paired MAE difference in leads 1-48 is -0.2135 pv_power_kw (allowed at most 0); interval [-0.2635, -0.166]"
+      }
+    ],
+    "reasons": []
+  },
+  "headline": "the short-term blend is supported by this data",
+  "evidence": {
+    "independent_days": 40,
+    "origins_with_candidate": 120,
+    "primary": {
+      "pairs": 570,
+      "days": 40,
+      "mae_candidate": 16.80896990213411,
+      "mae_baseline": 17.89995633168955,
+      "difference": -1.0909864295554392,
+      "interval": [
+        -1.3463970735668054,
+        -0.8526636870718749
+      ],
+      "skill_score": 0.0609491112346453,
+      "mean_difference": -1.0909864295554392,
+      "resamples": 2000,
+      "seed": 20261104,
+      "include_fallbacks": false,
+      "confidence_level": 0.95
+    },
+    "secondary": {
+      "pairs": 2913,
+      "days": 40,
+      "mae_candidate": 17.094994204013815,
+      "mae_baseline": 17.308472496099846,
+      "difference": -0.2134782920860303,
+      "interval": [
+        -0.26349626849877766,
+        -0.16603957508444508
+      ],
+      "skill_score": 0.012333745345473712,
+      "mean_difference": -0.21347829208602825,
+      "resamples": 2000,
+      "seed": 20261104,
+      "include_fallbacks": false,
+      "confidence_level": 0.95
+    }
+  },
+  "notes": [
+    "Every number in a synthetic run comes from a generator, not from the sky over Praslin.",
+    "The locally corrected baseline is a linear recalibration fitted on the synthetic pre-period, because the trained model of the research runtime learned real climatology and cannot be applied to a generated series.",
+    "Generator settings: {'start': '2027-01-01T00:00:00Z', 'days': 40, 'training_days': 10, 'seed': 7, 'kt_mean': 0.62, 'kt_sd': 0.12, 'kt_phi': 0.93, 'nwp_bias': 0.1, 'nwp_noise': 0.35, 'sample_noise': 0.02, 'sample_bias': 0.0, 'observation_noise': 0.01, 'missing_truth_fraction': 0.0, 'sample_interval_minutes': 15}.",
+    "MODEL PROTOCOL: the evaluation window does not overlap any period recorded in the training manifest"
+  ]
+}

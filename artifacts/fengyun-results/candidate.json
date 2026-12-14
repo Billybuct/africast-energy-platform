@@ -1,0 +1,2181 @@
+{
+  "id": "19dadf3a-fda5-4841-8ead-9e3f93395d3b",
+  "input_hash": "2eb1603aaedf4a6612cc0e5a5edd10d4431b8a4cb0ed9d0c8b2adabd2bdc89c8",
+  "packet": {
+    "input": {
+      "case_id": "amitie_fy_07_04_noon",
+      "method": "fengyun_blend",
+      "load_factor": 1.0,
+      "initial_soc": 0.6
+    },
+    "scope": "historical_reference",
+    "origin": "2026-07-04T12:00:00+04:00",
+    "timezone": "Indian/Mahe",
+    "feasible": true,
+    "quality": "converged",
+    "source": {
+      "station": "Amitie, Praslin",
+      "latitude": -4.321022,
+      "longitude": 55.693361,
+      "weather": "GFS via Open-Meteo",
+      "satellite": "EUMETSAT IODC via Open-Meteo",
+      "fengyun_used": true,
+      "run_init_time": "2026-07-04 00:00:00+00:00",
+      "run_available_assumed": "2026-07-04 06:00:00+00:00",
+      "delay_basis": "GFS init+6h; satellite interval end+2h; assumed, not receipt logs",
+      "model_sha256": "11f91cfdb6af0113a756906248c8b1e8ddbe0ffee798ebf07d36a164f6d76ab8",
+      "forecast_manifest_sha256": "94cfd63f53a7ca96cbb94140f1c3d29f61625c460884707d23b3f38adf90181a",
+      "fengyun": {
+        "recipe_version": "fy-clear-blend-v1",
+        "experimental": true,
+        "used": true,
+        "fallback_reason": null,
+        "origin_utc": "2026-07-04T08:00:00+00:00",
+        "used_samples": [
+          {
+            "filename": "FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704063000_20260704064459_4000M_V0001.NC",
+            "relative_path": "raw/2026/07/04/FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704063000_20260704064459_4000M_V0001.NC",
+            "sha256": "26a6a57ec0e7bf0a3b6b6af4ccc80edd90db13cff27eb691c5b955c0093d53a8",
+            "observation_start_utc": "2026-07-04T06:30:02.354000+00:00",
+            "observation_end_utc": "2026-07-04T06:42:54.309000+00:00",
+            "created_utc": "2026-07-04T06:51:02+00:00",
+            "available_time_assumed": "2026-07-04T07:21:02+00:00",
+            "historical_received_utc": null,
+            "ssi_w_m2": 726.1644897460938,
+            "dqf": 3,
+            "quality_status": "good"
+          },
+          {
+            "filename": "FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704064500_20260704065959_4000M_V0001.NC",
+            "relative_path": "raw/2026/07/04/FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704064500_20260704065959_4000M_V0001.NC",
+            "sha256": "1e16e8241ff16e2d8b4054c37f126c749913a9803c0110ecfadf56e4afb1eb45",
+            "observation_start_utc": "2026-07-04T06:45:02.355000+00:00",
+            "observation_end_utc": "2026-07-04T06:57:54.300000+00:00",
+            "created_utc": "2026-07-04T07:05:40+00:00",
+            "available_time_assumed": "2026-07-04T07:35:40+00:00",
+            "historical_received_utc": null,
+            "ssi_w_m2": 777.8143310546875,
+            "dqf": 3,
+            "quality_status": "good"
+          },
+          {
+            "filename": "FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704070000_20260704071459_4000M_V0001.NC",
+            "relative_path": "raw/2026/07/04/FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704070000_20260704071459_4000M_V0001.NC",
+            "sha256": "ffce0c8a485a56ed4ecaaa509a7fc57266607a801d6d190ea06eb688db86453b",
+            "observation_start_utc": "2026-07-04T07:00:02.345000+00:00",
+            "observation_end_utc": "2026-07-04T07:12:54.300000+00:00",
+            "created_utc": "2026-07-04T07:21:10+00:00",
+            "available_time_assumed": "2026-07-04T07:51:10+00:00",
+            "historical_received_utc": null,
+            "ssi_w_m2": 814.5421142578125,
+            "dqf": 3,
+            "quality_status": "good"
+          }
+        ],
+        "hourly": [
+          {
+            "lead_hours": 1,
+            "weight": 0.13833681940394754,
+            "interval_start_utc": "2026-07-04T08:00:00+00:00",
+            "interval_end_utc": "2026-07-04T09:00:00+00:00",
+            "baseline_ghi_w_m2": 721.1023300877996,
+            "candidate_ghi_w_m2": 738.7443439389307,
+            "fallback_reason": null
+          },
+          {
+            "lead_hours": 2,
+            "weight": 0.08390552233562373,
+            "interval_start_utc": "2026-07-04T09:00:00+00:00",
+            "interval_end_utc": "2026-07-04T10:00:00+00:00",
+            "baseline_ghi_w_m2": 691.1430337868427,
+            "candidate_ghi_w_m2": 700.9503477624282,
+            "fallback_reason": null
+          },
+          {
+            "lead_hours": 3,
+            "weight": 0.050891271815758955,
+            "interval_start_utc": "2026-07-04T10:00:00+00:00",
+            "interval_end_utc": "2026-07-04T11:00:00+00:00",
+            "baseline_ghi_w_m2": 616.2447930344503,
+            "candidate_ghi_w_m2": 620.8430647387594,
+            "fallback_reason": null
+          },
+          {
+            "lead_hours": 4,
+            "weight": 0.03086711666802723,
+            "interval_start_utc": "2026-07-04T11:00:00+00:00",
+            "interval_end_utc": "2026-07-04T12:00:00+00:00",
+            "baseline_ghi_w_m2": 505.52565453091364,
+            "candidate_ghi_w_m2": 506.9426317311396,
+            "fallback_reason": null
+          },
+          {
+            "lead_hours": 5,
+            "weight": 0.01872185263608538,
+            "interval_start_utc": "2026-07-04T12:00:00+00:00",
+            "interval_end_utc": "2026-07-04T13:00:00+00:00",
+            "baseline_ghi_w_m2": 368.7549540265449,
+            "candidate_ghi_w_m2": 368.47268762536925,
+            "fallback_reason": null
+          },
+          {
+            "lead_hours": 6,
+            "weight": 0.01135537763040757,
+            "interval_start_utc": "2026-07-04T13:00:00+00:00",
+            "interval_end_utc": "2026-07-04T14:00:00+00:00",
+            "baseline_ghi_w_m2": 223.51749587190574,
+            "candidate_ghi_w_m2": 222.45639121298194,
+            "fallback_reason": null
+          },
+          {
+            "lead_hours": 7,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-04T14:00:00+00:00",
+            "interval_end_utc": "2026-07-04T15:00:00+00:00",
+            "baseline_ghi_w_m2": 146.66538796945093,
+            "candidate_ghi_w_m2": 146.66538796945093,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 8,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-04T15:00:00+00:00",
+            "interval_end_utc": "2026-07-04T16:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 9,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-04T16:00:00+00:00",
+            "interval_end_utc": "2026-07-04T17:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 10,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-04T17:00:00+00:00",
+            "interval_end_utc": "2026-07-04T18:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 11,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-04T18:00:00+00:00",
+            "interval_end_utc": "2026-07-04T19:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 12,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-04T19:00:00+00:00",
+            "interval_end_utc": "2026-07-04T20:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 13,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-04T20:00:00+00:00",
+            "interval_end_utc": "2026-07-04T21:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 14,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-04T21:00:00+00:00",
+            "interval_end_utc": "2026-07-04T22:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 15,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-04T22:00:00+00:00",
+            "interval_end_utc": "2026-07-04T23:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 16,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-04T23:00:00+00:00",
+            "interval_end_utc": "2026-07-05T00:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 17,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T00:00:00+00:00",
+            "interval_end_utc": "2026-07-05T01:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 18,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T01:00:00+00:00",
+            "interval_end_utc": "2026-07-05T02:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 19,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T02:00:00+00:00",
+            "interval_end_utc": "2026-07-05T03:00:00+00:00",
+            "baseline_ghi_w_m2": 155.13214561972137,
+            "candidate_ghi_w_m2": 155.13214561972137,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 20,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T03:00:00+00:00",
+            "interval_end_utc": "2026-07-05T04:00:00+00:00",
+            "baseline_ghi_w_m2": 262.59483887315395,
+            "candidate_ghi_w_m2": 262.59483887315395,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 21,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T04:00:00+00:00",
+            "interval_end_utc": "2026-07-05T05:00:00+00:00",
+            "baseline_ghi_w_m2": 405.8784298777307,
+            "candidate_ghi_w_m2": 405.8784298777307,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 22,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T05:00:00+00:00",
+            "interval_end_utc": "2026-07-05T06:00:00+00:00",
+            "baseline_ghi_w_m2": 534.182372731829,
+            "candidate_ghi_w_m2": 534.182372731829,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 23,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T06:00:00+00:00",
+            "interval_end_utc": "2026-07-05T07:00:00+00:00",
+            "baseline_ghi_w_m2": 633.829597385012,
+            "candidate_ghi_w_m2": 633.829597385012,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 24,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T07:00:00+00:00",
+            "interval_end_utc": "2026-07-05T08:00:00+00:00",
+            "baseline_ghi_w_m2": 693.7481899869259,
+            "candidate_ghi_w_m2": 693.7481899869259,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 25,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T08:00:00+00:00",
+            "interval_end_utc": "2026-07-05T09:00:00+00:00",
+            "baseline_ghi_w_m2": 709.3791271874252,
+            "candidate_ghi_w_m2": 709.3791271874252,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 26,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T09:00:00+00:00",
+            "interval_end_utc": "2026-07-05T10:00:00+00:00",
+            "baseline_ghi_w_m2": 679.4198308864682,
+            "candidate_ghi_w_m2": 679.4198308864682,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 27,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T10:00:00+00:00",
+            "interval_end_utc": "2026-07-05T11:00:00+00:00",
+            "baseline_ghi_w_m2": 606.4754572841382,
+            "candidate_ghi_w_m2": 606.4754572841382,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 28,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T11:00:00+00:00",
+            "interval_end_utc": "2026-07-05T12:00:00+00:00",
+            "baseline_ghi_w_m2": 487.28956113033115,
+            "candidate_ghi_w_m2": 487.28956113033115,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 29,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T12:00:00+00:00",
+            "interval_end_utc": "2026-07-05T13:00:00+00:00",
+            "baseline_ghi_w_m2": 360.9394854262953,
+            "candidate_ghi_w_m2": 360.9394854262953,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 30,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T13:00:00+00:00",
+            "interval_end_utc": "2026-07-05T14:00:00+00:00",
+            "baseline_ghi_w_m2": 221.56362872184332,
+            "candidate_ghi_w_m2": 221.56362872184332,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 31,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T14:00:00+00:00",
+            "interval_end_utc": "2026-07-05T15:00:00+00:00",
+            "baseline_ghi_w_m2": 146.66538796945093,
+            "candidate_ghi_w_m2": 146.66538796945093,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 32,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T15:00:00+00:00",
+            "interval_end_utc": "2026-07-05T16:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 33,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T16:00:00+00:00",
+            "interval_end_utc": "2026-07-05T17:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 34,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T17:00:00+00:00",
+            "interval_end_utc": "2026-07-05T18:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 35,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T18:00:00+00:00",
+            "interval_end_utc": "2026-07-05T19:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 36,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T19:00:00+00:00",
+            "interval_end_utc": "2026-07-05T20:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 37,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T20:00:00+00:00",
+            "interval_end_utc": "2026-07-05T21:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 38,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T21:00:00+00:00",
+            "interval_end_utc": "2026-07-05T22:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 39,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T22:00:00+00:00",
+            "interval_end_utc": "2026-07-05T23:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 40,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-05T23:00:00+00:00",
+            "interval_end_utc": "2026-07-06T00:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 41,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-06T00:00:00+00:00",
+            "interval_end_utc": "2026-07-06T01:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 42,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-06T01:00:00+00:00",
+            "interval_end_utc": "2026-07-06T02:00:00+00:00",
+            "baseline_ghi_w_m2": 144.7115208193885,
+            "candidate_ghi_w_m2": 144.7115208193885,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 43,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-06T02:00:00+00:00",
+            "interval_end_utc": "2026-07-06T03:00:00+00:00",
+            "baseline_ghi_w_m2": 153.82956751967976,
+            "candidate_ghi_w_m2": 153.82956751967976,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 44,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-06T03:00:00+00:00",
+            "interval_end_utc": "2026-07-06T04:00:00+00:00",
+            "baseline_ghi_w_m2": 239.148433072405,
+            "candidate_ghi_w_m2": 239.148433072405,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 45,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-06T04:00:00+00:00",
+            "interval_end_utc": "2026-07-06T05:00:00+00:00",
+            "baseline_ghi_w_m2": 390.89878172725224,
+            "candidate_ghi_w_m2": 390.89878172725224,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 46,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-06T05:00:00+00:00",
+            "interval_end_utc": "2026-07-06T06:00:00+00:00",
+            "baseline_ghi_w_m2": 530.2746384317043,
+            "candidate_ghi_w_m2": 530.2746384317043,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 47,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-06T06:00:00+00:00",
+            "interval_end_utc": "2026-07-06T07:00:00+00:00",
+            "baseline_ghi_w_m2": 638.3886207351576,
+            "candidate_ghi_w_m2": 638.3886207351576,
+            "fallback_reason": "outside_blend_horizon"
+          },
+          {
+            "lead_hours": 48,
+            "weight": 0.0,
+            "interval_start_utc": "2026-07-06T07:00:00+00:00",
+            "interval_end_utc": "2026-07-06T08:00:00+00:00",
+            "baseline_ghi_w_m2": 701.5636585871755,
+            "candidate_ghi_w_m2": 701.5636585871755,
+            "fallback_reason": "outside_blend_horizon"
+          }
+        ],
+        "availability_basis": "product_creation_plus_30_minutes_assumed_not_receipt_log",
+        "parameters": {
+          "minimum_samples": 3,
+          "minimum_span_minutes": 25,
+          "maximum_age_minutes": 120,
+          "maximum_lead_hours": 6,
+          "initial_weight": 0.5,
+          "lead_decay_hours": 2,
+          "age_decay_hours": 1
+        },
+        "registry_sha256": "68de2e996da2f92852bef18d305aada1f9d94dabf029f2aa6caf592b73094817",
+        "pixel": {
+          "row_zero_based": 1485,
+          "column_zero_based": 245,
+          "latitude": -4.323345680843957,
+          "longitude": 55.713599743489716,
+          "station_distance_km": 2.258874683874344
+        },
+        "processor_version": "fy4b-ssr-amitie-v1",
+        "lut": {
+          "relative_path": "auxiliary/FY4B-_DISK_1050E_GEO_NOM_LUT_20240227000000_4000M_V0001.raw",
+          "sha256": "59372f53a55bb7925008ed922c4b40f8ac72146e253e922af599560fdec51182"
+        },
+        "clear_sky_index": 0.9290255311466219,
+        "latest_age_hours": 0.7849166666666666
+      },
+      "fengyun_code_sha256": {
+        "fengyun_data.py": "0a05965890f41ee5eed443f374090cf866232fa455ae55e4a17e6b9baaa0417f",
+        "fengyun_forecast.py": "1c4b37eeb4a1edc3cc0b9349f79e41fa1c96e84c342feeec66f2c465c92b79ca",
+        "run_energy.py": "fd9ec544e1dffcaa8d57ce9ad0fb1ffc80b523306b26a75ebe315d62b3bb3afc"
+      }
+    },
+    "forecast": {
+      "pv_kwh_48h": 3625.760449686454,
+      "missing_fallback_hours": 0,
+      "hourly_pv_kw": [
+        209.43485007715054,
+        200.31535025982936,
+        180.5886084026858,
+        151.51938592995847,
+        116.93120762011452,
+        81.86895180056065,
+        40.74295294977309,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        65.42483755111519,
+        92.47802467723139,
+        127.79848188136572,
+        161.20105372708815,
+        187.73821397325634,
+        203.47871803798506,
+        207.7436370641047,
+        200.22916591108623,
+        180.7404734101439,
+        148.0149958626587,
+        115.68695625067178,
+        82.26002112256903,
+        41.40779641362196,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        65.33864763194774,
+        83.82773929439354,
+        122.82082103805524,
+        160.70681125179422,
+        190.24298916417237,
+        207.2197583831203
+      ],
+      "hourly_start": [
+        "2026-07-04T12:00:00+04:00",
+        "2026-07-04T13:00:00+04:00",
+        "2026-07-04T14:00:00+04:00",
+        "2026-07-04T15:00:00+04:00",
+        "2026-07-04T16:00:00+04:00",
+        "2026-07-04T17:00:00+04:00",
+        "2026-07-04T18:00:00+04:00",
+        "2026-07-04T19:00:00+04:00",
+        "2026-07-04T20:00:00+04:00",
+        "2026-07-04T21:00:00+04:00",
+        "2026-07-04T22:00:00+04:00",
+        "2026-07-04T23:00:00+04:00",
+        "2026-07-05T00:00:00+04:00",
+        "2026-07-05T01:00:00+04:00",
+        "2026-07-05T02:00:00+04:00",
+        "2026-07-05T03:00:00+04:00",
+        "2026-07-05T04:00:00+04:00",
+        "2026-07-05T05:00:00+04:00",
+        "2026-07-05T06:00:00+04:00",
+        "2026-07-05T07:00:00+04:00",
+        "2026-07-05T08:00:00+04:00",
+        "2026-07-05T09:00:00+04:00",
+        "2026-07-05T10:00:00+04:00",
+        "2026-07-05T11:00:00+04:00",
+        "2026-07-05T12:00:00+04:00",
+        "2026-07-05T13:00:00+04:00",
+        "2026-07-05T14:00:00+04:00",
+        "2026-07-05T15:00:00+04:00",
+        "2026-07-05T16:00:00+04:00",
+        "2026-07-05T17:00:00+04:00",
+        "2026-07-05T18:00:00+04:00",
+        "2026-07-05T19:00:00+04:00",
+        "2026-07-05T20:00:00+04:00",
+        "2026-07-05T21:00:00+04:00",
+        "2026-07-05T22:00:00+04:00",
+        "2026-07-05T23:00:00+04:00",
+        "2026-07-06T00:00:00+04:00",
+        "2026-07-06T01:00:00+04:00",
+        "2026-07-06T02:00:00+04:00",
+        "2026-07-06T03:00:00+04:00",
+        "2026-07-06T04:00:00+04:00",
+        "2026-07-06T05:00:00+04:00",
+        "2026-07-06T06:00:00+04:00",
+        "2026-07-06T07:00:00+04:00",
+        "2026-07-06T08:00:00+04:00",
+        "2026-07-06T09:00:00+04:00",
+        "2026-07-06T10:00:00+04:00",
+        "2026-07-06T11:00:00+04:00"
+      ],
+      "experimental": true,
+      "candidate_scope": "single_origin_smoke_test_not_validated_skill"
+    },
+    "assumptions": {
+      "pv_dc_kwp": 360,
+      "pv_ac_kw": 300,
+      "battery_kwh": 1100,
+      "diesel_units_kw": [
+        200,
+        200
+      ],
+      "fuel_usd_l": 1.25,
+      "battery_wear_usd_kwh": 0.05,
+      "critical_load_kw": 60,
+      "facility": "synthetic reference, not measured site assets",
+      "terminal_soc": 0.6
+    },
+    "plan": {
+      "cost_usd_48h": 668.491679202609,
+      "min_soc": 0.35,
+      "end_soc": 0.6,
+      "critical_reserve_hours_at_min_soc": 2.6124999999999994,
+      "mip_gap": 0.005103522883809496,
+      "max_constraint_residual": 6.821210263296962e-13,
+      "solver_seconds": 0.625,
+      "water_kwh": 220.0,
+      "hourly": [
+        {
+          "time": "2026-07-04T12:00:00+04:00",
+          "pv_kw": 209.43485007715054,
+          "fixed_load_kw": 90.0,
+          "water_kw": 20.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 99.43485007715054,
+          "discharge_kw": 0.0,
+          "soc": 0.6858755523393573
+        },
+        {
+          "time": "2026-07-04T13:00:00+04:00",
+          "pv_kw": 200.31535025982936,
+          "fixed_load_kw": 90.0,
+          "water_kw": 20.0,
+          "diesel_kw": -1.4210854715202004e-13,
+          "charge_kw": 90.31535025982922,
+          "discharge_kw": 0.0,
+          "soc": 0.7638751730183008
+        },
+        {
+          "time": "2026-07-04T14:00:00+04:00",
+          "pv_kw": 180.5886084026858,
+          "fixed_load_kw": 90.0,
+          "water_kw": 20.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 70.5886084026858,
+          "discharge_kw": 0.0,
+          "soc": 0.8248380620933474
+        },
+        {
+          "time": "2026-07-04T15:00:00+04:00",
+          "pv_kw": 151.51938592995847,
+          "fixed_load_kw": 90.0,
+          "water_kw": 20.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 41.5193859299585,
+          "discharge_kw": 0.0,
+          "soc": 0.8606957135783116
+        },
+        {
+          "time": "2026-07-04T16:00:00+04:00",
+          "pv_kw": 116.93120762011452,
+          "fixed_load_kw": 90.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 26.93120762011452,
+          "discharge_kw": 0.0,
+          "soc": 0.8839544837956833
+        },
+        {
+          "time": "2026-07-04T17:00:00+04:00",
+          "pv_kw": 81.86895180056065,
+          "fixed_load_kw": 180.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 0.0,
+          "discharge_kw": 98.13104819943936,
+          "soc": 0.7900491745139232
+        },
+        {
+          "time": "2026-07-04T18:00:00+04:00",
+          "pv_kw": 40.74295294977309,
+          "fixed_load_kw": 180.0,
+          "water_kw": 0.0,
+          "diesel_kw": 199.03073170906742,
+          "charge_kw": 59.77368465884051,
+          "discharge_kw": -0.0,
+          "soc": 0.8416719021738308
+        },
+        {
+          "time": "2026-07-04T19:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 180.0,
+          "water_kw": 0.0,
+          "diesel_kw": 180.0,
+          "charge_kw": 0.0,
+          "discharge_kw": 0.0,
+          "soc": 0.8416719021738308
+        },
+        {
+          "time": "2026-07-04T20:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 180.0,
+          "water_kw": 0.0,
+          "diesel_kw": 180.00000000000003,
+          "charge_kw": -0.0,
+          "discharge_kw": -3.3471578138350616e-14,
+          "soc": 0.8416719021738308
+        },
+        {
+          "time": "2026-07-04T21:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 80.0,
+          "water_kw": 0.0,
+          "diesel_kw": -8.97527666223285e-14,
+          "charge_kw": -8.97527666223285e-14,
+          "discharge_kw": 80.0,
+          "soc": 0.7651168782503859
+        },
+        {
+          "time": "2026-07-04T22:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 80.0,
+          "water_kw": 0.0,
+          "diesel_kw": 200.0,
+          "charge_kw": 120.0,
+          "discharge_kw": -0.0,
+          "soc": 0.8687532418867495
+        },
+        {
+          "time": "2026-07-04T23:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 80.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 0.0,
+          "discharge_kw": 80.0,
+          "soc": 0.7921982179633046
+        },
+        {
+          "time": "2026-07-05T00:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 70.0,
+          "water_kw": 0.0,
+          "diesel_kw": -2.2737367544323206e-13,
+          "charge_kw": -1.5631940186722204e-13,
+          "discharge_kw": 70.00000000000007,
+          "soc": 0.7252125720302901
+        },
+        {
+          "time": "2026-07-05T01:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 70.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 0.0,
+          "discharge_kw": 70.0,
+          "soc": 0.6582269260972756
+        },
+        {
+          "time": "2026-07-05T02:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 70.0,
+          "water_kw": 0.0,
+          "diesel_kw": -2.5579538487363607e-13,
+          "charge_kw": -2.2737367544323206e-13,
+          "discharge_kw": 70.00000000000003,
+          "soc": 0.5912412801642617
+        },
+        {
+          "time": "2026-07-05T03:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 70.0,
+          "water_kw": 0.0,
+          "diesel_kw": -4.263256414560601e-14,
+          "charge_kw": -0.0,
+          "discharge_kw": 70.00000000000004,
+          "soc": 0.5242556342312473
+        },
+        {
+          "time": "2026-07-05T04:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 70.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": -0.0,
+          "discharge_kw": 70.0,
+          "soc": 0.4572699882982329
+        },
+        {
+          "time": "2026-07-05T05:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 70.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 0.0,
+          "discharge_kw": 70.0,
+          "soc": 0.3902843423652186
+        },
+        {
+          "time": "2026-07-05T06:00:00+04:00",
+          "pv_kw": 65.42483755111519,
+          "fixed_load_kw": 100.0,
+          "water_kw": 0.0,
+          "diesel_kw": -2.842170943040401e-14,
+          "charge_kw": 0.0,
+          "discharge_kw": 34.57516244888484,
+          "soc": 0.3571980625098264
+        },
+        {
+          "time": "2026-07-05T07:00:00+04:00",
+          "pv_kw": 92.47802467723139,
+          "fixed_load_kw": 100.0,
+          "water_kw": 0.0,
+          "diesel_kw": 3.375077994860476e-14,
+          "charge_kw": 0.0,
+          "discharge_kw": 7.5219753227685775,
+          "soc": 0.35
+        },
+        {
+          "time": "2026-07-05T08:00:00+04:00",
+          "pv_kw": 127.79848188136572,
+          "fixed_load_kw": 100.0,
+          "water_kw": 0.0,
+          "diesel_kw": -1.9895196601282805e-13,
+          "charge_kw": 27.798481881365518,
+          "discharge_kw": 0.0,
+          "soc": 0.37400777980663386
+        },
+        {
+          "time": "2026-07-05T09:00:00+04:00",
+          "pv_kw": 161.20105372708815,
+          "fixed_load_kw": 90.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 71.20105372708815,
+          "discharge_kw": 0.0,
+          "soc": 0.43549959893457363
+        },
+        {
+          "time": "2026-07-05T10:00:00+04:00",
+          "pv_kw": 187.73821397325634,
+          "fixed_load_kw": 90.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 97.73821397325634,
+          "discharge_kw": 0.0,
+          "soc": 0.5199098746387495
+        },
+        {
+          "time": "2026-07-05T11:00:00+04:00",
+          "pv_kw": 203.47871803798506,
+          "fixed_load_kw": 90.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 113.47871803798506,
+          "discharge_kw": 0.0,
+          "soc": 0.6179142220351912
+        },
+        {
+          "time": "2026-07-05T12:00:00+04:00",
+          "pv_kw": 207.7436370641047,
+          "fixed_load_kw": 90.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 117.74363706410469,
+          "discharge_kw": 0.0,
+          "soc": 0.7196019085905543
+        },
+        {
+          "time": "2026-07-05T13:00:00+04:00",
+          "pv_kw": 200.22916591108623,
+          "fixed_load_kw": 90.0,
+          "water_kw": 20.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 90.22916591108623,
+          "discharge_kw": 0.0,
+          "soc": 0.7975270973319469
+        },
+        {
+          "time": "2026-07-05T14:00:00+04:00",
+          "pv_kw": 180.7404734101439,
+          "fixed_load_kw": 90.0,
+          "water_kw": 20.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 70.74047341014389,
+          "discharge_kw": 0.0,
+          "soc": 0.8586211425497985
+        },
+        {
+          "time": "2026-07-05T15:00:00+04:00",
+          "pv_kw": 148.0149958626587,
+          "fixed_load_kw": 90.0,
+          "water_kw": 20.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 38.01499586265871,
+          "discharge_kw": 0.0,
+          "soc": 0.8914522753402765
+        },
+        {
+          "time": "2026-07-05T16:00:00+04:00",
+          "pv_kw": 115.68695625067178,
+          "fixed_load_kw": 90.0,
+          "water_kw": 20.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 5.686956250671784,
+          "discharge_kw": 0.0,
+          "soc": 0.8963637375567657
+        },
+        {
+          "time": "2026-07-05T17:00:00+04:00",
+          "pv_kw": 82.26002112256903,
+          "fixed_load_kw": 180.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 0.0,
+          "discharge_kw": 97.73997887743097,
+          "soc": 0.8028326572912815
+        },
+        {
+          "time": "2026-07-05T18:00:00+04:00",
+          "pv_kw": 41.40779641362196,
+          "fixed_load_kw": 180.0,
+          "water_kw": 0.0,
+          "diesel_kw": 192.80790264593347,
+          "charge_kw": 54.21569905955542,
+          "discharge_kw": 0.0,
+          "soc": 0.8496553064790794
+        },
+        {
+          "time": "2026-07-05T19:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 180.0,
+          "water_kw": 0.0,
+          "diesel_kw": 200.0,
+          "charge_kw": 20.0,
+          "discharge_kw": 0.0,
+          "soc": 0.8669280337518067
+        },
+        {
+          "time": "2026-07-05T20:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 180.0,
+          "water_kw": 0.0,
+          "diesel_kw": 200.0,
+          "charge_kw": 20.0,
+          "discharge_kw": -0.0,
+          "soc": 0.8842007610245339
+        },
+        {
+          "time": "2026-07-05T21:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 80.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": -0.0,
+          "discharge_kw": 80.0,
+          "soc": 0.807645737101089
+        },
+        {
+          "time": "2026-07-05T22:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 80.0,
+          "water_kw": 0.0,
+          "diesel_kw": 1.4210854715202004e-14,
+          "charge_kw": -0.0,
+          "discharge_kw": 79.99999999999999,
+          "soc": 0.731090713177644
+        },
+        {
+          "time": "2026-07-05T23:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 80.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 0.0,
+          "discharge_kw": 80.0,
+          "soc": 0.654535689254199
+        },
+        {
+          "time": "2026-07-06T00:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 70.0,
+          "water_kw": 0.0,
+          "diesel_kw": 200.0,
+          "charge_kw": 130.0,
+          "discharge_kw": -0.0,
+          "soc": 0.7668084165269263
+        },
+        {
+          "time": "2026-07-06T01:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 70.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 0.0,
+          "discharge_kw": 70.0,
+          "soc": 0.6998227705939118
+        },
+        {
+          "time": "2026-07-06T02:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 70.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": -0.0,
+          "discharge_kw": 70.0,
+          "soc": 0.6328371246608975
+        },
+        {
+          "time": "2026-07-06T03:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 70.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 0.0,
+          "discharge_kw": 70.0,
+          "soc": 0.5658514787278831
+        },
+        {
+          "time": "2026-07-06T04:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 70.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 0.0,
+          "discharge_kw": 70.0,
+          "soc": 0.4988658327948688
+        },
+        {
+          "time": "2026-07-06T05:00:00+04:00",
+          "pv_kw": 0.0,
+          "fixed_load_kw": 70.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 0.0,
+          "discharge_kw": 70.0,
+          "soc": 0.4318801868618544
+        },
+        {
+          "time": "2026-07-06T06:00:00+04:00",
+          "pv_kw": 65.33864763194774,
+          "fixed_load_kw": 100.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 0.0,
+          "discharge_kw": 34.66135236805226,
+          "soc": 0.39871142861491454
+        },
+        {
+          "time": "2026-07-06T07:00:00+04:00",
+          "pv_kw": 83.82773929439354,
+          "fixed_load_kw": 100.0,
+          "water_kw": 0.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 0.0,
+          "discharge_kw": 16.172260705606462,
+          "soc": 0.38323558104974087
+        },
+        {
+          "time": "2026-07-06T08:00:00+04:00",
+          "pv_kw": 122.82082103805524,
+          "fixed_load_kw": 100.0,
+          "water_kw": 0.0,
+          "diesel_kw": 2.4868995751603507e-14,
+          "charge_kw": 22.820821038055268,
+          "discharge_kw": 0.0,
+          "soc": 0.4029444719462431
+        },
+        {
+          "time": "2026-07-06T09:00:00+04:00",
+          "pv_kw": 160.70681125179422,
+          "fixed_load_kw": 90.0,
+          "water_kw": 20.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 50.70681125179422,
+          "discharge_kw": 0.0,
+          "soc": 0.4467367180273381
+        },
+        {
+          "time": "2026-07-06T10:00:00+04:00",
+          "pv_kw": 190.24298916417237,
+          "fixed_load_kw": 90.0,
+          "water_kw": 20.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 80.24298916417237,
+          "discharge_kw": 0.0,
+          "soc": 0.516037481396396
+        },
+        {
+          "time": "2026-07-06T11:00:00+04:00",
+          "pv_kw": 207.2197583831203,
+          "fixed_load_kw": 90.0,
+          "water_kw": 20.0,
+          "diesel_kw": 0.0,
+          "charge_kw": 97.21975838312031,
+          "discharge_kw": 0.0,
+          "soc": 0.6
+        }
+      ]
+    },
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 668.491679202609,
+        "solver_status": 0,
+        "mip_gap": 0.005103522883809496,
+        "max_constraint_residual": 6.821210263296962e-13,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.625,
+        "accepted_feasible": true
+      }
+    ]
+  },
+  "created_at": "2026-11-24T02:15:17.324060+00:00",
+  "reviews": [],
+  "selection": null,
+  "events": [
+    {
+      "type": "minimum_soc",
+      "index": 19,
+      "time": "2026-07-05T07:00:00+04:00",
+      "soc": 0.35,
+      "reserve_hours": 2.6124999999999994,
+      "text": {
+        "zh": "电池最低荷电状态为35.0%，出现在2026-07-05 08:00（07:00时段结束时），约合假设关键负荷2.61小时。",
+        "en": "Lowest battery charge: 35.0% at 2026-07-05 08:00 (end of the hour starting 07:00) (about 2.61 h of the assumed critical load)."
+      }
+    },
+    {
+      "type": "diesel_window",
+      "start_index": 6,
+      "end_index": 8,
+      "start_time": "2026-07-04T18:00:00+04:00",
+      "end_time": "2026-07-04T20:00:00+04:00",
+      "hours": 3.0,
+      "peak_kw": 199.03073170906742,
+      "energy_kwh": 559.0307317090675,
+      "text": {
+        "zh": "柴油机发电 2026-07-04 18:00 至 2026-07-04 21:00（3 小时，峰值 199 kW，559 kWh）。",
+        "en": "Diesel generation 2026-07-04 18:00 to 2026-07-04 21:00 (3 h, peak 199 kW, 559 kWh)."
+      }
+    },
+    {
+      "type": "diesel_window",
+      "start_index": 10,
+      "end_index": 10,
+      "start_time": "2026-07-04T22:00:00+04:00",
+      "end_time": "2026-07-04T22:00:00+04:00",
+      "hours": 1.0,
+      "peak_kw": 200.0,
+      "energy_kwh": 200.0,
+      "text": {
+        "zh": "柴油机发电 2026-07-04 22:00 至 2026-07-04 23:00（1 小时，峰值 200 kW，200 kWh）。",
+        "en": "Diesel generation 2026-07-04 22:00 to 2026-07-04 23:00 (1 h, peak 200 kW, 200 kWh)."
+      }
+    },
+    {
+      "type": "diesel_window",
+      "start_index": 30,
+      "end_index": 32,
+      "start_time": "2026-07-05T18:00:00+04:00",
+      "end_time": "2026-07-05T20:00:00+04:00",
+      "hours": 3.0,
+      "peak_kw": 200.0,
+      "energy_kwh": 592.8079026459335,
+      "text": {
+        "zh": "柴油机发电 2026-07-05 18:00 至 2026-07-05 21:00（3 小时，峰值 200 kW，593 kWh）。",
+        "en": "Diesel generation 2026-07-05 18:00 to 2026-07-05 21:00 (3 h, peak 200 kW, 593 kWh)."
+      }
+    },
+    {
+      "type": "diesel_window",
+      "start_index": 36,
+      "end_index": 36,
+      "start_time": "2026-07-06T00:00:00+04:00",
+      "end_time": "2026-07-06T00:00:00+04:00",
+      "hours": 1.0,
+      "peak_kw": 200.0,
+      "energy_kwh": 200.0,
+      "text": {
+        "zh": "柴油机发电 2026-07-06 00:00 至 2026-07-06 01:00（1 小时，峰值 200 kW，200 kWh）。",
+        "en": "Diesel generation 2026-07-06 00:00 to 2026-07-06 01:00 (1 h, peak 200 kW, 200 kWh)."
+      }
+    },
+    {
+      "type": "water_window",
+      "start_index": 0,
+      "end_index": 3,
+      "start_time": "2026-07-04T12:00:00+04:00",
+      "end_time": "2026-07-04T15:00:00+04:00",
+      "hours": 4.0,
+      "peak_kw": 20.0,
+      "energy_kwh": 80.0,
+      "text": {
+        "zh": "水处理 2026-07-04 12:00 至 2026-07-04 16:00（4 小时，80 kWh）。",
+        "en": "Water treatment 2026-07-04 12:00 to 2026-07-04 16:00 (4 h, 80 kWh)."
+      }
+    },
+    {
+      "type": "water_window",
+      "start_index": 25,
+      "end_index": 28,
+      "start_time": "2026-07-05T13:00:00+04:00",
+      "end_time": "2026-07-05T16:00:00+04:00",
+      "hours": 4.0,
+      "peak_kw": 20.0,
+      "energy_kwh": 80.0,
+      "text": {
+        "zh": "水处理 2026-07-05 13:00 至 2026-07-05 17:00（4 小时，80 kWh）。",
+        "en": "Water treatment 2026-07-05 13:00 to 2026-07-05 17:00 (4 h, 80 kWh)."
+      }
+    },
+    {
+      "type": "water_window",
+      "start_index": 45,
+      "end_index": 47,
+      "start_time": "2026-07-06T09:00:00+04:00",
+      "end_time": "2026-07-06T11:00:00+04:00",
+      "hours": 3.0,
+      "peak_kw": 20.0,
+      "energy_kwh": 60.0,
+      "text": {
+        "zh": "水处理 2026-07-06 09:00 至 2026-07-06 12:00（3 小时，60 kWh）。",
+        "en": "Water treatment 2026-07-06 09:00 to 2026-07-06 12:00 (3 h, 60 kWh)."
+      }
+    }
+  ],
+  "review_state": "pending",
+  "outstanding": [
+    {
+      "code": "adopt_plan",
+      "text": {
+        "zh": "采纳一个方案并记录理由。",
+        "en": "Adopt a plan and record the rationale."
+      }
+    },
+    {
+      "code": "complete_review",
+      "text": {
+        "zh": "完成运行人员复核。",
+        "en": "Complete the operator review."
+      }
+    }
+  ],
+  "review_items": [
+    {
+      "id": "input_availability",
+      "layer": "input",
+      "mode": "automatic",
+      "responsible": "system",
+      "state": "unverified",
+      "title": {
+        "zh": "输入可得时间",
+        "en": "Input availability"
+      },
+      "why": {
+        "zh": "预报输入必须在计划起点之前已经可得。",
+        "en": "Forecast inputs must have been available before the plan starts."
+      },
+      "criterion": {
+        "zh": "有实际接收记录证明输入时间。",
+        "en": "A receipt record proves when the input became available."
+      },
+      "source": [
+        "source.run_init_time",
+        "source.run_available_assumed",
+        "source.delay_basis"
+      ],
+      "values": {
+        "run_init_time": "2026-07-04 00:00:00+00:00",
+        "run_available_assumed": "2026-07-04 06:00:00+00:00",
+        "delay_basis": "GFS init+6h; satellite interval end+2h; assumed, not receipt logs",
+        "reason": "assumed_not_recorded"
+      },
+      "acceptable": true,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "预报运行 2026-07-04 00:00 的可得时间按假设为 2026-07-04 06:00；没有接收记录证实。",
+        "en": "Forecast run 2026-07-04 00:00 is assumed available at 2026-07-04 06:00; no receipt record confirms this."
+      }
+    },
+    {
+      "id": "validity_interval",
+      "layer": "input",
+      "mode": "automatic",
+      "responsible": "system",
+      "state": "passed",
+      "title": {
+        "zh": "计划有效区间",
+        "en": "Plan validity interval"
+      },
+      "why": {
+        "zh": "计划行必须与预报时段逐小时对应。",
+        "en": "Plan rows must match the forecast hours one for one."
+      },
+      "criterion": {
+        "zh": "48个连续整点行，起点等于计划起点。",
+        "en": "48 consecutive hourly rows starting at the plan origin."
+      },
+      "source": [
+        "origin",
+        "forecast.hourly_start",
+        "plan.hourly[].time"
+      ],
+      "values": {
+        "start": "2026-07-04T12:00:00+04:00",
+        "end": "2026-07-06T11:00:00+04:00",
+        "rows": 48
+      },
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "48个连续整点行，自 2026-07-04 12:00 至 2026-07-06 11:00（含）。",
+        "en": "48 consecutive hourly rows from 2026-07-04 12:00 to 2026-07-06 11:00 (inclusive)."
+      }
+    },
+    {
+      "id": "missing_data",
+      "layer": "input",
+      "mode": "automatic",
+      "responsible": "system",
+      "state": "passed",
+      "title": {
+        "zh": "缺失数据与回退",
+        "en": "Missing data and fallback"
+      },
+      "why": {
+        "zh": "缺失的预报小时会用晴空回退值代替，需要说明。",
+        "en": "Missing forecast hours are replaced by a clear-sky fallback and must be stated."
+      },
+      "criterion": {
+        "zh": "没有回退小时。",
+        "en": "No fallback hours."
+      },
+      "source": [
+        "forecast.missing_fallback_hours"
+      ],
+      "values": {
+        "hours": 0
+      },
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "没有预报小时使用晴空回退值。",
+        "en": "No forecast hour used the clear-sky fallback."
+      }
+    },
+    {
+      "id": "parameter_source",
+      "layer": "input",
+      "mode": "automatic",
+      "responsible": "system",
+      "state": "passed",
+      "title": {
+        "zh": "设施参数与案例规格一致",
+        "en": "Facility parameters match the case specification"
+      },
+      "why": {
+        "zh": "计划使用的设施参数必须与案例规格文件一致。",
+        "en": "The facility parameters used by the plan must equal the case specification."
+      },
+      "criterion": {
+        "zh": "每个参数与规格文件相同。",
+        "en": "Every parameter equals the specification value."
+      },
+      "source": [
+        "assumptions",
+        "case_spec.json"
+      ],
+      "values": {
+        "differences": [],
+        "checked": 8
+      },
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "8项设施参数均与案例规格一致。",
+        "en": "All 8 facility parameters equal the case specification."
+      }
+    },
+    {
+      "id": "facility_applicability",
+      "layer": "input",
+      "mode": "automatic",
+      "responsible": "system",
+      "state": "unverified",
+      "title": {
+        "zh": "设施参数适用性",
+        "en": "Facility parameter applicability"
+      },
+      "why": {
+        "zh": "参考设施的参数不是实测值，不能当作真实设施。",
+        "en": "Reference facility parameters are not measured values and do not describe a real facility."
+      },
+      "criterion": {
+        "zh": "已配置并核实经授权的真实设施。",
+        "en": "An authorized real facility has been configured and verified."
+      },
+      "source": [
+        "scope",
+        "assumptions.facility"
+      ],
+      "values": {
+        "scope": "historical_reference",
+        "facility": "synthetic reference, not measured site assets",
+        "reason": "reference_facility"
+      },
+      "acceptable": true,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "参考设施（synthetic reference, not measured site assets），范围“historical_reference”；尚未与真实设施核实。",
+        "en": "Reference facility (synthetic reference, not measured site assets), scope \"historical_reference\"; not confirmed against a real site."
+      }
+    },
+    {
+      "id": "fengyun_inputs",
+      "layer": "input",
+      "mode": "automatic",
+      "responsible": "system",
+      "state": "unverified",
+      "title": {
+        "zh": "风云实验输入",
+        "en": "Fengyun experimental input"
+      },
+      "why": {
+        "zh": "选择风云短时融合方法时，所用样本、可得时间假设和回退原因必须可追溯。",
+        "en": "When the Fengyun short-term blend is chosen, the samples used, the availability assumption and any fallback must be traceable."
+      },
+      "criterion": {
+        "zh": "有实际接收记录证明样本可得时间，且方法效果经多日验证。",
+        "en": "Receipt records prove when each sample was available and the skill of the method is validated over several days."
+      },
+      "source": [
+        "source.fengyun"
+      ],
+      "values": {
+        "recipe_version": "fy-clear-blend-v1",
+        "registry_sha256": "68de2e996da2f92852bef18d305aada1f9d94dabf029f2aa6caf592b73094817",
+        "availability_basis": "product_creation_plus_30_minutes_assumed_not_receipt_log",
+        "used_samples": [
+          "FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704063000_20260704064459_4000M_V0001.NC",
+          "FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704064500_20260704065959_4000M_V0001.NC",
+          "FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704070000_20260704071459_4000M_V0001.NC"
+        ],
+        "latest_age_hours": 0.7849166666666666,
+        "clear_sky_index": 0.9290255311466219,
+        "reason": "experimental_assumed_availability"
+      },
+      "acceptable": true,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "风云实验方法使用了样本：FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704063000_20260704064459_4000M_V0001.NC, FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704064500_20260704065959_4000M_V0001.NC, FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704070000_20260704071459_4000M_V0001.NC。可得时间按产品生成后30分钟假设，没有接收记录；方法 fy-clear-blend-v1 的预测效果尚待多日验证。",
+        "en": "The Fengyun experimental method used the samples: FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704063000_20260704064459_4000M_V0001.NC, FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704064500_20260704065959_4000M_V0001.NC, FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704070000_20260704071459_4000M_V0001.NC. Availability is assumed (creation plus 30 minutes) with no receipt record; the skill of recipe fy-clear-blend-v1 is not yet validated over several days."
+      }
+    },
+    {
+      "id": "power_balance",
+      "layer": "numerical",
+      "mode": "automatic",
+      "responsible": "system",
+      "state": "passed",
+      "title": {
+        "zh": "功率平衡",
+        "en": "Power balance"
+      },
+      "why": {
+        "zh": "每小时的发电、放电、充电、负荷与水处理必须平衡。",
+        "en": "Generation, discharge, charging, load and water treatment must balance every hour."
+      },
+      "criterion": {
+        "zh": "无负荷缺口；多余功率不超过当小时光伏（视为弃光）。",
+        "en": "No unserved load; any surplus does not exceed that hour's PV (curtailed)."
+      },
+      "source": [
+        "plan.hourly[]"
+      ],
+      "values": {
+        "curtailed_hours": 0,
+        "curtailed_kwh": 0,
+        "peak_curtailed_kw": 0.0
+      },
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "所有小时功率均平衡。",
+        "en": "Power balances in every hour."
+      }
+    },
+    {
+      "id": "soc_limits",
+      "layer": "numerical",
+      "mode": "automatic",
+      "responsible": "system",
+      "state": "passed",
+      "title": {
+        "zh": "电池荷电状态限值",
+        "en": "Battery state-of-charge limits"
+      },
+      "why": {
+        "zh": "电池荷电状态必须保持在规划下限与上限之间。",
+        "en": "Battery charge must stay between the planning minimum and the maximum."
+      },
+      "criterion": {
+        "zh": "每小时荷电状态在限值之内。",
+        "en": "Every hour is within the limits."
+      },
+      "source": [
+        "plan.hourly[].soc",
+        "case_spec.json"
+      ],
+      "values": {
+        "minimum": 0.35,
+        "maximum": 0.9,
+        "lowest": 0.35,
+        "highest": 0.8963637375567657
+      },
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "荷电状态保持在 35.0%–90.0% 之内（最低 35.0%，最高 89.6%）。",
+        "en": "Charge stays within 35.0%–90.0% (lowest 35.0%, highest 89.6%)."
+      }
+    },
+    {
+      "id": "soc_evolution",
+      "layer": "numerical",
+      "mode": "automatic",
+      "responsible": "system",
+      "state": "passed",
+      "title": {
+        "zh": "荷电状态演变",
+        "en": "State-of-charge evolution"
+      },
+      "why": {
+        "zh": "每小时能量变化必须等于充放电经效率折算后的结果。",
+        "en": "Each hour's energy change must equal charging and discharging after efficiency."
+      },
+      "criterion": {
+        "zh": "能量误差不超过0.05 kWh。",
+        "en": "Energy error not above 0.05 kWh."
+      },
+      "source": [
+        "plan.hourly[]",
+        "input.initial_soc",
+        "case_spec.json"
+      ],
+      "values": {
+        "max_error_kwh": 6.821210263296962e-13,
+        "tolerance_kwh": 0.05
+      },
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "每小时能量变化与充放电（计效率）一致，最大误差 6.82e-13 kWh。",
+        "en": "Each hour's energy change matches charging and discharging after efficiency; largest error 6.82e-13 kWh."
+      }
+    },
+    {
+      "id": "water_completion",
+      "layer": "numerical",
+      "mode": "automatic",
+      "responsible": "system",
+      "state": "passed",
+      "title": {
+        "zh": "水处理任务完成",
+        "en": "Water-task completion"
+      },
+      "why": {
+        "zh": "每个完整日必须完成规定的水处理电量。",
+        "en": "Every complete day must deliver the required water-treatment energy."
+      },
+      "criterion": {
+        "zh": "每个完整日的水处理电量等于规格值。",
+        "en": "Each complete day equals the specified energy."
+      },
+      "source": [
+        "plan.hourly[].water_kw",
+        "case_spec.json"
+      ],
+      "values": {
+        "days": 1,
+        "required_kwh": 80.0,
+        "energy_kwh": 80.0
+      },
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "1个完整日各完成 80.00 kWh（合计 80.00 kWh）。",
+        "en": "1 complete day(s) each deliver 80.00 kWh (80.00 kWh in total)."
+      }
+    },
+    {
+      "id": "terminal_energy",
+      "layer": "numerical",
+      "mode": "automatic",
+      "responsible": "system",
+      "state": "passed",
+      "title": {
+        "zh": "期末电量",
+        "en": "Terminal energy"
+      },
+      "why": {
+        "zh": "计划结束时电池必须回到规定的期末荷电状态。",
+        "en": "The battery must end the plan at the required terminal charge."
+      },
+      "criterion": {
+        "zh": "期末荷电状态等于规格值。",
+        "en": "End charge equals the specified value."
+      },
+      "source": [
+        "plan.hourly[-1].soc",
+        "case_spec.json"
+      ],
+      "values": {
+        "end_soc": 0.6,
+        "required_soc": 0.6
+      },
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "期末荷电状态 60.0%，要求 60.0%：一致。",
+        "en": "End charge 60.0%, required 60.0%: matches."
+      }
+    },
+    {
+      "id": "reserve",
+      "layer": "numerical",
+      "mode": "automatic",
+      "responsible": "system",
+      "state": "passed",
+      "title": {
+        "zh": "关键负荷备用时长",
+        "en": "Critical-load reserve"
+      },
+      "why": {
+        "zh": "最低荷电状态下电池能支撑关键负荷的时间必须可追溯。",
+        "en": "The time the battery can carry the critical load at minimum charge must be traceable."
+      },
+      "criterion": {
+        "zh": "重新计算的备用时长与计划记录一致。",
+        "en": "The recomputed reserve equals the value recorded in the plan."
+      },
+      "source": [
+        "plan.hourly[].soc",
+        "plan.critical_reserve_hours_at_min_soc",
+        "case_spec.json"
+      ],
+      "values": {
+        "minimum_soc": 0.35,
+        "physical_floor": 0.2,
+        "capacity_kwh": 1100.0,
+        "discharge_efficiency": 0.95,
+        "critical_load_kw": 60.0,
+        "recomputed_hours": 2.6124999999999994,
+        "recorded_hours": 2.6124999999999994
+      },
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "备用时长 = (最低荷电 − 物理下限) × 容量 × 放电效率 ÷ 关键负荷 = (35.0% − 20.0%) × 1100 kWh × 0.95 ÷ 60 kW = 2.61 h，与计划记录值 2.61 h 一致。",
+        "en": "Reserve = (minimum charge − physical floor) × capacity × discharge efficiency ÷ critical load = (35.0% − 20.0%) × 1100 kWh × 0.95 ÷ 60 kW = 2.61 h; matches the plan value of 2.61 h."
+      }
+    },
+    {
+      "id": "solver",
+      "layer": "numerical",
+      "mode": "automatic",
+      "responsible": "system",
+      "state": "passed",
+      "title": {
+        "zh": "求解器质量",
+        "en": "Solver quality"
+      },
+      "why": {
+        "zh": "求解必须收敛，约束残差必须足够小。",
+        "en": "The solve must converge and the constraint residual must be small."
+      },
+      "criterion": {
+        "zh": "状态为已收敛且残差不超过0.0001。",
+        "en": "Converged and residual not above 0.0001."
+      },
+      "source": [
+        "quality",
+        "plan.mip_gap",
+        "plan.max_constraint_residual"
+      ],
+      "values": {
+        "quality": "converged",
+        "mip_gap": 0.005103522883809496,
+        "residual": 6.821210263296962e-13,
+        "residual_limit": 0.0001
+      },
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "已收敛，间隙 0.51%，约束残差 6.82e-13。",
+        "en": "Converged with a 0.51% gap and a constraint residual of 6.82e-13."
+      }
+    },
+    {
+      "id": "equipment",
+      "layer": "site",
+      "mode": "operator",
+      "responsible": "site_operator",
+      "title": {
+        "zh": "设备可用性",
+        "en": "Equipment availability"
+      },
+      "why": {
+        "zh": "计划假设两台柴油机和电池均可用，需要现场确认。",
+        "en": "The plan assumes both diesel units and the battery are available; this needs site confirmation."
+      },
+      "criterion": {
+        "zh": "记录设备状态的观测及其来源。",
+        "en": "An observation of the equipment state and its source is recorded."
+      },
+      "source": [
+        "site evidence records"
+      ],
+      "state": "unconfirmed",
+      "values": {},
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "尚无现场证据；请记录观测值、观测时间和提供者。",
+        "en": "No site evidence recorded yet; record the observation, its time and who supplied it."
+      }
+    },
+    {
+      "id": "fuel",
+      "layer": "site",
+      "mode": "operator",
+      "responsible": "site_operator",
+      "title": {
+        "zh": "燃油储量",
+        "en": "Fuel stock"
+      },
+      "why": {
+        "zh": "柴油发电依赖现场燃油，计划不包含实测储量。",
+        "en": "Diesel generation depends on fuel on site; the plan holds no measured stock."
+      },
+      "criterion": {
+        "zh": "记录实测燃油量（升）、观测时间和来源。",
+        "en": "A measured fuel quantity (litres), its time and its source are recorded."
+      },
+      "source": [
+        "site evidence records"
+      ],
+      "state": "unconfirmed",
+      "values": {},
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "尚无现场证据；请记录观测值、观测时间和提供者。",
+        "en": "No site evidence recorded yet; record the observation, its time and who supplied it."
+      }
+    },
+    {
+      "id": "critical_load",
+      "layer": "site",
+      "mode": "operator",
+      "responsible": "site_operator",
+      "title": {
+        "zh": "关键负荷",
+        "en": "Critical load"
+      },
+      "why": {
+        "zh": "备用时长按假设的关键负荷计算，需与现场实际核对。",
+        "en": "The reserve is computed for an assumed critical load; it needs comparing with the site."
+      },
+      "criterion": {
+        "zh": "记录实测关键负荷（千瓦）、观测时间和来源，并与计划假设比较。",
+        "en": "A measured critical load (kW), its time and its source are recorded and compared with the plan assumption."
+      },
+      "source": [
+        "site evidence records"
+      ],
+      "state": "unconfirmed",
+      "values": {},
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "尚无现场证据；请记录观测值、观测时间和提供者。",
+        "en": "No site evidence recorded yet; record the observation, its time and who supplied it."
+      }
+    },
+    {
+      "id": "temporary_load",
+      "layer": "site",
+      "mode": "operator",
+      "responsible": "site_operator",
+      "title": {
+        "zh": "临时负荷",
+        "en": "Temporary load"
+      },
+      "why": {
+        "zh": "计划不包含固定负荷之外的临时负荷，需要确认是否存在。",
+        "en": "The plan holds no temporary load beyond the fixed profile; its presence needs confirming."
+      },
+      "criterion": {
+        "zh": "记录临时负荷（千瓦，无则0）、观测时间和来源。",
+        "en": "A temporary load (kW, 0 if none), its time and its source are recorded."
+      },
+      "source": [
+        "site evidence records"
+      ],
+      "state": "unconfirmed",
+      "values": {},
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "尚无现场证据；请记录观测值、观测时间和提供者。",
+        "en": "No site evidence recorded yet; record the observation, its time and who supplied it."
+      }
+    },
+    {
+      "id": "maintenance",
+      "layer": "site",
+      "mode": "operator",
+      "responsible": "site_operator",
+      "title": {
+        "zh": "检修安排",
+        "en": "Maintenance"
+      },
+      "why": {
+        "zh": "计划期内的检修会使设备不可用。",
+        "en": "Maintenance during the plan period makes equipment unavailable."
+      },
+      "criterion": {
+        "zh": "记录检修安排的观测及其来源。",
+        "en": "An observation of the maintenance schedule and its source is recorded."
+      },
+      "source": [
+        "site evidence records"
+      ],
+      "state": "unconfirmed",
+      "values": {},
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "尚无现场证据；请记录观测值、观测时间和提供者。",
+        "en": "No site evidence recorded yet; record the observation, its time and who supplied it."
+      }
+    },
+    {
+      "id": "water_requirement",
+      "layer": "site",
+      "mode": "operator",
+      "responsible": "site_operator",
+      "title": {
+        "zh": "供水需求",
+        "en": "Water requirement"
+      },
+      "why": {
+        "zh": "计划按固定的每日水处理批次安排，需要确认现场需求。",
+        "en": "The plan schedules a fixed daily water batch; the site requirement needs confirming."
+      },
+      "criterion": {
+        "zh": "记录供水需求的观测及其来源。",
+        "en": "An observation of the water requirement and its source is recorded."
+      },
+      "source": [
+        "site evidence records"
+      ],
+      "state": "unconfirmed",
+      "values": {},
+      "acceptable": false,
+      "acceptance": null,
+      "accepted": false,
+      "acceptance_stale": false,
+      "text": {
+        "zh": "尚无现场证据；请记录观测值、观测时间和提供者。",
+        "en": "No site evidence recorded yet; record the observation, its time and who supplied it."
+      }
+    }
+  ],
+  "review_summary": {
+    "passed": 10,
+    "failed": 0,
+    "unverified": 3,
+    "limitation": 0,
+    "confirmed": 0,
+    "unconfirmed": 6,
+    "issue": 0
+  },
+  "review_readiness": {
+    "state": "incomplete",
+    "blocking": [],
+    "open": [
+      "input_availability",
+      "facility_applicability",
+      "fengyun_inputs",
+      "equipment",
+      "fuel",
+      "critical_load",
+      "temporary_load",
+      "maintenance",
+      "water_requirement"
+    ],
+    "accepted": [],
+    "text": {
+      "zh": "未完成：未决项：输入可得时间、设施参数适用性、风云实验输入、设备可用性、燃油储量、关键负荷、临时负荷、检修安排、供水需求。",
+      "en": "Incomplete: Open items: Input availability, Facility parameter applicability, Fengyun experimental input, Equipment availability, Fuel stock, Critical load, Temporary load, Maintenance, Water requirement."
+    }
+  },
+  "review_evidence": [],
+  "review_attachments": [],
+  "review_acceptances": [],
+  "review_source": {
+    "file": "case_spec.json",
+    "case_id": "SC-PRASLIN-OFFGRID-001",
+    "version": "0.1-design",
+    "sha256": "81e5d16bc2d6be456dec71a46e54af420e5ca93bd1e2f4255e6e7db89f14a489"
+  },
+  "configuration": {
+    "config_id": "SC-PRASLIN-OFFGRID-001",
+    "version": "0.1-design",
+    "sha256": "81e5d16bc2d6be456dec71a46e54af420e5ca93bd1e2f4255e6e7db89f14a489",
+    "source_file": "case_spec.json",
+    "case_type": "research_reference_not_customer_deployment",
+    "live_control_enabled": false,
+    "parameters": {
+      "provenance": "design_assumptions_not_measured_Cousine_parameters",
+      "grid_connection": "off_grid",
+      "grid_import_kw": 0,
+      "grid_export_kw": 0,
+      "pv": {
+        "dc_capacity_kwp": 360,
+        "ac_limit_kw": 300,
+        "tilt_deg": 10,
+        "azimuth_deg_from_north": 0,
+        "non_temperature_loss_fraction": 0.14,
+        "note": "Physical PV model to be chosen in step 3; do not double-count losses."
+      },
+      "battery": {
+        "nominal_energy_kwh": 1100,
+        "charge_limit_kw": 300,
+        "discharge_limit_kw": 300,
+        "charge_efficiency": 0.95,
+        "discharge_efficiency": 0.95,
+        "physical_soc_min": 0.2,
+        "planning_soc_min": 0.35,
+        "soc_max": 0.9,
+        "initial_soc": 0.6,
+        "terminal_soc_min": 0.6,
+        "wear_cost_usd_per_kwh_discharged": 0.05
+      },
+      "diesel": {
+        "units": 2,
+        "unit_rated_kw": 200,
+        "unit_min_output_fraction": 0.3,
+        "minimum_up_minutes": 60,
+        "minimum_down_minutes": 30,
+        "maximum_starts_per_unit_per_day": 4,
+        "initial_unit_on": [
+          false,
+          false
+        ],
+        "fuel_curve_l_per_hour": {
+          "intercept_per_running_unit": 12,
+          "slope_per_kwh": 0.24
+        },
+        "startup_fuel_l_per_event": 2,
+        "fuel_cost_usd_per_l": 1.25
+      },
+      "fixed_load": {
+        "critical_kw": 60,
+        "profile_type": "repeating_piecewise_constant_local_hour",
+        "blocks": [
+          {
+            "start_hour": 0,
+            "end_hour_exclusive": 6,
+            "kw": 70
+          },
+          {
+            "start_hour": 6,
+            "end_hour_exclusive": 9,
+            "kw": 100
+          },
+          {
+            "start_hour": 9,
+            "end_hour_exclusive": 17,
+            "kw": 90
+          },
+          {
+            "start_hour": 17,
+            "end_hour_exclusive": 21,
+            "kw": 180
+          },
+          {
+            "start_hour": 21,
+            "end_hour_exclusive": 24,
+            "kw": 80
+          }
+        ],
+        "daily_energy_kwh": 2400
+      },
+      "flexible_load": {
+        "name": "Shiftable water-treatment batch",
+        "power_kw": 20,
+        "required_hours_per_day": 4,
+        "daily_energy_kwh": 80,
+        "earliest_local_hour": 9,
+        "finish_by_local_hour": 17,
+        "minimum_continuous_run_minutes": 60,
+        "rule_baseline_start_hour": 9,
+        "water_storage_assumption": "Adequate buffer for the permitted shift window; no reduction of required daily work."
+      },
+      "total_daily_load_energy_kwh": 2480,
+      "reserve_requirement": {
+        "critical_only_duration_hours": 2,
+        "energy_origin": "Battery reserve above physical SOC floor",
+        "note": "Energy adequacy calculation only, not proof of transient island-grid stability or automatic transfer performance."
+      }
+    },
+    "recorded": true,
+    "recorded_at": "2026-11-24T02:15:17.324060+00:00",
+    "matches_current": true
+  },
+  "graph_version": "440963464d629a66f6d499e561a33d9865a51e46b505f7a1e73ae7bde2ee3c3c",
+  "source_usage": [
+    {
+      "source": "gfs-open-meteo",
+      "name": {
+        "zh": "GFS 预报",
+        "en": "GFS forecast"
+      },
+      "used": true,
+      "recorded_as": "GFS via Open-Meteo",
+      "basis": "snapshot source.weather"
+    },
+    {
+      "source": "iodc-open-meteo",
+      "name": {
+        "zh": "EUMETSAT IODC 卫星",
+        "en": "EUMETSAT IODC satellite"
+      },
+      "used": true,
+      "recorded_as": "EUMETSAT IODC via Open-Meteo",
+      "basis": "snapshot source.satellite"
+    },
+    {
+      "source": "fengyun-fy4b-agri-ssr",
+      "name": {
+        "zh": "风云四号B AGRI SSR",
+        "en": "FY-4B AGRI L2 SSR (Fengyun)"
+      },
+      "used": true,
+      "recorded_as": null,
+      "basis": "snapshot source.fengyun_used",
+      "integration": "samples_unverified",
+      "state": "used",
+      "details": {
+        "recipe_version": "fy-clear-blend-v1",
+        "experimental": true,
+        "registry_sha256": "68de2e996da2f92852bef18d305aada1f9d94dabf029f2aa6caf592b73094817",
+        "availability_basis": "product_creation_plus_30_minutes_assumed_not_receipt_log",
+        "fallback_reason": null,
+        "used_samples": [
+          {
+            "filename": "FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704063000_20260704064459_4000M_V0001.NC",
+            "sha256": "26a6a57ec0e7bf0a3b6b6af4ccc80edd90db13cff27eb691c5b955c0093d53a8",
+            "observation_start_utc": "2026-07-04T06:30:02.354000+00:00",
+            "observation_end_utc": "2026-07-04T06:42:54.309000+00:00",
+            "available_time_assumed": "2026-07-04T07:21:02+00:00",
+            "ssi_w_m2": 726.1644897460938,
+            "dqf": 3
+          },
+          {
+            "filename": "FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704064500_20260704065959_4000M_V0001.NC",
+            "sha256": "1e16e8241ff16e2d8b4054c37f126c749913a9803c0110ecfadf56e4afb1eb45",
+            "observation_start_utc": "2026-07-04T06:45:02.355000+00:00",
+            "observation_end_utc": "2026-07-04T06:57:54.300000+00:00",
+            "available_time_assumed": "2026-07-04T07:35:40+00:00",
+            "ssi_w_m2": 777.8143310546875,
+            "dqf": 3
+          },
+          {
+            "filename": "FY4B-_AGRI--_N_DISK_1050E_L2-_SSR-_MULT_NOM_20260704070000_20260704071459_4000M_V0001.NC",
+            "sha256": "ffce0c8a485a56ed4ecaaa509a7fc57266607a801d6d190ea06eb688db86453b",
+            "observation_start_utc": "2026-07-04T07:00:02.345000+00:00",
+            "observation_end_utc": "2026-07-04T07:12:54.300000+00:00",
+            "available_time_assumed": "2026-07-04T07:51:10+00:00",
+            "ssi_w_m2": 814.5421142578125,
+            "dqf": 3
+          }
+        ]
+      }
+    }
+  ],
+  "fengyun_usage": []
+}

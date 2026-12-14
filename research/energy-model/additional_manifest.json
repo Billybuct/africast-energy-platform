@@ -1,0 +1,605 @@
+[
+  {
+    "name": "catalog_amitie_2026",
+    "url": "https://galilee.univ-reunion.fr/thredds/catalog/dataTextfiles/Seychelles/amitie/2026/catalog.xml",
+    "retrieved_at_utc": "2026-11-02T04:18:50.327528+00:00",
+    "status": 200,
+    "file": "raw\\catalog_amitie_2026.body",
+    "sha256": "efb3d74766fdde516261058a898889095e571381dc2de2d29c50b7c6579cf27b",
+    "bytes": 8759
+  },
+  {
+    "name": "catalog_amitie_2025",
+    "url": "https://galilee.univ-reunion.fr/thredds/catalog/dataTextfiles/Seychelles/amitie/2025/catalog.xml",
+    "retrieved_at_utc": "2026-11-02T04:18:50.327528+00:00",
+    "status": 200,
+    "file": "raw\\catalog_amitie_2025.body",
+    "sha256": "f45ddc335bdb1cf7266d57c0e9b98b4c10e2c43fd4faa1a015979f02273904c1",
+    "bytes": 8470
+  },
+  {
+    "name": "obs_anse_2026-03",
+    "url": "https://galilee.univ-reunion.fr/thredds/fileServer/dataTextfiles/Seychelles/anseboileau/2026/anseboileau_2026-03.csv",
+    "retrieved_at_utc": "2026-11-02T04:18:52.054560+00:00",
+    "status": 200,
+    "file": "raw\\obs_anse_2026-03.body",
+    "sha256": "fa0c799eaf0d5701a5afd13193fd45027578510d8d5d07a7dff31c9e8a4cd8e8",
+    "bytes": 3199456
+  },
+  {
+    "name": "obs_anse_2026-01",
+    "url": "https://galilee.univ-reunion.fr/thredds/fileServer/dataTextfiles/Seychelles/anseboileau/2026/anseboileau_2026-01.csv",
+    "retrieved_at_utc": "2026-11-02T04:18:50.327528+00:00",
+    "status": 200,
+    "file": "raw\\obs_anse_2026-01.body",
+    "sha256": "500ee41845df1cd23025b20ae6b741a7944b84f6c58313fc82a36a1f898148c7",
+    "bytes": 3416183
+  },
+  {
+    "name": "gfs_amitie_2026-09-01_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-01T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:20:50.454840+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-01_00.body",
+    "sha256": "e2b1705bb7c09e227ab44080f1800242c5ca5b39e295a8bc065559692f561d18",
+    "bytes": 4498
+  },
+  {
+    "name": "gfs_amitie_2026-09-01_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-01T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:20:54.620283+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-01_12.body",
+    "sha256": "c4c224629dc2e5cf846b5ea19b0b0f0f53d9ca64310810290107d4629445cfdb",
+    "bytes": 4489
+  },
+  {
+    "name": "gfs_amitie_2026-09-02_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-02T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:20:58.381742+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-02_00.body",
+    "sha256": "2057ce1231b829697d6a682f51d59db7307b2ffa3ebc6c45852c76efae9c7505",
+    "bytes": 4510
+  },
+  {
+    "name": "obs_anse_2026-02",
+    "url": "https://galilee.univ-reunion.fr/thredds/fileServer/dataTextfiles/Seychelles/anseboileau/2026/anseboileau_2026-02.csv",
+    "retrieved_at_utc": "2026-11-02T04:18:51.735457+00:00",
+    "status": 200,
+    "file": "raw\\obs_anse_2026-02.body",
+    "sha256": "1c843d54d1e752413a4b6fe816ac11e85a1980d6e3bf85ce378878dbed155eb6",
+    "bytes": 3847613
+  },
+  {
+    "name": "gfs_amitie_2026-09-02_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-02T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:02.571524+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-02_12.body",
+    "sha256": "ae249f6f071a670454b7653fdddc37d42911f7cd07ce8a0fe5b426c322246168",
+    "bytes": 4526
+  },
+  {
+    "name": "gfs_amitie_2026-09-03_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-03T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:05.393176+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-03_00.body",
+    "sha256": "2328ad128d4a4165006a35281e9216939115e84ca3d6fd5cfd538fae7f806a48",
+    "bytes": 4527
+  },
+  {
+    "name": "gfs_amitie_2026-09-03_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-03T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:08.017239+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-03_12.body",
+    "sha256": "50dcce95cffe99351cdf2d85a7217d1b5bac75784deaf0b6eb0dadefcba64058",
+    "bytes": 4529
+  },
+  {
+    "name": "gfs_amitie_2026-09-04_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-04T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:10.952576+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-04_00.body",
+    "sha256": "813dcefc3e23cdab285ddb6c4f709dbf3ffefc38465a91b722644a39fcca1dec",
+    "bytes": 4531
+  },
+  {
+    "name": "gfs_amitie_2026-09-04_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-04T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:16.412045+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-04_12.body",
+    "sha256": "83557d1b3bada91e2517c71853a3e6d3daffad0c73bae581c30bf0175de8569b",
+    "bytes": 4531
+  },
+  {
+    "name": "gfs_amitie_2026-09-05_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-05T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:19.701272+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-05_00.body",
+    "sha256": "487b0d668dfe84c5ae5f3d5778d11c7eeb66cd24111f4b08a3cbc5e7391d28a1",
+    "bytes": 4537
+  },
+  {
+    "name": "gfs_amitie_2026-09-05_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-05T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:26.766501+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-05_12.body",
+    "sha256": "6ddf6e4d1cfee11b93172bdfcdd440e6408d56f955d383b833ee4b34b796d94f",
+    "bytes": 4527
+  },
+  {
+    "name": "gfs_amitie_2026-09-06_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-06T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:29.041040+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-06_00.body",
+    "sha256": "36ca9514d9640f65365fd278b0a83a95523473e23bb6398192811da43523da0c",
+    "bytes": 4518
+  },
+  {
+    "name": "gfs_amitie_2026-09-06_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-06T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:30.845991+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-06_12.body",
+    "sha256": "9041bbb2f5866b3cce6ae81aecef2cd1de7775e80edb90de60e611068ccdc8cf",
+    "bytes": 4516
+  },
+  {
+    "name": "gfs_amitie_2026-09-07_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-07T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:40.705581+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-07_00.body",
+    "sha256": "840889043019e7acab6c0b80e21fc1d87e13ac3ee6897cb64cd004ad7dc99114",
+    "bytes": 4508
+  },
+  {
+    "name": "gfs_amitie_2026-09-07_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-07T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:41.681871+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-07_12.body",
+    "sha256": "6022f4ebf7b8744757f1cde347068be88f071aba554a47c57beb3eff2e78f332",
+    "bytes": 4498
+  },
+  {
+    "name": "gfs_amitie_2026-09-08_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-08T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:45.996663+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-08_00.body",
+    "sha256": "a488a06bd39340ba3b456bae9215732c51aaf29a5851626d0937dfb6027b2979",
+    "bytes": 4456
+  },
+  {
+    "name": "gfs_amitie_2026-09-08_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-08T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:48.229229+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-08_12.body",
+    "sha256": "3eb917a2c7ac0db215eec5c32dd6caa14fc380c3a47ac1b7f6b026e58bbd4e66",
+    "bytes": 4498
+  },
+  {
+    "name": "gfs_amitie_2026-09-09_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-09T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:51.826601+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-09_00.body",
+    "sha256": "25dffa4bfbd7019119f418cdd67d9e52e6fea69d9ee5ef67b641977457603b45",
+    "bytes": 4480
+  },
+  {
+    "name": "gfs_amitie_2026-09-09_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-09T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:54.562770+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-09_12.body",
+    "sha256": "9697c8ebcd2003dc020762a1e435afa3a8c8a8d6d8db13f1e6353ed2f6dc79e8",
+    "bytes": 4446
+  },
+  {
+    "name": "gfs_amitie_2026-09-10_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-10T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:21:55.953004+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-10_00.body",
+    "sha256": "a0aab2d0b3386a4e4696a8e8d2518f7b863be6756aaa0529d461a11dae7c0d2b",
+    "bytes": 4450
+  },
+  {
+    "name": "gfs_amitie_2026-09-10_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-10T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:00.946730+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-10_12.body",
+    "sha256": "d61144029e2e87fa581fcda744bc54730d6a079f600214eadfb924b002b1e17e",
+    "bytes": 4417
+  },
+  {
+    "name": "gfs_amitie_2026-09-11_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-11T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:05.320016+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-11_00.body",
+    "sha256": "9e04f596fd7e8bc6688a22641ea73499c3f01554685fee1c4134d8c52530d051",
+    "bytes": 4404
+  },
+  {
+    "name": "gfs_amitie_2026-09-11_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-11T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:09.516365+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-11_12.body",
+    "sha256": "700ec68bf5510345e2af21b8e5273b25d96461f2a4d8add2103d2208a679299e",
+    "bytes": 4425
+  },
+  {
+    "name": "gfs_amitie_2026-09-12_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-12T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:13.588071+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-12_00.body",
+    "sha256": "8518c28a7c266a5bba5e404e46919f0d0cbded66ccbc8a327bd1df3398f6e4f7",
+    "bytes": 4447
+  },
+  {
+    "name": "gfs_amitie_2026-09-12_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-12T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:15.912128+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-12_12.body",
+    "sha256": "9ad9dde9d0fca1d3fa40d59b8c8a8dfe9d86786cdc94ed5775a9d81d5b2a9b48",
+    "bytes": 4444
+  },
+  {
+    "name": "gfs_amitie_2026-09-13_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-13T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:20.097439+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-13_00.body",
+    "sha256": "024cbd4d1fe52b229470d9215f964b2efc6bd04db18fcc4ec5cff43da9c916b3",
+    "bytes": 4433
+  },
+  {
+    "name": "gfs_amitie_2026-09-13_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-13T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:21.831686+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-13_12.body",
+    "sha256": "0e2f5e5b7521e1b68dbba7c3a17cfd438379aae651090a3c1476f548d4315d1b",
+    "bytes": 4448
+  },
+  {
+    "name": "gfs_amitie_2026-09-14_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-14T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:28.348973+00:00",
+    "status": 400,
+    "file": "raw\\gfs_amitie_2026-09-14_12.body",
+    "sha256": "c6b189c00aa1dbd014f343564040fe57e453a899089517af3fb37824636b71dc",
+    "bytes": 110
+  },
+  {
+    "name": "gfs_amitie_2026-09-14_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-14T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:25.008302+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-14_00.body",
+    "sha256": "c5c5f8da0fb4a9a8ab12e969a777e927de676dc5fc42c22bc1928f12ea0b111a",
+    "bytes": 4415
+  },
+  {
+    "name": "gfs_amitie_2026-09-15_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-15T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:29.818311+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-15_00.body",
+    "sha256": "ab7aba17c943be48940f0b4b4bcf7643116f967daec4270c79bb68f3e5e478a1",
+    "bytes": 4447
+  },
+  {
+    "name": "gfs_amitie_2026-09-15_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-15T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:29.836310+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-15_12.body",
+    "sha256": "bc7fc7838307bada91ed2accf7235f13f2243ed80c4f6c926d65f0cb739f633e",
+    "bytes": 4429
+  },
+  {
+    "name": "gfs_amitie_2026-09-16_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-16T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:34.686114+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-16_00.body",
+    "sha256": "19078f636ea5483bea5e0e4f279fc9217a7a755f4117ab3d2988e32ac13c602d",
+    "bytes": 4438
+  },
+  {
+    "name": "gfs_amitie_2026-09-16_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-16T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:36.020420+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-16_12.body",
+    "sha256": "86eaf5be41979309e1d9e74d99efc39144f50e7338a65ed91666a6bc127baab3",
+    "bytes": 4438
+  },
+  {
+    "name": "gfs_amitie_2026-09-17_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-17T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:38.846076+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-17_00.body",
+    "sha256": "6bb6e32479ad3bba286f8feb91c8b916b681dfaa63c1e501b15dcc1d79f3e683",
+    "bytes": 4457
+  },
+  {
+    "name": "gfs_amitie_2026-09-17_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-17T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:40.284739+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-17_12.body",
+    "sha256": "e9bf84b4c67fa494a374ebba8ff462ecb8fbe342566e89bf785214aab9fa8da3",
+    "bytes": 4444
+  },
+  {
+    "name": "gfs_amitie_2026-09-18_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-18T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:44.562380+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-18_00.body",
+    "sha256": "d32561cd30d70669f045964c3029883493e1dee03908a64ee8141ba790eff2d5",
+    "bytes": 4450
+  },
+  {
+    "name": "gfs_amitie_2026-09-18_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-18T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:46.184289+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-18_12.body",
+    "sha256": "b95fd81432e299a9736c57e01881870355ff41ab1183e0e6727710e9344ec98a",
+    "bytes": 4448
+  },
+  {
+    "name": "gfs_amitie_2026-09-19_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-19T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:48.786614+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-19_00.body",
+    "sha256": "843952882710df995cbd97a9f3a7ee5fb848d720d7f69b5fdb9543196396a551",
+    "bytes": 4444
+  },
+  {
+    "name": "gfs_amitie_2026-09-19_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-19T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:53.833473+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-19_12.body",
+    "sha256": "bb77cd2023ec626652c464dd4094f0ff5ff2b2af3842424f1cf9a7a2361358a5",
+    "bytes": 4476
+  },
+  {
+    "name": "gfs_amitie_2026-09-20_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-20T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:55.553895+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-20_00.body",
+    "sha256": "92d5189fa168c14443f4be30db579179d94175b44a4543b5471d3f8ad2729c55",
+    "bytes": 4452
+  },
+  {
+    "name": "gfs_amitie_2026-09-20_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-20T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:57.729876+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-20_12.body",
+    "sha256": "35d7abe892c144d2e2d5a59ad75982e899d0911217e0731be6b638a7a8835262",
+    "bytes": 4427
+  },
+  {
+    "name": "gfs_amitie_2026-09-21_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-21T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:22:59.927607+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-21_00.body",
+    "sha256": "c2b8bdac463581bc334e634d1074953e7305d84056e9a2e32283d02981b93bd3",
+    "bytes": 4428
+  },
+  {
+    "name": "gfs_amitie_2026-09-21_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-21T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:00.831108+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-21_12.body",
+    "sha256": "f8870fe28baefd1e322844e249b55f7759ffc72ae665420d6141c6f5df51ff32",
+    "bytes": 4443
+  },
+  {
+    "name": "gfs_amitie_2026-09-22_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-22T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:02.330249+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-22_00.body",
+    "sha256": "44eb1c557d2e1c3e994596d49aab173b6248706d71d64e8fa4fca8e7621afcef",
+    "bytes": 4447
+  },
+  {
+    "name": "gfs_amitie_2026-09-22_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-22T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:07.282358+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-22_12.body",
+    "sha256": "5a0533f9598c4efb4c465bf59591cdffb316f145a0bb899aa048d3acd05aa6f1",
+    "bytes": 4460
+  },
+  {
+    "name": "gfs_amitie_2026-09-23_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-23T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:09.676531+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-23_00.body",
+    "sha256": "0aad1d8b7c05fde497debcc3603d58f678650dc184c00894d3cd015761cdd480",
+    "bytes": 4497
+  },
+  {
+    "name": "gfs_amitie_2026-09-23_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-23T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:10.877732+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-23_12.body",
+    "sha256": "f14cd3d56670fd84fdec79b9828a9e096f172e12a55e4712579fc8c29a9c7f06",
+    "bytes": 4497
+  },
+  {
+    "name": "gfs_amitie_2026-09-24_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-24T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:13.112584+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-24_00.body",
+    "sha256": "7b9dc0574537508aef27cbbbc64f82a886d46c34454f759b3819d79296b18806",
+    "bytes": 4476
+  },
+  {
+    "name": "gfs_amitie_2026-09-24_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-24T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:15.839674+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-24_12.body",
+    "sha256": "8d331df32cfa17338f20b687b4e8bc4daf87544ffcc84cabe9b4e93011a6acb3",
+    "bytes": 4518
+  },
+  {
+    "name": "gfs_amitie_2026-09-25_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-25T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:17.727797+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-25_00.body",
+    "sha256": "f1922034fea8948e3ad2d93438e2186b807daeea480951332443c87ba29d0123",
+    "bytes": 4523
+  },
+  {
+    "name": "gfs_amitie_2026-09-25_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-25T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:21.122598+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-25_12.body",
+    "sha256": "cfa97c9bbf44e9ff71ca42ce2b8ac86f34231388827c5051d33e6aa81edece84",
+    "bytes": 4503
+  },
+  {
+    "name": "gfs_amitie_2026-09-26_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-26T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:23.469450+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-26_00.body",
+    "sha256": "995b318a1c739b9320dbc21b88acf1382892e3f0f6ae57a9385f7372dc7bff02",
+    "bytes": 4493
+  },
+  {
+    "name": "gfs_amitie_2026-09-26_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-26T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:24.566979+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-26_12.body",
+    "sha256": "21cd77b27288eea75d4b1a94f6749ad273b46e4bd045c066d96bad11c9d7e22a",
+    "bytes": 4503
+  },
+  {
+    "name": "gfs_amitie_2026-09-27_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-27T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:27.329895+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-27_00.body",
+    "sha256": "745c97eb4616a873b2898b5feedfbb3fbf1ef88165f75a097af1056d29a4e740",
+    "bytes": 4504
+  },
+  {
+    "name": "gfs_amitie_2026-09-27_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-27T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:28.016486+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-27_12.body",
+    "sha256": "986cad1a997eb82f53f4266398d7ac26c0ca534b451fd780832a4ce36da4ecdc",
+    "bytes": 4513
+  },
+  {
+    "name": "gfs_amitie_2026-09-28_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-28T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:30.601930+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-28_00.body",
+    "sha256": "cc9b355524d593ba007a7107294ea51e43940702c989c2f475cb84b9340804e2",
+    "bytes": 4538
+  },
+  {
+    "name": "gfs_amitie_2026-09-28_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-28T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:32.738889+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-28_12.body",
+    "sha256": "d0a76edf50ee4c43d8d2b9b39e9778e43061a687decd607de5c4d49a98f979dd",
+    "bytes": 4513
+  },
+  {
+    "name": "gfs_amitie_2026-09-29_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-29T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:35.608695+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-29_00.body",
+    "sha256": "95fb94a9e7a5d40347ef52409cb0e65ce9b3e02654d5f4c8705c31939170f70f",
+    "bytes": 4506
+  },
+  {
+    "name": "gfs_amitie_2026-09-29_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-29T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:36.387352+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-29_12.body",
+    "sha256": "8ca0e618418cc228626bc124335e8419f9d095490585fea67b196c76a76f4dec",
+    "bytes": 4490
+  },
+  {
+    "name": "gfs_amitie_2026-09-30_00",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-30T00:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:38.528249+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-30_00.body",
+    "sha256": "e06c2d78902c51f0f715562814874e21121e09c52a38b86a4d7c1471032814ae",
+    "bytes": 4513
+  },
+  {
+    "name": "gfs_amitie_2026-09-30_12",
+    "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-4.321022&longitude=55.693361&models=gfs_global&run=2026-09-30T12:00&hourly=shortwave_radiation,diffuse_radiation,temperature_2m,cloud_cover,wind_speed_10m&forecast_days=4&timezone=GMT&wind_speed_unit=ms",
+    "retrieved_at_utc": "2026-11-02T04:23:40.378903+00:00",
+    "status": 200,
+    "file": "raw\\gfs_amitie_2026-09-30_12.body",
+    "sha256": "0f8fc19e1067f2e87e01a569eb0c70d98d4b46d5bdf63500f640ba894474b148",
+    "bytes": 4476
+  },
+  {
+    "name": "sat_iodc_amitie_2026_09",
+    "url": "https://satellite-api.open-meteo.com/v1/archive?latitude=-4.321022&longitude=55.693361&models=eumetsat_lsa_saf_iodc&hourly=shortwave_radiation&start_date=2026-09-01&end_date=2026-09-30&timezone=GMT&temporal_resolution=native",
+    "retrieved_at_utc": "2026-11-02T04:23:43.538808+00:00",
+    "status": 200,
+    "file": "raw\\sat_iodc_amitie_2026_09.body",
+    "sha256": "79dd2348d9f792c9b079aa3cb80f587550fc221bf9a5deab0dab09f240761860",
+    "bytes": 68718
+  },
+  {
+    "name": "obs_amitie_2025-04",
+    "url": "https://galilee.univ-reunion.fr/thredds/fileServer/dataTextfiles/Seychelles/amitie/2025/amitie_2025-04.csv",
+    "retrieved_at_utc": "2026-11-02T04:20:35.445141+00:00",
+    "status": 200,
+    "file": "raw\\obs_amitie_2025-04.body",
+    "sha256": "92a372b52727c1447c7496cabdad565c96cec4f796ee4ad73bb97e2469ff7460",
+    "bytes": 4320335
+  }
+]

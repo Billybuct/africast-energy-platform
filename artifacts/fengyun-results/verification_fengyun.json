@@ -1,0 +1,56 @@
+{
+  "scope": "single_origin_smoke_test_not_multiday_validation",
+  "origin": "2026-07-04T12:00:00+04:00",
+  "used_samples": 3,
+  "registry_sha256": "68de2e996da2f92852bef18d305aada1f9d94dabf029f2aa6caf592b73094817",
+  "recipe_version": "fy-clear-blend-v1",
+  "forecast_metrics": {
+    "first_6_hours": {
+      "observed_only_hours": 6,
+      "baseline": {
+        "mae_kw": 34.27797708300707,
+        "rmse_kw": 38.296277865755414
+      },
+      "candidate": {
+        "mae_kw": 32.5550483059943,
+        "rmse_kw": 36.191508221984265
+      }
+    },
+    "first_48_hours": {
+      "observed_only_hours": 26,
+      "baseline": {
+        "mae_kw": 39.61356348192127,
+        "rmse_kw": 48.510489377952766
+      },
+      "candidate": {
+        "mae_kw": 39.21596453337986,
+        "rmse_kw": 48.13613678770667
+      }
+    }
+  },
+  "baseline": {
+    "forecast_pv_kwh_48h": 3616.434213243012,
+    "planned_cost_usd": 678.2014658387417,
+    "solver_quality": "converged",
+    "solver_gap": 0.014916646854031962
+  },
+  "candidate": {
+    "forecast_pv_kwh_48h": 3625.760449686454,
+    "planned_cost_usd": 668.491679202609,
+    "solver_quality": "converged",
+    "solver_gap": 0.005103522883809496
+  },
+  "reports_http_status": {
+    "zh": 200,
+    "en": 200
+  },
+  "historical_origin_fallback": "night_origin",
+  "missing_registry_fallback": "missing_registry_or_source",
+  "limitations": [
+    "One origin only; recipe constants have not been fitted or validated.",
+    "PV reference is modeled from station observations, not measured facility production.",
+    "Optimized costs use forecasts and are not realized operating savings.",
+    "Solver tolerance and tie-breaking can change costs between runs.",
+    "Historical satellite availability is assumed from creation+30min, not measured receipt."
+  ]
+}

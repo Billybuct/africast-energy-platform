@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" preserveAspectRatio="none">
+  <!-- Feather the detail layer along the coastline so the open sea is continuous. -->
+  <defs><filter id="edge" x="-15%" y="-15%" width="130%" height="130%">
+    <feGaussianBlur stdDeviation="14"/>
+  </filter></defs>
+  <path fill="white" filter="url(#edge)" d="M 0 340
+    Q 30 224 101 184 L 188 123 206 58 Q 231 25 286 55 L 300 110 403 71
+    487 93 553 44 635 81 710 6 835 -9 936 45 1018 44 1226 138
+    1435 192 1520 254 1540 337 1465 377 1537 435 1537 491
+    1455 526 1530 622 1400 718 1247 757 1287 848 1090 886 985 849
+    810 891 645 976 442 864 151 867 0 771 0 710 62 693 0 629Z"/>
+</svg>

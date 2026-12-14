@@ -1,0 +1,46 @@
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    restart: unless-stopped
+    environment:
+      AFRICAST_ENERGY_ROOT: /research/energy-model
+      AFRICAST_ENERGY_PYTHON: ${AFRICAST_ENERGY_CONTAINER_PYTHON:?Set a Linux energy Python runtime path}
+    volumes:
+      - ../backend/data:/app/backend/data
+      - ${AFRICAST_ENERGY_HOST_ROOT:?Set the complete research directory}:/research:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=5)"]
+      interval: 30s
+      timeout: 6s
+      retries: 3
+  gateway:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    restart: unless-stopped
+    command: ["python", "-m", "server.access"]
+    environment:
+      AFRICAST_ORIGIN: http://app:8000
+      AFRICAST_GATEWAY_HOST: 0.0.0.0
+      AFRICAST_GATEWAY_PORT: 8010
+      AFRICAST_VIEWER_PASSWORD: ${AFRICAST_VIEWER_PASSWORD:?Set a viewer access password}
+      AFRICAST_EDITOR_PASSWORD: ${AFRICAST_EDITOR_PASSWORD:?Set a different editor access password}
+    depends_on:
+      app:
+        condition: service_healthy
+  proxy:
+    image: caddy:2
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    environment:
+      AFRICAST_DOMAIN: ${AFRICAST_DOMAIN:?Set your domain with DNS pointing to this server}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on: [gateway]
+volumes:
+  caddy_data:
+  caddy_config:

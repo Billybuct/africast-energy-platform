@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#edfff6"><title>AfriCast · 海岛能源仿真平台</title>
+  <link rel="icon" href="/static/island.svg">
+  <link rel="stylesheet" href="/static/energy.css?v=20261214-3">
+  <link rel="stylesheet" href="/static/energy-extra.css?v=20261214-3">
+  <link rel="stylesheet" href="/static/model-settings.css?v=20261028-1">
+  <link rel="stylesheet" href="/static/twin.css?v=2">
+  <link rel="preload" href="/static/praslin.png?v=2" as="image">
+</head>
+<body data-view="overview">
+<div class="app-shell">
+  <div class="app-main">
+    <header class="mast">
+      <a class="wordmark" href="/">
+        <svg viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <defs><linearGradient id="logo" x2=".8" y2="1"><stop stop-color="#7cdb65"/><stop offset="1" stop-color="#00a477"/></linearGradient></defs>
+          <path d="M4 29C-1 12 14 4 37 3c3 15-2 24-16 26l8-12-9 1 6-11L10 23l10-1-5 7Z" fill="url(#logo)"/>
+          <path d="M2 32q8-5 18-1t22-4q-5 11-21 8T2 32" fill="#009f83"/><path d="M7 36q5-1 12 1t16-1Q23 46 7 36" fill="#087d72"/>
+        </svg>
+        <span data-zh="海岛能源仿真平台" data-en="AfriCast Energy">海岛能源仿真平台</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <button class="nav-item" data-page="overview"><i data-icon="cube"></i><b data-zh="海岛孪生" data-en="Island twin">海岛孪生</b></button>
+        <button class="nav-item" data-page="schedule"><i data-icon="trend"></i><b data-zh="预测排程" data-en="Dispatch">预测排程</b></button>
+        <button class="nav-item" data-page="compare"><i data-icon="compare"></i><b data-zh="方案比较" data-en="Compare">方案比较</b></button>
+        <button class="nav-item" data-page="data"><i data-icon="data"></i><b data-zh="数据与模型" data-en="Data & models">数据与模型</b></button>
+        <button class="nav-item" data-page="review"><i data-icon="report"></i><b data-zh="复核报告" data-en="Review">复核报告</b></button>
+      </nav>
+      <div class="actions">
+        <button id="openConditions" class="primary"><i data-icon="sliders"></i><span data-zh="仿真设置" data-en="Scenario">仿真设置</span></button>
+        <button id="openModelSettings"><i data-icon="gear"></i><span class="sr-only" data-model-text="title"></span></button>
+        <button id="lang" aria-label="Switch language">EN</button>
+      </div>
+    </header>
+    <main>
+      <div class="page-heading"><div><b id="currentPage" hidden></b><h1 id="pageTitle"></h1><p id="pageDescription"></p></div></div>
+      <div class="context-strip"><span><i class="status-dot"></i><b data-zh="普拉兰 · Amitie" data-en="Praslin · Amitie">普拉兰 · Amitie</b></span><span id="contextDate">—</span><span id="contextMethod">—</span><span class="badge" id="quality">—</span><span class="context-version" id="contextVersion">—</span></div>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <div id="adoptedSelection" class="selection-summary" hidden></div>
+      <div class="work-layout">
+        <div class="workspace-content">
+          <section id="page-overview" class="workspace-page">
+            <div class="twin">
+              <div id="viewport" tabindex="0" role="group" aria-label="海岛孪生">
+                <div id="world">
+                  <img src="/static/praslin.png?v=2" draggable="false" alt="Praslin island microgrid" fetchpriority="high">
+                  <img class="terrain" src="/static/facilities.png?v=2" draggable="false" alt="" fetchpriority="high">
+                  <img class="evening" src="/static/night.png" draggable="false" alt="" fetchpriority="low">
+                  <img class="evening terrain" src="/static/night-detail.png" draggable="false" alt="" fetchpriority="low">
+                  <svg id="routes" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"></svg>
+                  <div id="markers"></div>
+                </div>
+              </div>
+              <div class="scene-ui">
+                <div class="site-info">
+                  <div><i data-icon="pin"></i><strong data-zh="普拉兰岛" data-en="Praslin">普拉兰岛</strong><span class="simulation"><i class="status-dot"></i><b data-zh="历史仿真" data-en="Simulation"></b></span></div>
+                  <span id="siteDate"></span>
+                </div>
+                <div class="layers glass">
+                  <button id="labels" aria-pressed="true"><i data-icon="tag"></i><span data-zh="设备标签" data-en="Labels"></span></button>
+                  <button id="lines" aria-pressed="true"><i data-icon="route"></i><span data-zh="能量流" data-en="Flow"></span></button>
+                </div>
+                <div class="map-tools glass">
+                  <button id="zoomIn" data-icon="plus"></button>
+                  <button id="zoomOut" data-icon="minus"></button>
+                  <button id="resetMap" data-icon="focus"></button>
+                  <button id="expandMap" data-icon="expand"></button>
+                </div>
+                <div class="transport glass">
+                  <button id="prevHour" data-icon="prev"></button><button id="play" data-icon="play"></button><button id="nextHour" data-icon="next"></button>
+                  <div id="clock">—</div>
+                  <div class="scrub"><input id="playhead" type="range" min="0" max="47" value="12" aria-label="Plan hour"><div id="ticks"></div></div>
+                  <button id="rate">1×</button>
+                </div>
+              </div>
+              <button id="restoreMonitor" class="glass"><i data-icon="activity"></i><span data-zh="能源看板" data-en="Monitor"></span></button>
+              <aside class="monitor glass">
+                <div class="monitor-head">
+                  <h2><i data-icon="activity"></i><span data-zh="能源看板" data-en="Energy monitor"></span></h2>
+                  <button id="summaryOpen"><span data-zh="运行总览" data-en="Overview"></span><i data-icon="arrow"></i></button>
+                  <button id="fold" data-icon="fold"></button>
+                </div>
+                <div id="liveMetrics"></div>
+                <section class="trend">
+                  <div class="trend-title"><h3 data-zh="功率趋势" data-en="Power"></h3><span data-zh="光伏" data-en="PV"></span><span data-zh="总负荷" data-en="Load"></span><small>kW</small></div>
+                  <svg id="powerTrend" viewBox="0 0 310 134" role="slider" tabindex="0" aria-label="Power trend" aria-valuemin="0" aria-valuemax="47"></svg>
+                </section>
+                <section class="assets">
+                  <div class="trend-title"><h3 data-zh="设备状态" data-en="Equipment"></h3><button data-jump="schedule"><span data-zh="查看排程" data-en="Dispatch"></span><i data-icon="right"></i></button></div>
+                  <div id="devices"></div>
+                </section>
+                <section id="assetDetail" hidden>
+                  <button id="backAssets"><i data-icon="left"></i><span data-zh="全部设备" data-en="All equipment"></span></button>
+                  <div id="assetBody"></div>
+                  <button id="askAsset" class="primary"><i data-icon="chat"></i><span data-zh="问小屿这个时段" data-en="Ask about this hour"></span></button>
+                  <button data-jump="schedule" data-zh="查看完整排程" data-en="Full dispatch"></button>
+                </section>
+              </aside>
+            </div>
+            <div id="summaryView" hidden>
+            <button id="summaryClose"><i data-icon="left"></i><span data-zh="返回海岛孪生" data-en="Back to twin"></span></button>
+            <div id="result" hidden><div id="stats" class="stats"></div></div>
+            <div class="overview-grid"><section class="card flow-card"><div class="section-title"><div><h2 data-zh="设施能源协同" data-en="Facility energy balance">设施能源协同</h2></div><span class="badge" id="flowTime">—</span></div><div id="flow" class="flow"></div><div class="flow-controls"><span data-zh="查看计划时刻" data-en="Inspect planned hour">查看计划时刻</span><input id="flowHour" type="range" min="0" max="47" value="12" aria-label="Plan hour"><button data-jump="schedule" data-zh="查看完整排程 →" data-en="Full dispatch →">查看完整排程 →</button></div></section>
+            <section class="card facility-card"><h2 data-zh="一个站点，统一协调" data-en="One coordinated facility">一个站点，统一协调</h2><div class="asset-list"><div><span data-zh="光伏装机" data-en="PV capacity">光伏装机</span><strong>360 <small>kWp</small></strong></div><div><span data-zh="电池容量" data-en="Battery capacity">电池容量</span><strong>1,100 <small>kWh</small></strong></div><div><span data-zh="柴油备用" data-en="Diesel backup">柴油备用</span><strong>2 × 200 <small>kW</small></strong></div><div><span data-zh="关键负荷假设" data-en="Critical load assumption">关键负荷假设</span><strong>60 <small>kW</small></strong></div></div><p class="caption" data-zh="研发参考设施参数，随计算快照保留。" data-en="Research reference parameters retained with each snapshot.">研发参考设施参数，随计算快照保留。</p></section></div>
+            <section class="card"><div class="section-title"><div><h2 data-zh="未来48小时供能概览" data-en="48-hour energy outlook">未来48小时供能概览</h2></div><button data-jump="schedule" data-zh="进入排程分析 ↗" data-en="Explore dispatch ↗">进入排程分析 ↗</button></div><div class="legend"><span class="pv" data-zh="光伏" data-en="Solar">光伏</span><span class="load" data-zh="总负荷" data-en="Total load">总负荷</span><span class="diesel" data-zh="柴油" data-en="Diesel">柴油</span></div><svg id="overviewChart" class="plot" role="img" aria-label="Energy outlook"></svg></section>
+            <section class="card"><div class="section-title"><h2 data-zh="方案质量与待复核事项" data-en="Quality & review checklist">方案质量与待复核事项</h2><button data-jump="review" data-zh="开始复核 →" data-en="Start review →">开始复核 →</button></div><div id="qualitySummary" class="quality-grid"></div></section>
+            <section class="card"><div class="section-title"><div><h2 data-zh="运行摘要与关键事件" data-en="Operating summary &amp; critical events">运行摘要与关键事件</h2></div><button data-jump="schedule" data-zh="查看排程 →" data-en="Open dispatch →">查看排程 →</button></div><p id="overviewSummary" class="summary-text"></p><ul id="eventList" class="event-list"></ul><h3 data-zh="待办事项" data-en="Outstanding actions">待办事项</h3><ul id="outstandingList" class="event-list"></ul></section>
+          </div></section>
+          <section id="page-schedule" class="workspace-page" hidden>
+            <div id="delta" class="delta-strip" hidden></div>
+            <section class="card"><div class="section-title"><div><h2 data-zh="48小时光储柴运行计划" data-en="48-hour coordinated dispatch">48小时光储柴运行计划</h2></div><span class="badge" data-zh="当地时间 · 功率 kW" data-en="Local time · Power kW">当地时间 · 功率 kW</span></div><div class="legend"><span class="pv" data-zh="光伏" data-en="Solar">光伏</span><span class="load" data-zh="总负荷" data-en="Total load">总负荷</span><span class="diesel" data-zh="柴油" data-en="Diesel">柴油</span><span class="charge" data-zh="充电" data-en="Charge">充电</span><span class="discharge" data-zh="放电" data-en="Discharge">放电</span></div><svg id="chart" class="plot" role="img" aria-label="Power dispatch"></svg><p class="chart-note" data-zh="曲线连接逐小时结果，区间内不代表更高频的计算值。" data-en="Curves connect hourly results; values between hours are visual interpolation.">曲线连接逐小时结果，区间内不代表更高频的计算值。</p><h3 data-zh="电池荷电状态 SOC" data-en="Battery state of charge">电池荷电状态 SOC</h3><svg id="socChart" class="plot" role="img" aria-label="Battery SOC"></svg><h3 data-zh="设备与水处理任务" data-en="Equipment & water tasks">设备与水处理任务</h3><svg id="taskChart" class="plot" role="img" aria-label="Equipment timeline"></svg><div id="selectedHour" class="selected-hour"></div><button id="askHour" data-zh="询问此时段安排 ↗" data-en="Ask about this hour ↗">询问此时段安排 ↗</button></section>
+            <section class="card"><details><summary data-zh="逐小时计划与计算依据" data-en="Hourly plan & evidence">逐小时计划与计算依据</summary><div class="table-scroll"><table><thead><tr id="tableHead"></tr></thead><tbody id="hourly"></tbody></table></div><pre id="evidence"></pre><a id="export" target="_blank" rel="noopener" data-zh="打开完整JSON快照 ↗" data-en="Open JSON snapshot ↗">打开完整JSON快照 ↗</a></details></section>
+          </section>
+          <section id="page-compare" class="workspace-page" hidden>
+            <div class="tabs"><button class="active" data-compare-tab="plans" data-zh="48小时计划比较" data-en="48h plan comparison">48小时计划比较</button><button data-compare-tab="history" data-zh="24小时历史回放" data-en="24h historical replay">24小时历史回放</button></div>
+            <div id="compare-plans"><section class="card"><div class="section-title"><div><h2 data-zh="同条件下，比较运行取舍" data-en="Compare operating trade-offs">同条件下，比较运行取舍</h2></div><button id="runComparison" class="primary" data-zh="计算五种方法" data-en="Calculate five methods">计算五种方法</button></div><p class="caption" data-zh="固定当前日期、负荷和初始SOC，依次生成五份独立计划。每份结果保留计算状态。" data-en="Keep date, load and initial SOC fixed. Compute five independent plans sequentially and retain each result status.">固定当前日期、负荷和初始SOC，依次生成五份独立计划。每份结果保留计算状态。</p><div id="comparisonContext" class="caption"></div><p class="caption" data-zh="表格可横向滚动；每行最右侧可填写理由并采纳方案。" data-en="Scroll the table horizontally to enter a rationale and adopt a plan at the right of each row.">表格可横向滚动；每行最右侧可填写理由并采纳方案。</p><div id="compareResults" class="table-scroll"></div><p id="adoptionFeedback" role="status" aria-live="polite"></p></section>
+              <section class="card" id="twoPlanComparison">
+                <h2 data-zh="两方案轨迹比较 · 48小时" data-en="Two-plan trajectories · 48 hours">两方案轨迹比较 · 48小时</h2>
+                <div class="fields"><label><span data-zh="方案A（实线 / 实心）" data-en="Plan A (solid / filled)">方案A（实线 / 实心）</span><select id="comparePlanA"></select></label><label><span data-zh="方案B（虚线 / 空心）" data-en="Plan B (dashed / outlined)">方案B（虚线 / 空心）</span><select id="comparePlanB"></select></label></div>
+                <p id="overlayStatus" class="caption" role="status"></p>
+                <p id="serverVerdict" class="caption" role="status"></p>
+                <div id="overlayContent" hidden>
+                  <p id="overlayLegend" class="caption"></p><p class="caption" data-zh="窄屏可横向滚动图表；三张图的滚动位置保持同步。" data-en="On narrow screens, scroll charts horizontally; all three scroll together.">窄屏可横向滚动图表；三张图的滚动位置保持同步。</p><div id="overlayMetrics" class="table-scroll"></div>
+                  <h3 data-zh="功率 · 共用时间与数值轴" data-en="Power · shared time and value axes">功率 · 共用时间与数值轴</h3><div class="comparison-chart"><svg id="comparePower" class="plot"></svg></div>
+                  <h3 data-zh="电池SOC · 初始值与区间末值" data-en="Battery SOC · initial and interval-end values">电池SOC · 初始值与区间末值</h3><div class="comparison-chart"><svg id="compareSoc" class="plot"></svg></div>
+                  <h3 data-zh="设备时段 · 每种设备的A/B两行" data-en="Equipment intervals · paired A/B lanes">设备时段 · 每种设备的A/B两行</h3><div class="comparison-chart"><svg id="compareTasks" class="plot"></svg></div>
+                  <label><span data-zh="比较时段（也可点击图表或使用方向键）" data-en="Comparison interval (or click a chart / use arrow keys)">比较时段（也可点击图表或使用方向键）</span><input id="comparisonHour" type="range" min="0" max="47" value="0"></label>
+                  <div id="overlayHour" class="selected-hour"></div><div id="overlayDetails" class="table-scroll"></div>
+                  <p class="caption" data-zh="差值为B−A。柴油和水处理电量由保存的逐小时功率求和；费用和备用读取原快照。此处不是24小时历史执行。" data-en="Differences are B−A. Diesel and water energy sum saved hourly power; cost and reserve use saved snapshot metrics. These are not 24-hour historical executions.">差值为B−A。柴油和水处理电量由保存的逐小时功率求和；费用和备用读取原快照。此处不是24小时历史执行。</p>
+                  <div id="overlaySources" class="overlay-sources"></div>
+                </div>
+              </section>
+            </div>
+            <div id="compare-history" hidden><section class="card"><div class="section-title"><div><h2 data-zh="六日回放 · 固定方法比较" data-en="Six-day fixed-method replay">六日回放 · 固定方法比较</h2></div><span class="badge" data-zh="24小时执行窗口" data-en="24-hour execution windows">24小时执行窗口</span></div><div id="historyResults"></div><div id="historyHeatmap" class="table-scroll"></div><p class="caption" data-zh="历史观测驱动的模拟执行。设备、负荷、费用和初末SOC口径一致。完整保留负收益日与求解限制。" data-en="Observation-driven simulation with fixed equipment, load, costs and initial/terminal SOC. Cost increases and solver limits are retained.">历史观测驱动的模拟执行。设备、负荷、费用和初末SOC口径一致。完整保留负收益日与求解限制。</p></section><section class="card"><div class="section-title"><h2 data-zh="单日运行轨迹" data-en="Daily operating trajectory">单日运行轨迹</h2><select id="replayCase" aria-label="Replay date"></select><select id="replayMethod" aria-label="Replay method"></select></div><div id="replayStatus" class="caption"></div><svg id="replayChart" class="plot" role="img" aria-label="Historical replay power"></svg><svg id="replaySoc" class="plot" role="img" aria-label="Historical replay SOC"></svg></section></div>
+          </section>
+          <section id="page-data" class="workspace-page" hidden>
+            <section class="card"><div class="section-title"><div><h2 data-zh="多源资料与使用状态" data-en="Sources & availability">多源资料与使用状态</h2></div><span class="badge" data-zh="资料时标随方案保留" data-en="Time metadata retained">资料时标随方案保留</span></div><div id="sourceCards" class="source-grid"></div></section>
+            <div class="two-columns"><section class="card"><h2 data-zh="预测与排程工具" data-en="Forecast & dispatch tools">预测与排程工具</h2><div id="modelCards"></div></section><section class="card"><h2 data-zh="本方案质量追踪" data-en="Plan quality & lineage">本方案质量追踪</h2><div id="modelQuality"></div></section></div>
+            <section class="card"><div class="section-title"><div><h2 data-zh="历史预测评价" data-en="Historical forecast evaluation">历史预测评价</h2></div><a href="/api/energy/research" target="_blank" data-zh="完整研究记录 ↗" data-en="Full research record ↗">完整研究记录 ↗</a></div><div class="filters" role="group" aria-label="Evidence filters"><label><span data-zh="提前量" data-en="Lead time">提前量</span><select id="filterLead"></select></label><label><span data-zh="样本窗口" data-en="Sample window">样本窗口</span><select id="filterSplit"></select></label><label><span data-zh="方法" data-en="Method">方法</span><select id="filterMethod"></select></label><label><span data-zh="基线" data-en="Baseline">基线</span><select id="filterBaseline"></select></label><button type="button" id="filterReset" data-zh="重置" data-en="Reset">重置</button></div><p id="evidenceStatus" class="caption" role="status"></p><p class="caption" data-zh="白天GHI误差。训练、验证与留出按研究协议分开；每行保留样本数和目标日数量。" data-en="Daytime GHI errors. Training, validation and holdout follow the research protocol; sample and target-day counts are kept on every row.">白天GHI误差。训练、验证与留出按研究协议分开；每行保留样本数和目标日数量。</p><div class="chart-scroll"><svg id="leadErrorChart" class="plot" role="img" aria-label="Error by lead time"></svg></div><div class="chart-scroll"><svg id="intervalChart" class="plot" role="img" aria-label="Improvement intervals"></svg></div><div id="forecastMetrics" class="table-scroll"></div></section>
+            <section id="configCard" class="card" hidden><div class="section-title"><div><h2 data-zh="本方案使用的设施配置" data-en="Facility configuration used by this plan">本方案使用的设施配置</h2></div></div><div id="configContent"></div></section>
+            <section id="mapCard" class="card"><div class="section-title"><div><h2 data-zh="塞舌尔站点与数据来源地图" data-en="Seychelles site and source map">塞舌尔站点与数据来源地图</h2></div></div><p class="caption" data-zh="选择一个对象，查看它自己的位置依据、设备配置、数据来源覆盖和相关方案。位置状态如实标注：只有 Amitié 的坐标见于项目资料。" data-en="Select an object to see its own position basis, equipment configuration, source coverage and related plans. Position status is stated as it is: only the Amitié coordinates appear in project sources.">选择一个对象，查看它自己的位置依据、设备配置、数据来源覆盖和相关方案。位置状态如实标注：只有 Amitié 的坐标见于项目资料。</p><label class="inline"><input id="mapTiles" type="checkbox"><span data-zh="显示 OpenStreetMap 底图（浏览器将联网请求瓦片）" data-en="Show the OpenStreetMap base map (the browser requests tiles online)">显示 OpenStreetMap 底图（浏览器将联网请求瓦片）</span></label><p id="mapBasemapNote" class="caption"></p><p id="mapStatus" class="caption" role="status"></p><ul id="mapLegend" class="kg-list"></ul><div class="map-layout"><div><svg id="mapSvg" class="map-svg" viewBox="0 0 520 676" role="group" aria-label="Seychelles site and source map"></svg><p id="mapSchematic" class="caption" data-zh="示意框架：按坐标绘制对象，不绘制海岸线。" data-en="Schematic frame: objects are drawn from their coordinates; no coastline is drawn.">示意框架：按坐标绘制对象，不绘制海岸线。</p><p id="mapAttribution" class="caption"></p><p id="mapFootprint" class="caption"></p><details><summary data-zh="以列表选择对象" data-en="Choose an object from a list">以列表选择对象</summary><ul id="mapList" class="kg-list"></ul></details></div><div id="mapDetails" class="kg-details"></div></div></section>
+            <section id="knowledgeCard" class="card"><div class="section-title"><div><h2 data-zh="知识图谱：设施、设备、约束、来源与方案" data-en="Knowledge graph: facility, equipment, constraints, sources and plans">知识图谱：设施、设备、约束、来源与方案</h2></div></div><p class="caption" data-zh="助手与此图查询同一份记录。每条事实都标明来源、版本和适用范围；缺少的资料会明确列出。" data-en="The assistant and this graph query the same records. Every fact names its source, version and scope; missing documentation is listed explicitly.">助手与此图查询同一份记录。每条事实都标明来源、版本和适用范围；缺少的资料会明确列出。</p><form id="kgSearchForm" class="kg-controls"><label><span data-zh="搜索" data-en="Search">搜索</span><input id="kgQuery" type="search" maxlength="100" placeholder="battery / 电池 / diesel manual"></label><button type="submit" data-zh="搜索" data-en="Search">搜索</button><label><span data-zh="深度" data-en="Depth">深度</span><select id="kgDepth"><option value="1" selected>1</option><option value="2">2</option><option value="3">3</option></select></label><label class="inline"><input id="kgPlan" type="checkbox" checked><span data-zh="包含当前方案" data-en="Include the current plan">包含当前方案</span></label><button id="kgReset" type="button" data-zh="回到设施" data-en="Back to the facility">回到设施</button></form><p id="kgStatus" class="caption" role="status"></p><div id="kgResults"></div><div class="kg-layout"><div><svg id="kgGraph" class="kg-svg" viewBox="0 0 720 520" role="group" aria-label="Knowledge graph"></svg><p id="kgHidden" class="caption"></p><details><summary data-zh="以列表查看图中实体" data-en="View the entities as a list">以列表查看图中实体</summary><ul id="kgNodes" class="kg-list"></ul></details></div><div><div id="kgDetails" class="kg-details"></div></div></div><details><summary data-zh="图中引用的来源" data-en="Sources cited by this graph">图中引用的来源</summary><ul id="kgSources" class="kg-sources"></ul></details></section>
+          </section>
+          <section id="page-review" class="workspace-page" hidden>
+            <section class="card"><h2 data-zh="现场核对与方案交接" data-en="Site checks & plan handover">现场核对与方案交接</h2><p id="reviewContext" class="caption"></p><div class="checklist"><label><input type="checkbox" data-check="equipment"><span data-zh="已核对设备可用性与维护安排" data-en="Equipment availability and maintenance checked">已核对设备可用性与维护安排</span></label><label><input type="checkbox" data-check="fuel"><span data-zh="已核对燃油与关键负荷" data-en="Fuel and critical load checked">已核对燃油与关键负荷</span></label><label><input type="checkbox" data-check="water"><span data-zh="已核对水处理与临时任务" data-en="Water treatment and temporary tasks checked">已核对水处理与临时任务</span></label></div><h3 data-zh="待办事项" data-en="Outstanding actions">待办事项</h3><ul id="reviewOutstanding" class="event-list"></ul></section>
+            <section id="readinessCard" class="card" hidden><div class="section-title"><div><h2 data-zh="复核就绪状态与复核项" data-en="Review readiness and items">复核就绪状态与复核项</h2></div></div><p id="readinessText" class="readiness"></p><p id="readinessSummary" class="caption"></p><p id="readinessSource" class="caption"></p><p id="readinessMessage" class="caption" role="status" aria-live="polite"></p><div id="reviewLayers"></div></section>
+            <section id="reviewCard" class="card" hidden><div class="section-title"><span class="step">3</span><h2 data-zh="运行人员复核" data-en="Operator review">运行人员复核</h2></div><form id="reviewForm"><div class="fields"><label><span data-zh="复核人" data-en="Reviewer">复核人</span><input id="reviewer" maxlength="100" required></label><label><span data-zh="复核结论" data-en="Review outcome">复核结论</span><select id="reviewStatus"><option value="reviewed" data-zh="复核完成" data-en="Reviewed">复核完成</option><option value="needs_data" data-zh="补充资料后复核" data-en="Additional data required">补充资料后复核</option></select></label></div><label><span data-zh="复核记录" data-en="Review notes">复核记录</span><textarea id="reviewNote" rows="2" maxlength="1000" required></textarea></label><button type="submit" data-zh="保存本方案复核" data-en="Save review for this plan">保存本方案复核</button><p id="reviewFeedback" role="status"></p></form></section>
+            <section class="card report-card"><div><h2 data-zh="保留每一次运行决定" data-en="Retain each operating decision">保留每一次运行决定</h2><p class="caption" data-zh="报告包含输入、指标、逐小时安排、来源、求解质量和复核记录。" data-en="Report includes inputs, metrics, hourly dispatch, sources, quality and operator reviews.">报告包含输入、指标、逐小时安排、来源、求解质量和复核记录。</p></div><a id="reportLink" class="primary button" target="_blank" rel="noopener" data-zh="打开交接报告 ↗" data-en="Open handover report ↗">打开交接报告 ↗</a></section>
+          </section>
+        </div>
+        <button id="toggleAssistant" aria-controls="assistant" aria-expanded="false">
+          <img src="/static/xiaoyu.png" alt=""><span class="glass"><i data-icon="chat"></i><b data-zh="小屿助手" data-en="Xiaoyu"></b></span>
+        </button>
+        <aside id="assistant" class="card chat glass" hidden>
+          <div class="section-title"><span class="portrait"><img src="/static/xiaoyu.png" alt=""></span><h2 data-zh="小屿 · 能源助手" data-en="Xiaoyu · Energy assistant"></h2><button id="closeChat" data-icon="close"></button></div>
+          <span id="assistantMode" class="badge"></span><div id="messages" class="messages" role="log" aria-live="polite"></div><form id="chatForm"><label class="sr-only" for="question" data-zh="向助手提问" data-en="Ask the assistant">向助手提问</label><textarea id="question" rows="3" maxlength="1000" required></textarea><div class="quick"><button type="button" id="askCurrent" data-zh="解释当前时段" data-en="Explain this hour"></button><button type="button" data-question="why" data-zh="为什么这样安排？" data-en="Why this plan?">为什么这样安排？</button><button type="button" data-question="reserve" data-zh="备用能力够吗？" data-en="Is backup sufficient?">备用能力够吗？</button><button type="button" data-question="source" data-zh="预测依据是什么？" data-en="What supports the forecast?">预测依据是什么？</button></div><div class="send-row"><label><input id="useLlm" type="checkbox" checked><span data-zh="使用个人大模型配置" data-en="Use personal model settings">使用个人大模型配置</span></label><button class="primary" id="send" type="submit" data-zh="发送" data-en="Send">发送</button></div></form></aside>
+      </div>
+      <footer class="page-footer"><span>AfriCast · Island Energy Intelligence</span><span data-zh="历史天气 × 参考设施 · 48小时规划 · 人工复核" data-en="Historical weather × reference facility · 48h planning · Operator review">历史天气 × 参考设施 · 48小时规划 · 人工复核</span></footer>
+    </main>
+  </div>
+</div>
+<dialog id="conditionsDialog" class="conditions-dialog"><div class="section-title"><div><h2 data-zh="调整运行条件" data-en="Operating conditions">调整运行条件</h2></div><button id="closeConditions" aria-label="Close">×</button></div><p class="caption" data-zh="选择历史资料日期并核对设备与负荷假设。每次重算生成独立快照。" data-en="Select historical inputs and verify facility assumptions. Each recalculation creates an independent snapshot.">选择历史资料日期并核对设备与负荷假设。每次重算生成独立快照。</p><form id="scenarioForm"><div class="fields"><label><span data-zh="资料日期（塞舌尔当地时间）" data-en="Reference date (Seychelles time)">资料日期（塞舌尔当地时间）</span><select id="case" required></select></label><label><span data-zh="预测方法" data-en="Forecast method">预测方法</span><select id="method"><option value="nwp_corrected" data-zh="GFS本地订正" data-en="Locally corrected GFS">GFS本地订正</option><option value="smart_persistence" data-zh="晴空指数持续性" data-en="Smart persistence">晴空指数持续性</option><option value="nwp_raw" data-zh="原始GFS预报" data-en="Raw GFS forecast">原始GFS预报</option><option value="hgb">HGB</option><option value="lightgbm">LightGBM</option></select></label><label><span data-zh="固定负荷倍率" data-en="Fixed-load multiplier">固定负荷倍率</span><input id="load" type="number" min="0.9" max="1.5" step="0.05" value="1" required></label><label><span data-zh="初始电池SOC（%）" data-en="Initial battery SOC (%)">初始电池SOC（%）</span><input id="soc" type="number" min="35" max="90" step="1" value="60" required></label></div><div class="form-footer"><small data-zh="360 kWp光伏 · 1.1 MWh储能 · 2×200 kW柴油备用" data-en="360 kWp PV · 1.1 MWh storage · 2×200 kW diesel backup">360 kWp光伏 · 1.1 MWh储能 · 2×200 kW柴油备用</small><button type="submit" class="primary" id="calculate" data-zh="生成预测与方案" data-en="Forecast and plan">生成预测与方案</button></div></form></dialog>
+<dialog id="modelSettingsDialog" aria-labelledby="modelSettingsTitle"><h2 id="modelSettingsTitle" data-model-text="title"></h2><p data-model-text="help"></p><p id="modelSettingsStatus" role="status"></p><form id="modelSettingsForm" autocomplete="off"><label><span data-model-text="key"></span><input type="password" name="api_key" autocomplete="off" spellcheck="false" maxlength="512" aria-label="Personal DeepSeek API key"></label><label><span data-model-text="model"></span><select name="model" aria-label="Available DeepSeek model"></select></label><button type="submit" data-model-text="save"></button></form><p data-model-text="cost"></p><div class="model-settings-actions"><button id="testPersonalModel" data-model-text="test"></button><button id="clearPersonalModel" data-model-text="clear"></button><button id="closeModelSettings" data-model-text="close"></button></div><p id="modelSettingsError" role="alert"></p></dialog>
+<script src="/static/energy-charts.js?v=20261214-3" defer></script>
+<script src="/static/twin.js?v=2" defer></script>
+<script src="/static/energy-workspace.js?v=20261214-3" defer></script>
+<script src="/static/energy-review.js?v=20261214-3" defer></script>
+<script src="/static/energy-knowledge.js?v=20261214-3" defer></script>
+<script src="/static/energy-map.js?v=20261214-3" defer></script>
+<script src="/static/energy.js?v=20261214-3" defer></script>
+<script src="/static/model-settings.js?v=20261028-1" defer></script>
+</body></html>
+
+
+

@@ -1,0 +1,3 @@
+window,old_solves,new_solves,old_limited,new_limited,old_max_gap_percent,new_max_gap_percent,new_solver_seconds
+amitie_07_04,96,96,34,21,7.636938197851601,3.6191596785539315,188.53500000000895
+amitie_08_03,96,96,22,11,4.244142335258521,2.6944482429139054,123.40600000000086

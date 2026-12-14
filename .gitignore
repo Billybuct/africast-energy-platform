@@ -1,0 +1,82 @@
+# ---------------------------------------------------------------------------
+# AfriCast Seychelles Energy: files that must never be committed
+# ---------------------------------------------------------------------------
+
+# Python environments, caches and build output
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node (only the plain Node test scripts are used; no packages are installed)
+node_modules/
+
+# Runtime data created by the application (records, receipts, uploads, backups)
+backend/data/*
+!backend/data/README.md
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+backups/
+restore-check/
+
+# Secrets, access codes and personal settings
+.env
+.env.*
+!environment.example
+!*.env.example
+identities.json
+*.identities.json
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+personal_models*.json
+
+# Local verification output and logs (recorded results are kept under docs/)
+verification-local.json
+*.log
+!docs/test-results/*.log
+!artifacts/fengyun-results/*.log
+npm-debug.log*
+/test-results/
+test-results/
+playwright-report/
+
+# Fengyun raw satellite files and local ingest output stay outside the repository
+fengyun-data/
+fengyun_data_root/
+*.NC
+*.nc
+*.hdf
+*.h5
+processed/forecast_registry.json
+
+# Release archives and temporary files
+/*.zip
+*.tmp
+*.bak
+*.orig
+*.rej
+*.swp
+*~
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini

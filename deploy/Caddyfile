@@ -1,0 +1,12 @@
+{$AFRICAST_DOMAIN} {
+    encode zstd gzip
+    request_body {
+        max_size 64KB
+    }
+    reverse_proxy gateway:8010
+    header {
+        X-Content-Type-Options nosniff
+        Referrer-Policy same-origin
+        X-Frame-Options DENY
+    }
+}

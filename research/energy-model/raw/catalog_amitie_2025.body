@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog xmlns="http://www.unidata.ucar.edu/namespaces/thredds/InvCatalog/v1.0" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.0.1">
+  <service name="http" serviceType="HTTPServer" base="/thredds/fileServer/" />
+  <dataset name="2025" ID="textfile/Seychelles/amitie/2025">
+    <metadata inherited="true">
+      <serviceName>http</serviceName>
+      <authority>le2p-galilee</authority>
+      <dataType>STATION</dataType>
+      <dataFormat>txt</dataFormat>
+      <documentation xlink:href="https://www.energylab.re/en/projets/anciens-projets/ios-net" xlink:title="IOS-net (Indian Ocean Solar Network)" />
+      <documentation type="summary">Scientific data provided by ENERGY-Lab located at the University of La Reunion. These data come from solar and meteorological stations present in the following territories: La Reunion, Comoros, Madagascar, Mauritius and Seychelles. A THREDDS Data Server was created as part of the IOS-net (Indian Ocean Solar Network, https://galilee.univ-reunion.fr) project which aims to study the solar field and the optimisation of intelligent solar energy systems in the countries of the IOC (Indian Ocean Commission). These data are served by Unidata's Thematic Realtime Environmental Distributed Data Services (THREDDS) Data Server (TDS) in a variety of interoperable data services and output formats.</documentation>
+      <documentation type="rights">These data were generated as part of an academic research project, and the principal accountable, Mathieu Delsaut (mathieu.delsaut@univ-reunion.fr), asks to be informed of intent for scientific use and appropriate acknowledgment given in any publications arising therefrom.</documentation>
+      <documentation type="license">Creative Commons Attribution 4.0 International license (CC-BY).</documentation>
+      <documentation type="citation">Citation to be used in publications should follow the form: 'ENERGY-Lab. ([year-of-data-download]). [Title] [Data set]. [DOI]'.</documentation>
+      <documentation type="funding">IOS-net (Indian Ocean Solar Network) project has been financially supported by Europe, IOC (Indian Ocean Commission) and the Reunion Region.</documentation>
+      <documentation xlink:href="https://www.energylab.re/en" xlink:title="The Laboratory of Electronic, Energetic and Process" />
+      <contributor role="Principal Investigator">Alexandre GRAILLET</contributor>
+      <contributor role="Studies Engineer">Mathieu Delsaut</contributor>
+      <keyword>Solar Energy Forecasting</keyword>
+      <keyword>Solar Energy Implementation</keyword>
+      <keyword>Surface Solar Radiation (SSR)</keyword>
+      <keyword>Solar Irradiance</keyword>
+      <keyword>Solar Activity</keyword>
+      <keyword>PyrAnometers</keyword>
+      <keyword>Recorders/Loggers</keyword>
+      <keyword>Data Networking/Data Transfer Tools</keyword>
+      <keyword>Air Temperature</keyword>
+      <keyword>Atmospheric Pressure Measurements</keyword>
+      <keyword>Humidity</keyword>
+      <keyword>Wind Direction</keyword>
+      <keyword>Wind Speed</keyword>
+      <keyword>South-West Indian Ocean (SWIO)</keyword>
+      <keyword>Reunion</keyword>
+      <keyword>Comoros</keyword>
+      <keyword>Madagascar</keyword>
+      <keyword>Mauritius</keyword>
+      <keyword>Seychelles</keyword>
+      <project>IOS-net (Indian Ocean Solar Network). The IOS-net project is a regional cooperation project that is part of the current collective effort in the intelligent management of the renewable energy resource of solar energy. The ENERGY-Lab laboratory, with its expertise in solar metrology and massive data management, is the leader in the implementation of cooperation between Indian Oceanian countries.</project>
+      <publisher>
+        <name vocabulary="DIF">ENERGY-Lab</name>
+        <contact url="https://www.energylab.re/en" email="energy-lab-direction@univ-reunion.fr" />
+      </publisher>
+      <variables vocabulary="CF Standard Name Table v67">
+        <variable name="surface downwelling shortwave radiation" vocabulary_name="GHI" units="W m-2">surface_downwelling_shortwave_flux_in_air</variable>
+        <variable name="surface diffuse downwelling shortwave radiation" vocabulary_name="DHI" units="W m-2">surface_difusse_downwelling_shortwave_flux_in_air</variable>
+        <variable name="surface direct downwelling shortwave radiation" vocabulary_name="DNI" units="W m-2">surface_direct_downwelling_shortwave_flux_in_air</variable>
+        <variable name="surface downwelling longwave radiation" vocabulary_name="IR" units="W m-2">surface_downwelling_longwave_flux_in_air</variable>
+        <variable name="surface downwelling uva radiation" vocabulary_name="UVA" units="W m-2">solar_irradiance</variable>
+        <variable name="surface downwelling uvab radiation" vocabulary_name="UVAB" units="W m-2">solar_irradiance</variable>
+        <variable name="surface downwelling uvb radiation" vocabulary_name="UVB" units="W m-2">solar_irradiance</variable>
+        <variable name="surface downwelling uve radiation" vocabulary_name="UVE" units="W m-2">solar_irradiance</variable>
+        <variable name="air pressure" vocabulary_name="PA" units="hPA">air_pressure</variable>
+        <variable name="relative humidity" vocabulary_name="RH" units="1">relative_humidity</variable>
+        <variable name="rainfall" vocabulary_name="RR" units="mm">thickness_of_rainfall_amount</variable>
+        <variable name="wind direction" vocabulary_name="WD" units="degree">wind_from_direction</variable>
+        <variable name="wind speed" vocabulary_name="WS" units="m s-1">wind_speed</variable>
+        <variable name="wind speed of gust" vocabulary_name="WSG" units="m s-1">wind_speed_of_gust</variable>
+        <variable name="air temperature" vocabulary_name="TA" units="Celsius">air_temperature</variable>
+        <variable name="back surface temperature of photovoltaic panel" vocabulary_name="TSP" units="Celsius">air_temperature</variable>
+        <variable name="dew point temperature" vocabulary_name="DP" units="Celsius">dew_point_temperature</variable>
+        <variable name="thermocouple box temperature" vocabulary_name="TB" units="Celsius" />
+        <variable name="internal temperature of instrument" vocabulary_name="TI" units="Celsius" />
+        <variable name="datalogger voltage" vocabulary_name="UD" units="V" />
+        <variable name="instrument output voltage" vocabulary_name="UIO" units="mV" />
+        <variable name="regulator voltage about battery" vocabulary_name="URB" units="V" />
+        <variable name="regulator input voltage" vocabulary_name="URI" units="V" />
+        <variable name="regulator intensity about battery" vocabulary_name="IRB" units="A" />
+        <variable name="regulator intensity input" vocabulary_name="IRI" units="A" />
+        <variable name="regulator intensity output" vocabulary_name="IRO" units="A" />
+      </variables>
+    </metadata>
+    <dataset name="amitie_2025-08.csv" ID="textfile/Seychelles/amitie/2025/amitie_2025-08.csv" urlPath="dataTextfiles/Seychelles/amitie/2025/amitie_2025-08.csv">
+      <dataSize units="Mbytes">3.839</dataSize>
+      <date type="modified">2025-08-28T06:00:07.116Z</date>
+    </dataset>
+    <dataset name="amitie_2025-07.csv" ID="textfile/Seychelles/amitie/2025/amitie_2025-07.csv" urlPath="dataTextfiles/Seychelles/amitie/2025/amitie_2025-07.csv">
+      <dataSize units="Mbytes">4.386</dataSize>
+      <date type="modified">2025-08-01T06:00:07.147Z</date>
+    </dataset>
+    <dataset name="amitie_2025-06.csv" ID="textfile/Seychelles/amitie/2025/amitie_2025-06.csv" urlPath="dataTextfiles/Seychelles/amitie/2025/amitie_2025-06.csv">
+      <dataSize units="Mbytes">4.247</dataSize>
+      <date type="modified">2025-07-01T06:00:07.660Z</date>
+    </dataset>
+    <dataset name="amitie_2025-05.csv" ID="textfile/Seychelles/amitie/2025/amitie_2025-05.csv" urlPath="dataTextfiles/Seychelles/amitie/2025/amitie_2025-05.csv">
+      <dataSize units="Mbytes">4.376</dataSize>
+      <date type="modified">2025-06-01T06:00:07.012Z</date>
+    </dataset>
+    <dataset name="amitie_2025-04.csv" ID="textfile/Seychelles/amitie/2025/amitie_2025-04.csv" urlPath="dataTextfiles/Seychelles/amitie/2025/amitie_2025-04.csv">
+      <dataSize units="Mbytes">4.320</dataSize>
+      <date type="modified">2025-05-01T06:00:07.500Z</date>
+    </dataset>
+  </dataset>
+</catalog>

@@ -1,0 +1,633 @@
+[
+  {
+    "feasible": true,
+    "objective_usd": 688.5491835637674,
+    "solver_status": 1,
+    "mip_gap": 0.024434984129087275,
+    "max_constraint_residual": 2.2569723867604807e-12,
+    "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "quality": "limited",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 688.5491835637674,
+        "solver_status": 1,
+        "mip_gap": 0.024434984129087275,
+        "max_constraint_residual": 2.2569723867604807e-12,
+        "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 1.5159999999996217,
+        "accepted_feasible": true
+      },
+      {
+        "feasible": true,
+        "objective_usd": 688.5491835637674,
+        "solver_status": 0,
+        "mip_gap": 0.01999339689258855,
+        "max_constraint_residual": 2.2569723867604807e-12,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 5.0,
+        "elapsed_seconds": 4.42200000000048,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 4.42200000000048,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 717.4514808635107,
+    "solver_status": 1,
+    "mip_gap": 0.023684549170662077,
+    "max_constraint_residual": 2.1681194785192156e-12,
+    "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "quality": "limited",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 717.4514808635107,
+        "solver_status": 1,
+        "mip_gap": 0.023684549170662077,
+        "max_constraint_residual": 2.1681194785192156e-12,
+        "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 1.5159999999996217,
+        "accepted_feasible": true
+      },
+      {
+        "feasible": true,
+        "objective_usd": 717.4514808635107,
+        "solver_status": 0,
+        "mip_gap": 0.019982357689767482,
+        "max_constraint_residual": 2.1681194785192156e-12,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 5.0,
+        "elapsed_seconds": 4.70299999999952,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 4.70299999999952,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 743.4937819017233,
+    "solver_status": 0,
+    "mip_gap": 0.012230026483371128,
+    "max_constraint_residual": 9.094947017729282e-13,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 743.4937819017233,
+        "solver_status": 0,
+        "mip_gap": 0.012230026483371128,
+        "max_constraint_residual": 9.094947017729282e-13,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.6090000000003783,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.6090000000003783,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 771.762479962665,
+    "solver_status": 0,
+    "mip_gap": 0.019265079402475353,
+    "max_constraint_residual": 2.7853275241795927e-12,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 771.762479962665,
+        "solver_status": 0,
+        "mip_gap": 0.019265079402475353,
+        "max_constraint_residual": 2.7853275241795927e-12,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.4849999999987631,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.4849999999987631,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 741.3819652608348,
+    "solver_status": 0,
+    "mip_gap": 0.01997509031638005,
+    "max_constraint_residual": 7.541348106441448e-12,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 741.3819652608348,
+        "solver_status": 0,
+        "mip_gap": 0.01997509031638005,
+        "max_constraint_residual": 7.541348106441448e-12,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.8599999999987631,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.8599999999987631,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 733.7988627677599,
+    "solver_status": 0,
+    "mip_gap": 0.01701826764806351,
+    "max_constraint_residual": 1.825274518314175e-12,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 733.7988627677599,
+        "solver_status": 0,
+        "mip_gap": 0.01701826764806351,
+        "max_constraint_residual": 1.825274518314175e-12,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.6560000000008586,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.6560000000008586,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 757.0675608287019,
+    "solver_status": 0,
+    "mip_gap": 0.014964986081260083,
+    "max_constraint_residual": 9.094947017729282e-13,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 757.0675608287019,
+        "solver_status": 0,
+        "mip_gap": 0.014964986081260083,
+        "max_constraint_residual": 9.094947017729282e-13,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.375,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.375,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 815.7178068771416,
+    "solver_status": 0,
+    "mip_gap": 0.01990849119536832,
+    "max_constraint_residual": 2.0807860300662516e-11,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 816.5419066001314,
+        "solver_status": 1,
+        "mip_gap": 0.02129940596531352,
+        "max_constraint_residual": 1.0970779840135947e-11,
+        "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 1.5159999999996217,
+        "accepted_feasible": true
+      },
+      {
+        "feasible": true,
+        "objective_usd": 815.7178068771416,
+        "solver_status": 0,
+        "mip_gap": 0.01990849119536832,
+        "max_constraint_residual": 2.0807860300662516e-11,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 5.0,
+        "elapsed_seconds": 3.7819999999992433,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 3.7819999999992433,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 784.4948875343582,
+    "solver_status": 0,
+    "mip_gap": 0.01978791639594149,
+    "max_constraint_residual": 2.0463630789890885e-12,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 784.4948875343582,
+        "solver_status": 0,
+        "mip_gap": 0.01978791639594149,
+        "max_constraint_residual": 2.0463630789890885e-12,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.8440000000009604,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.8440000000009604,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 769.4881672912958,
+    "solver_status": 0,
+    "mip_gap": 0.017270249535545554,
+    "max_constraint_residual": 3.041777356309845e-12,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 769.4881672912958,
+        "solver_status": 0,
+        "mip_gap": 0.017270249535545554,
+        "max_constraint_residual": 3.041777356309845e-12,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.9840000000003783,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.9840000000003783,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 742.4054465289261,
+    "solver_status": 0,
+    "mip_gap": 0.014989225596674528,
+    "max_constraint_residual": 5.6843418860808015e-12,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 742.4054465289261,
+        "solver_status": 0,
+        "mip_gap": 0.014989225596674528,
+        "max_constraint_residual": 5.6843418860808015e-12,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.7650000000012369,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.7650000000012369,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 713.1736831960953,
+    "solver_status": 0,
+    "mip_gap": 0.019765006427692168,
+    "max_constraint_residual": 1.1660188484268308e-12,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 713.1736831960953,
+        "solver_status": 0,
+        "mip_gap": 0.019765006427692168,
+        "max_constraint_residual": 1.1660188484268308e-12,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.7810000000008586,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.7810000000008586,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 677.2894702392927,
+    "solver_status": 0,
+    "mip_gap": 0.016851751326748866,
+    "max_constraint_residual": 2.20939919140804e-12,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 677.2894702392927,
+        "solver_status": 0,
+        "mip_gap": 0.016851751326748866,
+        "max_constraint_residual": 2.20939919140804e-12,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.39099999999962165,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.39099999999962165,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 677.2894702392925,
+    "solver_status": 0,
+    "mip_gap": 0.014250107067472515,
+    "max_constraint_residual": 1.3232107639720806e-12,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 677.2894702392925,
+        "solver_status": 0,
+        "mip_gap": 0.014250107067472515,
+        "max_constraint_residual": 1.3232107639720806e-12,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.6409999999996217,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.6409999999996217,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 682.9807842577069,
+    "solver_status": 0,
+    "mip_gap": 0.01671259475279705,
+    "max_constraint_residual": 2.2737367544323206e-13,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 682.9807842577069,
+        "solver_status": 0,
+        "mip_gap": 0.01671259475279705,
+        "max_constraint_residual": 2.2737367544323206e-13,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.5470000000004802,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.5470000000004802,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 678.1135699622843,
+    "solver_status": 0,
+    "mip_gap": 0.014944024199473152,
+    "max_constraint_residual": 3.979039320256561e-13,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 678.1135699622843,
+        "solver_status": 0,
+        "mip_gap": 0.014944024199473152,
+        "max_constraint_residual": 3.979039320256561e-13,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.5780000000013388,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.5780000000013388,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 677.2894702392924,
+    "solver_status": 0,
+    "mip_gap": 0.004184562853646915,
+    "max_constraint_residual": 2.97859514830634e-11,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 677.2894702392924,
+        "solver_status": 0,
+        "mip_gap": 0.004184562853646915,
+        "max_constraint_residual": 2.97859514830634e-11,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.5779999999995198,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.5779999999995198,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 678.1135699622843,
+    "solver_status": 0,
+    "mip_gap": 0.01741280507133765,
+    "max_constraint_residual": 1.0800249583553523e-12,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 678.1135699622843,
+        "solver_status": 0,
+        "mip_gap": 0.01741280507133765,
+        "max_constraint_residual": 1.0800249583553523e-12,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.4059999999990396,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.4059999999990396,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 689.0883222526298,
+    "solver_status": 0,
+    "mip_gap": 0.019771077801419266,
+    "max_constraint_residual": 1.6108150740285627e-11,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 689.0883222526298,
+        "solver_status": 0,
+        "mip_gap": 0.019771077801419266,
+        "max_constraint_residual": 1.6108150740285627e-11,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.9849999999987631,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.9849999999987631,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 638.4418942402061,
+    "solver_status": 1,
+    "mip_gap": 0.023719935343735045,
+    "max_constraint_residual": 3.268496584496461e-11,
+    "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "quality": "limited",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 638.4418942402061,
+        "solver_status": 1,
+        "mip_gap": 0.023719935343735045,
+        "max_constraint_residual": 3.268496584496461e-11,
+        "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 1.514999999999418,
+        "accepted_feasible": true
+      },
+      {
+        "feasible": true,
+        "objective_usd": 638.4418942402061,
+        "solver_status": 0,
+        "mip_gap": 0.019941463464203835,
+        "max_constraint_residual": 3.268496584496461e-11,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 5.0,
+        "elapsed_seconds": 4.686999999999898,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 4.686999999999898,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 630.1805553445896,
+    "solver_status": 0,
+    "mip_gap": 0.017967754548033045,
+    "max_constraint_residual": 1.1368683772161603e-13,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 630.1805553445896,
+        "solver_status": 0,
+        "mip_gap": 0.017967754548033045,
+        "max_constraint_residual": 1.1368683772161603e-13,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.8439999999991414,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.8439999999991414,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 629.3564556215925,
+    "solver_status": 1,
+    "mip_gap": 0.02070566200524194,
+    "max_constraint_residual": 2.15550244320184e-10,
+    "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "quality": "limited",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 629.3564556215925,
+        "solver_status": 1,
+        "mip_gap": 0.02070566200524194,
+        "max_constraint_residual": 2.15550244320184e-10,
+        "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 1.5,
+        "accepted_feasible": true
+      },
+      {
+        "feasible": true,
+        "objective_usd": 629.3564556215925,
+        "solver_status": 0,
+        "mip_gap": 0.019896278408896604,
+        "max_constraint_residual": 2.15550244320184e-10,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 5.0,
+        "elapsed_seconds": 4.21900000000096,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 4.21900000000096,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 653.6756389770605,
+    "solver_status": 0,
+    "mip_gap": 0.008697520969309055,
+    "max_constraint_residual": 3.4219738154206425e-11,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 653.6756389770605,
+        "solver_status": 0,
+        "mip_gap": 0.008697520969309055,
+        "max_constraint_residual": 3.4219738154206425e-11,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 0.3600000000005821,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 0.3600000000005821,
+    "target_gap": 0.02
+  },
+  {
+    "feasible": true,
+    "objective_usd": 684.6571880367272,
+    "solver_status": 0,
+    "mip_gap": 0.019867972338391597,
+    "max_constraint_residual": 3.0127011996228248e-12,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "quality": "converged",
+    "attempts": [
+      {
+        "feasible": true,
+        "objective_usd": 684.6571880367272,
+        "solver_status": 0,
+        "mip_gap": 0.019867972338391597,
+        "max_constraint_residual": 3.0127011996228248e-12,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "budget_seconds": 1.5,
+        "elapsed_seconds": 1.015000000001237,
+        "accepted_feasible": true
+      }
+    ],
+    "elapsed_seconds": 1.015000000001237,
+    "target_gap": 0.02
+  }
+]

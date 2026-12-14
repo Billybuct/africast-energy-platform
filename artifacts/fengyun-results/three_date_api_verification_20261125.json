@@ -1,0 +1,38 @@
+{
+  "scope": "three real Fengyun sample dates, one noon origin per date; not long-term skill validation",
+  "method": "fengyun_blend",
+  "registry_samples": 49,
+  "registry_content_sha256": "d3d9f7cdd8486d3519162486cc6d980f467e3facb78a64fd86380e1254cc4fb0",
+  "cases": [
+    {
+      "case": "amitie_fy_07_04_noon",
+      "feasible": true,
+      "fengyun_used": true,
+      "samples_used": 3,
+      "fallback_reason": null,
+      "planned_cost_usd_48h": 668.491679202609
+    },
+    {
+      "case": "amitie_fy_08_10_noon",
+      "feasible": true,
+      "fengyun_used": true,
+      "samples_used": 3,
+      "fallback_reason": null,
+      "planned_cost_usd_48h": 674.2622417953535
+    },
+    {
+      "case": "amitie_fy_09_09_noon",
+      "feasible": true,
+      "fengyun_used": true,
+      "samples_used": 3,
+      "fallback_reason": null,
+      "planned_cost_usd_48h": 679.7321493644818
+    }
+  ],
+  "limitations": [
+    "One forecast origin per date.",
+    "Historical availability uses creation plus 30 minutes as an assumption.",
+    "Planned costs are forecast-driven and are not realized customer savings.",
+    "The three dates do not establish multi-day forecast superiority."
+  ]
+}

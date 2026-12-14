@@ -1,0 +1,6 @@
+{
+  "name": "africast-v3-frontend-browser-tests",
+  "private": true,
+  "scripts": { "test": "node v3-browser.cjs" },
+  "devDependencies": { "playwright": "1.58.2" }
+}

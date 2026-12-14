@@ -1,0 +1,130 @@
+{
+  "protocol_sha256": "a19a7c39c28b3ad6cc70880402d73c657bc4f870589bf7854e71e9a0e766a3c8",
+  "forecast_manifest_sha256": "e4cb70e719dd42b6da3b2fa7fd1efaf5103376ea44362aca2e4f9805afc8e069",
+  "raw_observation_hashes": {
+    "obs_amitie_2026-05.body": "dc3a07caacbef7e58203937bd4e08e44f691571d7dd4e56c57c3a5c3eb268a0f",
+    "obs_amitie_2026-06.body": "3bdfd060599f9f7d438359e6555bff33cf6a1a488ffeefece0f84fabbaa36f4d",
+    "obs_amitie_2026-07.body": "467f91f18ee1040fc3b4f52b2026e10d0bb99bca23eadea85243ab4229d27018",
+    "obs_amitie_2026-08.body": "562d11528ddeab4533c91b9823e14e0d76425e0c951356d9863ec0fa6f93341b"
+  },
+  "feature_names": [
+    "kt_now",
+    "kt_1h",
+    "kt_3h",
+    "kt_same_solar_hour",
+    "ghi_now",
+    "ghi_1h",
+    "ghi_3h",
+    "ghi_same_solar_hour",
+    "temperature_now",
+    "wind_now",
+    "target_clear",
+    "target_zenith",
+    "target_hour_sin",
+    "target_hour_cos",
+    "lead_hours",
+    "nwp_ghi",
+    "nwp_diffuse",
+    "nwp_cloud",
+    "nwp_temperature",
+    "nwp_wind",
+    "run_age_hours",
+    "sat_latest_ghi",
+    "sat_age_hours",
+    "sat_delta_1h",
+    "sat_missing"
+  ],
+  "splits": {
+    "train": {
+      "pairs": 255,
+      "target_days": 29,
+      "satellite_feature_available_fraction": 0.6470588235294118,
+      "origin_first": "2026-05-03 00:00:00+00:00",
+      "origin_last": "2026-05-31 12:00:00+00:00"
+    },
+    "validation": {
+      "pairs": 129,
+      "target_days": 15,
+      "satellite_feature_available_fraction": 0.627906976744186,
+      "origin_first": "2026-06-01 00:00:00+00:00",
+      "origin_last": "2026-06-15 12:00:00+00:00"
+    },
+    "july_test": {
+      "pairs": 263,
+      "target_days": 30,
+      "satellite_feature_available_fraction": 0.467680608365019,
+      "origin_first": "2026-07-01 06:00:00+00:00",
+      "origin_last": "2026-07-30 12:00:00+00:00"
+    },
+    "august_test": {
+      "pairs": 236,
+      "target_days": 27,
+      "satellite_feature_available_fraction": 0.3516949152542373,
+      "origin_first": "2026-08-02 06:00:00+00:00",
+      "origin_last": "2026-08-28 12:00:00+00:00"
+    }
+  },
+  "availability": "GFS init+6h and IODC interval end+2h are assumed delays, not observed historical receipt logs",
+  "station": "Amitie, Praslin",
+  "candidates": [
+    {
+      "kind": "hgb",
+      "steps": 100,
+      "validation_equal_lead_mae": 124.58579718436481
+    },
+    {
+      "kind": "hgb",
+      "steps": 200,
+      "validation_equal_lead_mae": 119.76037410899212
+    },
+    {
+      "kind": "lightgbm",
+      "steps": 100,
+      "validation_equal_lead_mae": 122.55550450500296
+    },
+    {
+      "kind": "lightgbm",
+      "steps": 200,
+      "validation_equal_lead_mae": 119.62528336415907
+    }
+  ],
+  "choices": {
+    "hgb": {
+      "iterations": 200,
+      "validation_equal_lead_mae": 119.76037410899212
+    },
+    "lightgbm": {
+      "iterations": 200,
+      "validation_equal_lead_mae": 119.62528336415907
+    }
+  },
+  "linear_correction": {
+    "coefficient": 0.6512890500208035,
+    "intercept": 144.7115208193885
+  },
+  "executed_at_utc": "2026-11-02T03:46:51.717630+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "versions": {
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "pvlib": "0.16.1"
+  },
+  "source_hashes": {
+    "audit_data.py": "5cb35a729e36011556a3afcadd90ba3369caf694dfd92d578c918a96ba72bd03",
+    "collect_forecasts.py": "9379119a82f875c1fd0aad6c0046cc2850c6dfa1aded6a436406eee122586c14",
+    "compare_models.py": "c85d30fa116f6a9a7c0d213c43db18586f105582ddfe805af4012991f544bc99",
+    "data_contract.py": "ca055d0963a6603cc088c6677bb9ac6643ee066968989e180087cf22572b46ab",
+    "energy_adapter.py": "e417c14bdfe4906fd0e320756a87da4684ef9b7a5f0e0d0aa7cc8fc594078226",
+    "extend_data.py": "3ad0dd4cc8e2cc9ad6b4da6d9bda0077607bc304318c681e0491bd29ac3dd4ff",
+    "features.py": "c80ecf01be88e1c68b6311e1131acb5ace403b5664a0d0aa7725c622f72f7a1b",
+    "probe.py": "b3c6af500c02f0d4040400cfc8afceffb3e8f3ce7e7d968e9c6acbcbe6bdb717",
+    "run_energy.py": "ec65e78c908a9179d34134e81174372843a908c7b86c300522e5d3bbb3fbe237",
+    "test_data_contract.py": "e9ecef5fe2b219a5177c9cf5ad3287e059232f4679c8f42781f35ab3940bf860",
+    "test_energy_adapter.py": "f0e44b3dee8f731c58d2e684255c2d48300878b245348469b9177267b224212a",
+    "test_features.py": "9e876ca9046ff6c2c54faf73abaf31c0bc721e7cd2bc323e64b2c0ffdbeb0093",
+    "verify_results.py": "107f5c286a1f036540dba0cdf7ca63366f002c159cbe4e530feadf79958a12d6"
+  }
+}

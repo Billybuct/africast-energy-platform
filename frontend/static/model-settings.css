@@ -1,0 +1,9 @@
+#modelSettingsDialog{border:1px solid #cfddd9;border-radius:18px;padding:24px;max-width:510px;width:calc(100% - 36px);box-sizing:border-box;color:#173c4d;background:#fff;max-height:90vh;overflow:auto}
+#modelSettingsDialog::backdrop{background:#09273588}
+#modelSettingsDialog h2{margin-top:0}#modelSettingsDialog p{font-size:13px;line-height:1.6}
+#modelSettingsForm{display:grid;gap:16px}#modelSettingsForm label{display:grid;gap:7px;font-size:14px}
+#modelSettingsForm input,#modelSettingsForm select{box-sizing:border-box;width:100%;font:inherit;padding:11px;border:1px solid #b7ccc5;border-radius:8px;min-width:0}
+.model-settings-actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+#modelSettingsError{color:#a32f25;overflow-wrap:anywhere}#modelSettingsStatus{background:#eef5f2;padding:12px;border-radius:8px;overflow-wrap:anywhere}
+#openModelSettings{white-space:nowrap;font-size:12px}
+@media(max-width:600px){#openModelSettings{max-width:115px;white-space:normal;font-size:11px;padding:6px}.top-actions{flex-wrap:wrap}}
